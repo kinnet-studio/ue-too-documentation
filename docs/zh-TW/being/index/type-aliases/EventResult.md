@@ -4,7 +4,7 @@
 
 > **EventResult**\<`States`, `Output`\> = [`EventNotHandled`](EventNotHandled.md) \| [`EventHandled`](EventHandled.md)\<`States`, `Output`\>
 
-定義於: [interface.ts:159](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/interface.ts#L159)
+定義於: [interface.ts:159](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/interface.ts#L159)
 
 Discriminated union representing the result of event handling.
 

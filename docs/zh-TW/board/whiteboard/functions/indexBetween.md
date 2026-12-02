@@ -4,7 +4,7 @@
 
 > **indexBetween**(`before`, `after`): `string`
 
-定義於: [packages/board/src/whiteboard/document/fractional-index.ts:47](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/fractional-index.ts#L47)
+定義於: [packages/board/src/whiteboard/document/fractional-index.ts:47](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/fractional-index.ts#L47)
 
 A key that sorts after `before` and before `after`.
 

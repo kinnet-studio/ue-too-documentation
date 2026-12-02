@@ -4,7 +4,7 @@
 
 > **RotationHandlerConfig** = [`RotationHandlerRestrictConfig`](RotationHandlerRestrictConfig.md) & [`RotationHandlerClampConfig`](RotationHandlerClampConfig.md)
 
-Defined in: [packages/board/src/camera/camera-rig/rotation-handler.ts:26](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-rig/rotation-handler.ts#L26)
+Defined in: [packages/board/src/camera/camera-rig/rotation-handler.ts:26](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/rotation-handler.ts#L26)
 
 Combined configuration for rotation handler behavior, merging restriction and clamping settings.
 

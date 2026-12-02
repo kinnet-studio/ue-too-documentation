@@ -2,7 +2,7 @@
 
 # Interface: ShapeStyle
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:43](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/types.ts#L43)
+Defined in: [packages/board/src/whiteboard/document/types.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L43)
 
 The style every shape carries.
 
@@ -12,7 +12,7 @@ The style every shape carries.
 
 > **color**: [`ColorName`](../type-aliases/ColorName.md)
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:44](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/types.ts#L44)
+Defined in: [packages/board/src/whiteboard/document/types.ts:44](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L44)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/board/src/whiteboard/document/types.ts:44](https://github.
 
 > **fill**: [`ShapeFill`](../type-aliases/ShapeFill.md)
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:46](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/types.ts#L46)
+Defined in: [packages/board/src/whiteboard/document/types.ts:46](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L46)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [packages/board/src/whiteboard/document/types.ts:46](https://github.
 
 > **size**: [`ShapeSize`](../type-aliases/ShapeSize.md)
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:45](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/types.ts#L45)
+Defined in: [packages/board/src/whiteboard/document/types.ts:45](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L45)

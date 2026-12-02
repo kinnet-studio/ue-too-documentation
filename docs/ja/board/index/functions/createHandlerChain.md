@@ -4,7 +4,7 @@
 
 > **createHandlerChain**\<`T`, `Args`\>(...`handlers`): [`Handler`](../type-aliases/Handler.md)\<`T`, `Args`\>
 
-定義: [packages/board/src/utils/handler-pipeline.ts:31](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/utils/handler-pipeline.ts#L31)
+定義: [packages/board/src/utils/handler-pipeline.ts:31](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/handler-pipeline.ts#L31)
 
 ## 型パラメーター
 

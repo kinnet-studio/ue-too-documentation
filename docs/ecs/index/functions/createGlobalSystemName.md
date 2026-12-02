@@ -4,7 +4,7 @@
 
 > **createGlobalSystemName**(`key`): `symbol`
 
-Defined in: [index.ts:321](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/ecs/src/index.ts#L321)
+Defined in: [index.ts:321](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/ecs/src/index.ts#L321)
 
 Helper function to create a system name using Symbol.for().
 This creates a global symbol that can be looked up by string key,

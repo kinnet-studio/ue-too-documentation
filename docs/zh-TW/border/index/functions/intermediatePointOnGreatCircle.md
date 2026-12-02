@@ -4,7 +4,7 @@
 
 > **intermediatePointOnGreatCircle**(`startCoord`, `endCoord`, `fraction`): [`GeoCoord`](../type-aliases/GeoCoord.md)
 
-定義於: [greateCircle.ts:38](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/border/src/greateCircle.ts#L38)
+定義於: [greateCircle.ts:38](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/border/src/greateCircle.ts#L38)
 
 Calculates an intermediate point along a great circle path.
 

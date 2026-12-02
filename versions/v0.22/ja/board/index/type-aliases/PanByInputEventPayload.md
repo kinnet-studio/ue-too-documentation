@@ -1,0 +1,19 @@
+[@ue-too/board](../../modules.md) / [index](../index.md) / PanByInputEventPayload
+
+# 型エイリアス: PanByInputEventPayload
+
+> **PanByInputEventPayload** = `object`
+
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:25](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L25)
+
+Payload for pan-by input events (relative panning).
+
+## プロパティ
+
+### diff
+
+> **diff**: `Point`
+
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:27](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L27)
+
+Pan displacement in viewport coordinates

@@ -4,7 +4,7 @@
 
 > **CameraRotateEventPayload** = `object`
 
-Defined in: [packages/board/src/camera/update-publisher.ts:41](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/update-publisher.ts#L41)
+Defined in: [packages/board/src/camera/update-publisher.ts:41](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/update-publisher.ts#L41)
 
 Payload for camera rotation events.
 
@@ -14,6 +14,6 @@ Payload for camera rotation events.
 
 > **deltaRotation**: `number`
 
-Defined in: [packages/board/src/camera/update-publisher.ts:43](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/update-publisher.ts#L43)
+Defined in: [packages/board/src/camera/update-publisher.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/update-publisher.ts#L43)
 
 Change in rotation angle in radians

@@ -4,6 +4,6 @@
 
 > **VendingMachineStates** = `"IDLE"` \| `"ONE_DOLLAR_INSERTED"` \| `"TWO_DOLLARS_INSERTED"` \| `"THREE_DOLLARS_INSERTED"`
 
-Defined in: [vending-machine-example.ts:18](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L18)
+Defined in: [vending-machine-example.ts:18](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L18)
 
 States of the [createVendingMachine](../functions/createVendingMachine.md) demo machine.

@@ -1,0 +1,9 @@
+[@ue-too/being-portable](../globals.md) / ContextFieldDefinition
+
+# 型エイリアス: ContextFieldDefinition
+
+> **ContextFieldDefinition** = \{ `initial`: [`ScalarValue`](ScalarValue.md); `type`: [`Scalar`](Scalar.md); \} \| \{ `initial`: readonly [`ScalarValue`](ScalarValue.md)[]; `of`: [`Scalar`](Scalar.md); `type`: `"list"`; \}
+
+定義: [being-portable/src/format/types.ts:132](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/format/types.ts#L132)
+
+One context field with its type and initial value.

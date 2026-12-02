@@ -2,7 +2,7 @@
 
 # インターフェイス: WorldPinJointConstraint
 
-定義: [constraint.ts:335](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L335)
+定義: [constraint.ts:335](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L335)
 
 ## プロパティ
 
@@ -10,7 +10,7 @@
 
 > **body**: [`RigidBody`](RigidBody.md)
 
-定義: [constraint.ts:336](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L336)
+定義: [constraint.ts:336](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L336)
 
 ***
 
@@ -18,7 +18,7 @@
 
 > **localAnchor**: `Point`
 
-定義: [constraint.ts:337](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L337)
+定義: [constraint.ts:337](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L337)
 
 ***
 
@@ -26,4 +26,4 @@
 
 > **worldAnchor**: `Point`
 
-定義: [constraint.ts:338](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L338)
+定義: [constraint.ts:338](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L338)

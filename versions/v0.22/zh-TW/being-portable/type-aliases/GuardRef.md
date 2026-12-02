@@ -1,0 +1,10 @@
+[@ue-too/being-portable](../globals.md) / GuardRef
+
+# 型別別名: GuardRef
+
+> **GuardRef** = `string` \| [`Expr`](Expr.md)
+
+定義於: [being-portable/src/format/types.ts:53](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/format/types.ts#L53)
+
+A guard reference: the name of an entry in the state's `guards`, or an
+inline boolean expression.

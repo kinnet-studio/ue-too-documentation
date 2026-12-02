@@ -1,0 +1,9 @@
+[@ue-too/board](../../modules.md) / [whiteboard](../index.md) / NOTE\_PADDING
+
+# 変数: NOTE\_PADDING
+
+> `const` **NOTE\_PADDING**: `14` = `14`
+
+定義: [packages/board/src/whiteboard/geometry/text.ts:38](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/geometry/text.ts#L38)
+
+Space between a note's edge and its text, in world units.

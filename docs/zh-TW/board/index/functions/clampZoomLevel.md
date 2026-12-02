@@ -4,7 +4,7 @@
 
 > **clampZoomLevel**(`zoomLevel`, `zoomLevelLimits?`): `number`
 
-定義於: [packages/board/src/camera/utils/zoom.ts:76](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/utils/zoom.ts#L76)
+定義於: [packages/board/src/camera/utils/zoom.ts:76](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/utils/zoom.ts#L76)
 
 Clamps a zoom level to stay within specified limits.
 

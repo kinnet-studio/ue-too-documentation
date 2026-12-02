@@ -4,7 +4,7 @@
 
 > **sketchShape**(`shape`): [`SketchPart`](../interfaces/SketchPart.md)[]
 
-Defined in: [packages/board/src/whiteboard/render/sketch.ts:270](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/sketch.ts#L270)
+Defined in: [packages/board/src/whiteboard/render/sketch.ts:270](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/sketch.ts#L270)
 
 The hand-drawn paths for a shape, in world units, fills first.
 

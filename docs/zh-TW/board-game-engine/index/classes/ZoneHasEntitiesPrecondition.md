@@ -2,7 +2,7 @@
 
 # 類別: ZoneHasEntitiesPrecondition
 
-定義於: [zone-system/precondition.ts:11](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/precondition.ts#L11)
+定義於: [zone-system/precondition.ts:11](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/precondition.ts#L11)
 
 ## 實作
 
@@ -14,7 +14,7 @@
 
 > **new ZoneHasEntitiesPrecondition**(`_coordinator`, `_zoneEntity`, `_entity`): `ZoneHasEntitiesPrecondition`
 
-定義於: [zone-system/precondition.ts:12](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/precondition.ts#L12)
+定義於: [zone-system/precondition.ts:12](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/precondition.ts#L12)
 
 #### 參數
 
@@ -40,7 +40,7 @@
 
 > **check**(): `boolean`
 
-定義於: [zone-system/precondition.ts:18](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/precondition.ts#L18)
+定義於: [zone-system/precondition.ts:18](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/precondition.ts#L18)
 
 #### 回傳
 

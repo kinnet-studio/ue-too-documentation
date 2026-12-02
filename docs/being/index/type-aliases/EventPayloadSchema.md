@@ -4,7 +4,7 @@
 
 > **EventPayloadSchema** = `Record`\<`string`, `string`\> \| \{ \}
 
-Defined in: [schema-factory.ts:25](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/schema-factory.ts#L25)
+Defined in: [schema-factory.ts:25](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/schema-factory.ts#L25)
 
 Payload type definition for an event in the schema.
 Can be an empty object (no payload) or an object with typed fields.

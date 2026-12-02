@@ -4,7 +4,7 @@
 
 > **convertFromWindow2Canvas**(`pointInWindow`, `canvas`): `Point`
 
-定義: [packages/board/src/utils/coordinate-conversions/window-canvas.ts:48](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/utils/coordinate-conversions/window-canvas.ts#L48)
+定義: [packages/board/src/utils/coordinate-conversions/window-canvas.ts:48](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/coordinate-conversions/window-canvas.ts#L48)
 
 Converts a point from browser window coordinates to canvas coordinates.
 

@@ -4,7 +4,7 @@
 
 > **divideVectorByScalar**(`a`, `b`): [`Point`](../type-aliases/Point-1.md)
 
-Defined in: [2dVector.ts:49](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/math/src/2dVector.ts#L49)
+Defined in: [2dVector.ts:49](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/math/src/2dVector.ts#L49)
 
 ## Parameters
 

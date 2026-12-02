@@ -2,7 +2,7 @@
 
 # 介面: Constraint
 
-定義於: [constraint.ts:17](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L17)
+定義於: [constraint.ts:17](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L17)
 
 Physics constraint interface.
 
@@ -20,7 +20,7 @@ to prevent drift over time.
 
 > **enforce**(`dt`): `void`
 
-定義於: [constraint.ts:23](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L23)
+定義於: [constraint.ts:23](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L23)
 
 Enforces the constraint for one timestep.
 

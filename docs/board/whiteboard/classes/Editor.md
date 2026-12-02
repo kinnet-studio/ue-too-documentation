@@ -2,7 +2,7 @@
 
 # Class: Editor
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:178](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L178)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:178](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L178)
 
 A whiteboard editor on a `@ue-too/board` board: tools, selection, undo,
 and drawing the document each frame.
@@ -36,7 +36,7 @@ requestAnimationFrame(frame);
 
 > **new Editor**(`options`): `Editor`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:212](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L212)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:212](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L212)
 
 #### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:212](https://github.
 
 > `readonly` **document**: [`WhiteboardDocument`](WhiteboardDocument.md)
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:179](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L179)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:179](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L179)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:179](https://github.
 
 > `readonly` **history**: [`History`](History.md)
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:180](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L180)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:180](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L180)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:180](https://github.
 
 > `readonly` **input**: [`PointerInput`](PointerInput.md)
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:181](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L181)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:181](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L181)
 
 ## Accessors
 
@@ -80,7 +80,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:181](https://github.
 
 > **get** **erasing**(): `ReadonlySet`\<`string`\>
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:292](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L292)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:292](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L292)
 
 ##### Deprecated
 
@@ -99,7 +99,7 @@ empty.
 
 > **get** **tool**(): `"rect"` \| `"ellipse"` \| `"arrow"` \| `"line"` \| `"pen"` \| `"text"` \| `"note"` \| `"hand"` \| `"select"` \| `"eraser"`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:284](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L284)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:284](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L284)
 
 The tool in use
 
@@ -113,7 +113,7 @@ The tool in use
 
 > **clear**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:412](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L412)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:424](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L424)
 
 Removes every shape, as one undo step
 
@@ -127,7 +127,7 @@ Removes every shape, as one undo step
 
 > **deleteSelection**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:456](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L456)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:468](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L468)
 
 Deletes the selected shapes, as one undo step
 
@@ -141,7 +141,7 @@ Deletes the selected shapes, as one undo step
 
 > **destroy**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:468](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L468)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:480](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L480)
 
 Removes the editor's listeners; the document is left as it is
 
@@ -155,7 +155,7 @@ Removes the editor's listeners; the document is left as it is
 
 > **draw**(`ctx`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:339](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L339)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:339](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L339)
 
 Draws the document and the selection overlay. Call it each frame with
 the board's context, after the board's `step` and your own background.
@@ -176,7 +176,7 @@ the board's context, after the board's `step` and your own background.
 
 > **getState**(): [`EditorState`](../interfaces/EditorState.md)
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:320](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L320)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:320](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L320)
 
 #### Returns
 
@@ -188,7 +188,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:320](https://github.
 
 > **getTheme**(): [`WhiteboardTheme`](../interfaces/WhiteboardTheme.md)
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:316](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L316)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:316](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L316)
 
 #### Returns
 
@@ -200,7 +200,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:316](https://github.
 
 > **handleKey**(`event`): `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:425](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L425)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:437](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L437)
 
 Runs the shortcut a key press stands for (see `shortcutFor`). The
 editor calls it for key presses on the canvas's window; call it
@@ -224,7 +224,7 @@ Whether the key was handled (its default is then prevented)
 
 > **redo**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:378](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L378)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:390](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L390)
 
 Puts back the last change you undid
 
@@ -238,7 +238,7 @@ Puts back the last change you undid
 
 > **selectAll**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:462](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L462)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:474](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L474)
 
 Selects every shape, switching to the select tool
 
@@ -252,7 +252,7 @@ Selects every shape, switching to the select tool
 
 > **setEraserWidth**(`width`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:405](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L405)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:417](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L417)
 
 Sets the eraser's diameter in screen pixels (at least 1; non-finite
 widths are ignored)
@@ -273,7 +273,7 @@ widths are ignored)
 
 > **setStyle**(`style`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:387](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L387)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:399](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L399)
 
 Sets the style the next shape gets, and restyles the selected shapes
 (as one undo step)
@@ -294,7 +294,7 @@ Sets the style the next shape gets, and restyles the selected shapes
 
 > **setTheme**(`theme`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:310](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L310)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:310](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L310)
 
 Replaces parts of the theme (after a light/dark switch, say)
 
@@ -314,7 +314,7 @@ Replaces parts of the theme (after a light/dark switch, say)
 
 > **setTool**(`tool`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:297](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L297)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:297](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L297)
 
 Switches tools, abandoning any gesture under way
 
@@ -334,7 +334,7 @@ Switches tools, abandoning any gesture under way
 
 > **subscribe**(`listener`): () => `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:330](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L330)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:330](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L330)
 
 Listens for changes to [EditorState](../interfaces/EditorState.md); called only when something
 in it changed.
@@ -361,7 +361,7 @@ A function that stops the listener
 
 > **toWorld**(`client`): `Point`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:305](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L305)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:305](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L305)
 
 Converts a window point (CSS pixels) to world coordinates
 
@@ -381,9 +381,11 @@ Converts a window point (CSS pixels) to world coordinates
 
 > **undo**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:372](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L372)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:376](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L376)
 
-Takes back your last change, abandoning any gesture under way first
+Takes back your last change. During a gesture that has changed the
+document (a stroke being drawn, shapes being erased or moved), it takes
+back just that gesture.
 
 #### Returns
 

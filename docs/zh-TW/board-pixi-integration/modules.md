@@ -1,4 +1,4 @@
-# @ue-too/board-pixi-integration v0.22.0
+# @ue-too/board-pixi-integration v0.23.0
 
 ## 文件
 

@@ -4,7 +4,7 @@
 
 > **OrthoGridLocationComponent** = `object`
 
-定義: [grid-system/ortho-grid.ts:24](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/ortho-grid.ts#L24)
+定義: [grid-system/ortho-grid.ts:24](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L24)
 
 ## プロパティ
 
@@ -12,7 +12,7 @@
 
 > **column**: `number`
 
-定義: [grid-system/ortho-grid.ts:27](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/ortho-grid.ts#L27)
+定義: [grid-system/ortho-grid.ts:27](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L27)
 
 ***
 
@@ -20,7 +20,7 @@
 
 > **grid**: `Entity`
 
-定義: [grid-system/ortho-grid.ts:25](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/ortho-grid.ts#L25)
+定義: [grid-system/ortho-grid.ts:25](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L25)
 
 ***
 
@@ -28,4 +28,4 @@
 
 > **row**: `number`
 
-定義: [grid-system/ortho-grid.ts:26](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/ortho-grid.ts#L26)
+定義: [grid-system/ortho-grid.ts:26](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L26)

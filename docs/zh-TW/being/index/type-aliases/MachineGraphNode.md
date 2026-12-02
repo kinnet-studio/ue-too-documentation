@@ -4,7 +4,7 @@
 
 > **MachineGraphNode** = `object`
 
-定義於: [introspect.ts:11](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L11)
+定義於: [introspect.ts:11](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/introspect.ts#L11)
 
 A node in an extracted machine graph — one per possible state.
 
@@ -14,4 +14,4 @@ A node in an extracted machine graph — one per possible state.
 
 > **id**: `string`
 
-定義於: [introspect.ts:11](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L11)
+定義於: [introspect.ts:11](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/introspect.ts#L11)

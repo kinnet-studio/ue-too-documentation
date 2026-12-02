@@ -4,7 +4,7 @@
 
 > **drawSelectionOverlay**(`ctx`, `overlay`, `theme`): `void`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:85](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L85)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:85](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/overlay.ts#L85)
 
 Draws the selection outline, its handles and the marquee, all a constant
 size on screen whatever the zoom.

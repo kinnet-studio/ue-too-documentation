@@ -4,7 +4,7 @@
 
 > **VendingMachineEvents** = `object`
 
-Defined in: [vending-machine-example.ts:9](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L9)
+Defined in: [vending-machine-example.ts:9](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L9)
 
 Events accepted by the [createVendingMachine](../functions/createVendingMachine.md) demo machine.
 
@@ -14,7 +14,7 @@ Events accepted by the [createVendingMachine](../functions/createVendingMachine.
 
 > **cancelTransaction**: `object`
 
-Defined in: [vending-machine-example.ts:14](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L14)
+Defined in: [vending-machine-example.ts:14](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L14)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [vending-machine-example.ts:14](https://github.com/kinnet-studio/ue-
 
 > **insertBills**: `object`
 
-Defined in: [vending-machine-example.ts:10](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L10)
+Defined in: [vending-machine-example.ts:10](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L10)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [vending-machine-example.ts:10](https://github.com/kinnet-studio/ue-
 
 > **selectCoke**: `object`
 
-Defined in: [vending-machine-example.ts:11](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L11)
+Defined in: [vending-machine-example.ts:11](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L11)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [vending-machine-example.ts:11](https://github.com/kinnet-studio/ue-
 
 > **selectRedBull**: `object`
 
-Defined in: [vending-machine-example.ts:12](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L12)
+Defined in: [vending-machine-example.ts:12](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L12)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [vending-machine-example.ts:12](https://github.com/kinnet-studio/ue-
 
 > **selectWater**: `object`
 
-Defined in: [vending-machine-example.ts:13](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/vending-machine-example.ts#L13)
+Defined in: [vending-machine-example.ts:13](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/vending-machine-example.ts#L13)
