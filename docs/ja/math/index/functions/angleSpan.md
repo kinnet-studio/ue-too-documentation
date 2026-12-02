@@ -4,7 +4,7 @@
 
 > **angleSpan**(`from`, `to`): `number`
 
-定義: [index.ts:722](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/math/src/index.ts#L722)
+定義: [index.ts:789](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/math/src/index.ts#L789)
 
 Calculates the smallest angular difference between two angles.
 

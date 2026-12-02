@@ -2,7 +2,7 @@
 
 # 介面: EditorState
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:88](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L88)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:105](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L105)
 
 What a toolbar needs to show.
 
@@ -12,7 +12,7 @@ What a toolbar needs to show.
 
 > **canRedo**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:96](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L96)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:113](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L113)
 
 ***
 
@@ -20,7 +20,7 @@ What a toolbar needs to show.
 
 > **canUndo**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:95](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L95)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:112](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L112)
 
 ***
 
@@ -28,7 +28,7 @@ What a toolbar needs to show.
 
 > **editingText**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:98](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L98)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:115](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L115)
 
 ***
 
@@ -36,7 +36,17 @@ What a toolbar needs to show.
 
 > **empty**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:97](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L97)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:114](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L114)
+
+***
+
+### eraserWidth
+
+> **eraserWidth**: `number`
+
+定義於: [packages/board/src/whiteboard/editor/editor.ts:117](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L117)
+
+The eraser's diameter in screen pixels
 
 ***
 
@@ -44,7 +54,7 @@ What a toolbar needs to show.
 
 > **selection**: readonly `string`[]
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:90](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L90)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:107](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L107)
 
 ***
 
@@ -52,7 +62,7 @@ What a toolbar needs to show.
 
 > **selectionStyle**: `Partial`\<[`ShapeStyle`](ShapeStyle.md)\> \| `null`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:94](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L94)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:111](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L111)
 
 The style values every selected shape shares, or null with nothing selected
 
@@ -62,7 +72,7 @@ The style values every selected shape shares, or null with nothing selected
 
 > **style**: [`ShapeStyle`](ShapeStyle.md)
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:92](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L92)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:109](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L109)
 
 The style the next shape gets
 
@@ -72,4 +82,4 @@ The style the next shape gets
 
 > **tool**: `"rect"` \| `"ellipse"` \| `"arrow"` \| `"line"` \| `"pen"` \| `"text"` \| `"note"` \| `"hand"` \| `"select"` \| `"eraser"`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:89](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/editor.ts#L89)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:106](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L106)

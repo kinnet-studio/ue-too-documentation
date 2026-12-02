@@ -4,7 +4,7 @@
 
 > **HandleId** = `"nw"` \| `"n"` \| `"ne"` \| `"e"` \| `"se"` \| `"s"` \| `"sw"` \| `"w"` \| `"start"` \| `"end"`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:10](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/render/overlay.ts#L10)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:12](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L12)
 
 Which handle of a selection: a corner or edge of the selection box, or an
 end of a single line or arrow.

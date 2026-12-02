@@ -2,7 +2,7 @@
 
 # 類別: TypeModificationEffect\<T\>
 
-定義於: [action-system/effect.ts:156](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/action-system/effect.ts#L156)
+定義於: [action-system/effect.ts:156](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/action-system/effect.ts#L156)
 
 ## 型別參數
 
@@ -20,7 +20,7 @@
 
 > **new TypeModificationEffect**\<`T`\>(`coordinator`, `componentName`, `entity`, `valuePath`, `newType`, `allowedValues?`): `TypeModificationEffect`\<`T`\>
 
-定義於: [action-system/effect.ts:164](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/action-system/effect.ts#L164)
+定義於: [action-system/effect.ts:164](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/action-system/effect.ts#L164)
 
 #### 參數
 
@@ -58,7 +58,7 @@ readonly `T`[]
 
 > **apply**(): `void`
 
-定義於: [action-system/effect.ts:180](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/action-system/effect.ts#L180)
+定義於: [action-system/effect.ts:180](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/action-system/effect.ts#L180)
 
 #### 回傳
 

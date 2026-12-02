@@ -2,7 +2,7 @@
 
 # Class: PointerInput
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:59](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L59)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:63](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L63)
 
 Turns raw pointer events into tool events, and decides which presses are
 the whiteboard's.
@@ -15,7 +15,10 @@ screen-space controls own that spot. A second pointer during a gesture
 cancels it, and everything is ignored until every pointer is up: two
 fingers belong to the board's pinch and pan. A press becomes a drag past
 5 screen pixels; two clicks close in time and space also report
-a `doubleClick`. A mouse hovering reports moves with `pressed: false`.
+a `doubleClick`. A mouse or pen hovering reports moves with
+`pressed: false` (touch never hovers). When a hovering pointer leaves the
+canvas, `leave` dispatches `pointerLeave` so tools hide their hover
+feedback.
 
 ## Constructors
 
@@ -23,7 +26,7 @@ a `doubleClick`. A mouse hovering reports moves with `pressed: false`.
 
 > **new PointerInput**(`_deps`): `PointerInput`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:69](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L69)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:73](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L73)
 
 #### Parameters
 
@@ -43,7 +46,7 @@ Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:69](https://g
 
 > **get** **pressed**(): `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:72](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L72)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:76](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L76)
 
 Whether a gesture is under way
 
@@ -57,7 +60,7 @@ Whether a gesture is under way
 
 > **cancel**(): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:214](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L214)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:228](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L228)
 
 Abandons the gesture and forgets every pointer (window blur, pointercancel)
 
@@ -71,7 +74,27 @@ Abandons the gesture and forgets every pointer (window blur, pointercancel)
 
 > **down**(`s`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:76](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L76)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:80](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L80)
+
+#### Parameters
+
+##### s
+
+[`PointerSample`](../interfaces/PointerSample.md)
+
+#### Returns
+
+`void`
+
+***
+
+### leave()
+
+> **leave**(`s`): `void`
+
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:160](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L160)
+
+The pointer left the canvas: tools hide their hover feedback (ignored mid-press)
 
 #### Parameters
 
@@ -89,7 +112,7 @@ Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:76](https://g
 
 > **lostCapture**(`id`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:202](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L202)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:216](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L216)
 
 The browser took the pointer away from the canvas mid-gesture
 
@@ -109,7 +132,7 @@ The browser took the pointer away from the canvas mid-gesture
 
 > **move**(`s`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:108](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L108)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:112](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L112)
 
 #### Parameters
 
@@ -127,7 +150,7 @@ Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:108](https://
 
 > **up**(`s`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:152](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/pointer-input.ts#L152)
+Defined in: [packages/board/src/whiteboard/editor/pointer-input.ts:166](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/pointer-input.ts#L166)
 
 #### Parameters
 

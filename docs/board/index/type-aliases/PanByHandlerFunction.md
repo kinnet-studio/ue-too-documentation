@@ -4,7 +4,7 @@
 
 > **PanByHandlerFunction** = (`delta`, `camera`, `config`) => `Point`
 
-Defined in: [packages/board/src/camera/camera-rig/pan-handler.ts:205](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/camera/camera-rig/pan-handler.ts#L205)
+Defined in: [packages/board/src/camera/camera-rig/pan-handler.ts:205](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-rig/pan-handler.ts#L205)
 
 Handler function type for relative "pan by" camera operations.
 

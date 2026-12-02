@@ -4,7 +4,7 @@
 
 > **MachineGraph** = `object`
 
-Defined in: [introspect.ts:42](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/being/src/introspect.ts#L42)
+Defined in: [introspect.ts:42](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L42)
 
 A state machine's structure as a directed graph.
 
@@ -14,7 +14,7 @@ A state machine's structure as a directed graph.
 
 > **edges**: [`MachineGraphEdge`](MachineGraphEdge.md)[]
 
-Defined in: [introspect.ts:44](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/being/src/introspect.ts#L44)
+Defined in: [introspect.ts:44](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L44)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [introspect.ts:44](https://github.com/kinnet-studio/ue-too/blob/365a
 
 > **nodes**: [`MachineGraphNode`](MachineGraphNode.md)[]
 
-Defined in: [introspect.ts:43](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/being/src/introspect.ts#L43)
+Defined in: [introspect.ts:43](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L43)

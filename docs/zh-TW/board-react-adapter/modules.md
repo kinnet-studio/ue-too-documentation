@@ -1,4 +1,4 @@
-# @ue-too/board-react-adapter v0.21.1
+# @ue-too/board-react-adapter v0.22.0
 
 ## 文件
 

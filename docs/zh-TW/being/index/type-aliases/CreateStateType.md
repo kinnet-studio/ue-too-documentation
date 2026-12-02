@@ -4,7 +4,7 @@
 
 > **CreateStateType**\<`ArrayLiteral`\> = `ArrayLiteral`\[`number`\]
 
-定義於: [interface.ts:57](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/being/src/interface.ts#L57)
+定義於: [interface.ts:57](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/interface.ts#L57)
 
 Utility type to derive a string literal union from a readonly array of string literals.
 

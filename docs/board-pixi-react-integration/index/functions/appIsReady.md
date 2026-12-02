@@ -4,7 +4,7 @@
 
 > **appIsReady**\<`C`\>(`result`): \{ `ready`: `false`; \} \| \{ `app`: `Application`; `components`: `C`; `ready`: `true`; \}
 
-Defined in: [board-pixi-react-integration/src/utils/pixi/init-app.ts:6](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-pixi-react-integration/src/utils/pixi/init-app.ts#L6)
+Defined in: [board-pixi-react-integration/src/utils/pixi/init-app.ts:6](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-pixi-react-integration/src/utils/pixi/init-app.ts#L6)
 
 ## Type Parameters
 

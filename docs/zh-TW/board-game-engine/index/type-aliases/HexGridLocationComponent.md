@@ -4,7 +4,7 @@
 
 > **HexGridLocationComponent** = `object`
 
-定義於: [grid-system/hex-grid.ts:27](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/grid-system/hex-grid.ts#L27)
+定義於: [grid-system/hex-grid.ts:27](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/hex-grid.ts#L27)
 
 ## 屬性
 
@@ -12,7 +12,7 @@
 
 > **grid**: `Entity`
 
-定義於: [grid-system/hex-grid.ts:28](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/grid-system/hex-grid.ts#L28)
+定義於: [grid-system/hex-grid.ts:28](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/hex-grid.ts#L28)
 
 ***
 
@@ -20,7 +20,7 @@
 
 > **q**: `number`
 
-定義於: [grid-system/hex-grid.ts:29](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/grid-system/hex-grid.ts#L29)
+定義於: [grid-system/hex-grid.ts:29](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/hex-grid.ts#L29)
 
 ***
 
@@ -28,4 +28,4 @@
 
 > **r**: `number`
 
-定義於: [grid-system/hex-grid.ts:30](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-game-engine/src/grid-system/hex-grid.ts#L30)
+定義於: [grid-system/hex-grid.ts:30](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/grid-system/hex-grid.ts#L30)

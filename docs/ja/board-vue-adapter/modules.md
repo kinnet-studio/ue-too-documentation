@@ -1,4 +1,4 @@
-# @ue-too/board-vue-adapter v0.21.1
+# @ue-too/board-vue-adapter v0.22.0
 
 ## ドキュメント
 

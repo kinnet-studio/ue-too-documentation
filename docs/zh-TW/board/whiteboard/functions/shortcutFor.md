@@ -4,7 +4,7 @@
 
 > **shortcutFor**(`event`): [`EditorCommand`](../type-aliases/EditorCommand.md) \| `null`
 
-定義於: [packages/board/src/whiteboard/editor/keyboard.ts:69](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/editor/keyboard.ts#L69)
+定義於: [packages/board/src/whiteboard/editor/keyboard.ts:69](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/keyboard.ts#L69)
 
 The command a key press stands for, or null.
 

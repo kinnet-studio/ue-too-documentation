@@ -4,7 +4,7 @@
 
 > **approximatelyTheSame**(`a`, `b`, `precision?`): `boolean`
 
-定義: [index.ts:758](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/math/src/index.ts#L758)
+定義: [index.ts:825](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/math/src/index.ts#L825)
 
 Checks if two numbers are approximately equal within a tolerance.
 

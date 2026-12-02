@@ -4,7 +4,7 @@
 
 > **OneFingerPanTouchStates** = `"IDLE"` \| `"PANNING"` \| `"PINCHING"`
 
-Defined in: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:36](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L36)
+Defined in: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:36](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L36)
 
 States of the one-finger-pan touch input state machine.
 

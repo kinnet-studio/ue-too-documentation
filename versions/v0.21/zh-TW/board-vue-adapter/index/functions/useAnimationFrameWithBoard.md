@@ -1,0 +1,21 @@
+[@ue-too/board-vue-adapter](../../modules.md) / [index](../index.md) / useAnimationFrameWithBoard
+
+# 函式: useAnimationFrameWithBoard()
+
+> **useAnimationFrameWithBoard**(`callback?`): `void`
+
+定義於: [useBoard.ts:89](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-vue-adapter/src/useBoard.ts#L89)
+
+Hook to run an animation loop integrated with the Board's step function.
+
+## 參數
+
+### callback?
+
+(`timestamp`, `ctx`) => `void`
+
+Optional function to call after board.step(), receives timestamp and canvas context
+
+## 回傳
+
+`void`

@@ -4,7 +4,7 @@
 
 > **TouchInputStateMachineExpansion**\<`E`, `C`, `S`, `O`\> = (`stock`, `extend`) => `Record`\<`S`, `State`\<`E`, `C`, `S`, `O`\>\>
 
-定義: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:421](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L421)
+定義: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:421](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L421)
 
 The callback [expandTouchInputStateMachine](../functions/expandTouchInputStateMachine.md) calls with the stock states.
 

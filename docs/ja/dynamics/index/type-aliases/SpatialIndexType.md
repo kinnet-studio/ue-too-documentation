@@ -4,7 +4,7 @@
 
 > **SpatialIndexType** = `"quadtree"` \| `"dynamictree"` \| `"sap"`
 
-定義: [world.ts:23](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/world.ts#L23)
+定義: [world.ts:23](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/world.ts#L23)
 
 Spatial indexing algorithm types.
 

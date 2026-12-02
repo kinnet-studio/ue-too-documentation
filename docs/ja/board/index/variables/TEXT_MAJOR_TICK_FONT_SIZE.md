@@ -4,6 +4,6 @@
 
 > `const` **TEXT\_MAJOR\_TICK\_FONT\_SIZE**: `20` = `20`
 
-定義: [packages/board/src/utils/drawing.ts:122](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/utils/drawing.ts#L122)
+定義: [packages/board/src/utils/drawing.ts:122](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/utils/drawing.ts#L122)
 
 Font size for major tick labels in pixels (viewport space).

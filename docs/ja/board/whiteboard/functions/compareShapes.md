@@ -4,7 +4,7 @@
 
 > **compareShapes**(`a`, `b`): `number`
 
-定義: [packages/board/src/whiteboard/document/fractional-index.ts:71](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/whiteboard/document/fractional-index.ts#L71)
+定義: [packages/board/src/whiteboard/document/fractional-index.ts:71](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/fractional-index.ts#L71)
 
 Stacking order: by `index`, then by `id` for the rare tie two clients can
 make.

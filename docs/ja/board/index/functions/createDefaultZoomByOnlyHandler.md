@@ -4,7 +4,7 @@
 
 > **createDefaultZoomByOnlyHandler**(): [`ZoomByHandlerFunction`](../type-aliases/ZoomByHandlerFunction.md)
 
-定義: [packages/board/src/camera/camera-rig/zoom-handler.ts:480](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/camera/camera-rig/zoom-handler.ts#L480)
+定義: [packages/board/src/camera/camera-rig/zoom-handler.ts:480](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-rig/zoom-handler.ts#L480)
 
 Creates a default "zoom by" handler pipeline for relative zoom operations.
 

@@ -64,6 +64,7 @@ move into its own package later without changing its imports.
 - [ToolPointer](interfaces/ToolPointer.md)
 - [EditorCommand](type-aliases/EditorCommand.md)
 - [ToolName](type-aliases/ToolName.md)
+- [DEFAULT\_ERASER\_WIDTH](variables/DEFAULT_ERASER_WIDTH.md)
 - [TOOL\_NAMES](variables/TOOL_NAMES.md)
 - [shortcutFor](functions/shortcutFor.md)
 
@@ -98,6 +99,7 @@ move into its own package later without changing its imports.
 - [HandleId](type-aliases/HandleId.md)
 - [PathOp](type-aliases/PathOp.md)
 - [DEFAULT\_THEME](variables/DEFAULT_THEME.md)
+- [drawEraserCursor](functions/drawEraserCursor.md)
 - [drawSelectionOverlay](functions/drawSelectionOverlay.md)
 - [noteTilt](functions/noteTilt.md)
 - [seededRandom](functions/seededRandom.md)
