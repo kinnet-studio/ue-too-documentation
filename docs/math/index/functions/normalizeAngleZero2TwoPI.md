@@ -4,7 +4,7 @@
 
 > **normalizeAngleZero2TwoPI**(`angle`): `number`
 
-Defined in: [index.ts:688](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/math/src/index.ts#L688)
+Defined in: [index.ts:755](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/math/src/index.ts#L755)
 
 Normalizes an angle to the range [0, 2π).
 

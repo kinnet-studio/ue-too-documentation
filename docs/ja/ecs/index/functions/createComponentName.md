@@ -4,7 +4,7 @@
 
 > **createComponentName**(`name`): `symbol`
 
-定義: [index.ts:234](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/ecs/src/index.ts#L234)
+定義: [index.ts:234](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/ecs/src/index.ts#L234)
 
 Helper function to create a component name from a string.
 This creates a unique symbol for the component name.

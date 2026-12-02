@@ -4,7 +4,7 @@
 
 > `const` **NO\_OP**: `NOOP`
 
-Defined in: [interface.ts:88](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/being/src/interface.ts#L88)
+Defined in: [interface.ts:88](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/interface.ts#L88)
 
 No-operation function constant used as a placeholder for optional actions.
 

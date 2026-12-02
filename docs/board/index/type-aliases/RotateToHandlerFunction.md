@@ -4,7 +4,7 @@
 
 > **RotateToHandlerFunction** = (`targetRotation`, `camera`, `config`) => `number`
 
-Defined in: [packages/board/src/camera/camera-rig/rotation-handler.ts:186](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/camera/camera-rig/rotation-handler.ts#L186)
+Defined in: [packages/board/src/camera/camera-rig/rotation-handler.ts:186](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-rig/rotation-handler.ts#L186)
 
 Handler function type for absolute "rotate to" camera operations.
 

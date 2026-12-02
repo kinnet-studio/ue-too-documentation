@@ -4,7 +4,7 @@
 
 > **mercatorProjection**(`interestPoint`, `centerLongitude`): `Point`
 
-Defined in: [projection.ts:49](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/border/src/projection.ts#L49)
+Defined in: [projection.ts:49](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/border/src/projection.ts#L49)
 
 Projects a geographic coordinate to Mercator projection.
 

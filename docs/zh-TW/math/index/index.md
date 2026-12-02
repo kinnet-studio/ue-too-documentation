@@ -2,6 +2,10 @@
 
 # index
 
+## Geometric Calculations
+
+- [segmentCircleIntersections](functions/segmentCircleIntersections.md)
+
 ## Comparison
 
 - [approximatelyTheSame](functions/approximatelyTheSame.md)

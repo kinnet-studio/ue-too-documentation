@@ -1,4 +1,4 @@
-# @ue-too/board-konva-integration v0.21.1
+# @ue-too/board-konva-integration v0.22.0
 
 ## Documents
 

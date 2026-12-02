@@ -97,6 +97,7 @@ requestAnimationFrame(draw);
 - [convertDeltaInViewPortToWorldSpace](functions/convertDeltaInViewPortToWorldSpace.md)
 - [convertDeltaInWorldToViewPortSpace](functions/convertDeltaInWorldToViewPortSpace.md)
 - [createCameraMatrix](functions/createCameraMatrix.md)
+- [createWorldAnchorZoomPanPath](functions/createWorldAnchorZoomPanPath.md)
 - [createZoomPanPath](functions/createZoomPanPath.md)
 - [decomposeCameraMatrix](functions/decomposeCameraMatrix.md)
 - [deg2rad](functions/deg2rad.md)

@@ -4,7 +4,7 @@
 
 > **useCustomCameraMux**(`cameraMux`): `void`
 
-定義: [useBoard.ts:30](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-vue-adapter/src/useBoard.ts#L30)
+定義: [useBoard.ts:30](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-vue-adapter/src/useBoard.ts#L30)
 
 ## パラメータ
 

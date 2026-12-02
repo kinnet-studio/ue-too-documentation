@@ -1,4 +1,4 @@
-# @ue-too/animate v0.21.1
+# @ue-too/animate v0.22.0
 
 ## 文件
 

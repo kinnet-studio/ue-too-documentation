@@ -1,4 +1,4 @@
-# @ue-too/being-portable v0.21.1
+# @ue-too/being-portable v0.22.0
 
 Portable, serializable definitions for `@ue-too/being` state machines.
 

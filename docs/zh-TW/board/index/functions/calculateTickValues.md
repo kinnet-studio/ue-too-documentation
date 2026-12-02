@@ -4,7 +4,7 @@
 
 > **calculateTickValues**(`minValue`, `maxValue`, `orderOfMagnitude?`): `object`
 
-定義於: [packages/board/src/utils/drawing.ts:466](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board/src/utils/drawing.ts#L466)
+定義於: [packages/board/src/utils/drawing.ts:466](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/utils/drawing.ts#L466)
 
 Calculates tick mark positions and spacing for a ruler.
 

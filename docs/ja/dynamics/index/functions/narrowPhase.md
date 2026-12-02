@@ -4,7 +4,7 @@
 
 > **narrowPhase**(`bodies`, `combinationsToCheck`, `resolveCollisionFlag`): `void`
 
-定義: [collision.ts:442](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/collision.ts#L442)
+定義: [collision.ts:442](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/collision.ts#L442)
 
 ## パラメータ
 

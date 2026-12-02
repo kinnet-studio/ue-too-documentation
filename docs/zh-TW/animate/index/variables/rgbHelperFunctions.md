@@ -4,7 +4,7 @@
 
 > `const` **rgbHelperFunctions**: [`AnimatableAttributeHelper`](../interfaces/AnimatableAttributeHelper.md)\<[`RGB`](../type-aliases/RGB.md)\>
 
-定義於: [animatable-attribute.ts:276](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/animate/src/animatable-attribute.ts#L276)
+定義於: [animatable-attribute.ts:276](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/animate/src/animatable-attribute.ts#L276)
 
 Built-in interpolation helper for animating RGB color values.
 

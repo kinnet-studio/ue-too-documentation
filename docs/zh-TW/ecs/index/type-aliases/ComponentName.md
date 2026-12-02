@@ -4,7 +4,7 @@
 
 > **ComponentName** = `symbol`
 
-定義於: [index.ts:132](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/ecs/src/index.ts#L132)
+定義於: [index.ts:132](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/ecs/src/index.ts#L132)
 
 Component name identifier using Symbol for type safety and uniqueness.
 Use [createComponentName](../functions/createComponentName.md) to create component names, or Symbol.for for global symbols.

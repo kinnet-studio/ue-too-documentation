@@ -2,7 +2,7 @@
 
 # Class: DynamicTree\<T\>
 
-Defined in: [dynamic-tree.ts:318](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/dynamic-tree.ts#L318)
+Defined in: [dynamic-tree.ts:318](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L318)
 
 Dynamic AABB tree for efficient spatial queries.
 
@@ -32,7 +32,7 @@ Dynamic AABB tree for efficient spatial queries.
 
 > **clear**(): `void`
 
-Defined in: [dynamic-tree.ts:325](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/dynamic-tree.ts#L325)
+Defined in: [dynamic-tree.ts:325](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L325)
 
 #### Returns
 
@@ -48,7 +48,7 @@ Defined in: [dynamic-tree.ts:325](https://github.com/kinnet-studio/ue-too/blob/3
 
 > **draw**(`context`): `void`
 
-Defined in: [dynamic-tree.ts:567](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/dynamic-tree.ts#L567)
+Defined in: [dynamic-tree.ts:567](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L567)
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [dynamic-tree.ts:567](https://github.com/kinnet-studio/ue-too/blob/3
 
 > **getStats**(): `object`
 
-Defined in: [dynamic-tree.ts:623](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/dynamic-tree.ts#L623)
+Defined in: [dynamic-tree.ts:623](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L623)
 
 #### Returns
 
@@ -90,7 +90,7 @@ Defined in: [dynamic-tree.ts:623](https://github.com/kinnet-studio/ue-too/blob/3
 
 > **insert**(`object`): `void`
 
-Defined in: [dynamic-tree.ts:330](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/dynamic-tree.ts#L330)
+Defined in: [dynamic-tree.ts:330](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L330)
 
 #### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [dynamic-tree.ts:330](https://github.com/kinnet-studio/ue-too/blob/3
 
 > **retrieve**(`object`): `T`[]
 
-Defined in: [dynamic-tree.ts:543](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/dynamics/src/dynamic-tree.ts#L543)
+Defined in: [dynamic-tree.ts:543](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L543)
 
 #### Parameters
 

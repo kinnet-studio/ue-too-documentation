@@ -4,7 +4,7 @@
 
 > **useBoardCamera**(): `ObservableBoardCamera`
 
-定義於: [hooks/useBoardify.tsx:454](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-react-adapter/src/hooks/useBoardify.tsx#L454)
+定義於: [hooks/useBoardify.tsx:454](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-react-adapter/src/hooks/useBoardify.tsx#L454)
 
 Hook to access the camera instance from the Board context.
 

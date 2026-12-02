@@ -4,7 +4,7 @@
 
 > **useCustomInputHandling**(): `object`
 
-定義於: [hooks/useBoardify.tsx:325](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/board-react-adapter/src/hooks/useBoardify.tsx#L325)
+定義於: [hooks/useBoardify.tsx:325](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-react-adapter/src/hooks/useBoardify.tsx#L325)
 
 The custom input handling logic is before everything else. To use this hook, you would need to handle the event from the canvas and pass down the result to the `processInputEvent` function.
 

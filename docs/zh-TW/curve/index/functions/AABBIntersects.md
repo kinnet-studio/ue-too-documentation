@@ -4,7 +4,7 @@
 
 > **AABBIntersects**(`AABB1`, `AABB2`): `boolean`
 
-定義於: [packages/curve/src/b-curve.ts:1861](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/curve/src/b-curve.ts#L1861)
+定義於: [packages/curve/src/b-curve.ts:1861](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/curve/src/b-curve.ts#L1861)
 
 Tests if two axis-aligned bounding boxes intersect.
 

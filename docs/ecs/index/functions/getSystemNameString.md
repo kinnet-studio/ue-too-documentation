@@ -4,7 +4,7 @@
 
 > **getSystemNameString**(`systemName`): `string`
 
-Defined in: [index.ts:300](https://github.com/kinnet-studio/ue-too/blob/365aee502d765098695d898e7b6317eba52f313e/packages/ecs/src/index.ts#L300)
+Defined in: [index.ts:300](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/ecs/src/index.ts#L300)
 
 Helper function to get the string description from a system name symbol.
 Useful for debugging and serialization.
