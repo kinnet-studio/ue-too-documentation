@@ -11,7 +11,7 @@
         "@codemirror/view": "^6.43.14",
         "@fontsource/caveat": "^5.3.0",
         "@lezer/highlight": "^1.2.5",
-        "@ue-too/board": "0.21.1",
+        "@ue-too/board": "0.22.0",
         "codemirror": "^6.0.2",
       },
       "devDependencies": {
@@ -207,11 +207,11 @@
 
     "@types/web-bluetooth": ["@types/web-bluetooth@0.0.21", "", {}, "sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA=="],
 
-    "@ue-too/being": ["@ue-too/being@0.21.1", "", {}, "sha512-uIkpX2Mi9Kipr0uuh2BQ66kSG8ge9fUvaDALR/fP1SY6Jt1IQEcWLUsoBJhKkLDG1e/dSh2zhZv2djs97tfkzQ=="],
+    "@ue-too/being": ["@ue-too/being@0.22.0", "", {}, "sha512-aZLuV035XIYdpJxQMBDh4LGI3yx+sn8ukzQbWvzPvy27iV1RTaB2jlkcf0d/ZhKr15rZ1f2NoWb46MW3x7wJYQ=="],
 
-    "@ue-too/board": ["@ue-too/board@0.21.1", "", { "dependencies": { "@ue-too/being": "^0.21.1", "@ue-too/math": "^0.21.1" } }, "sha512-qQAdtut0VuvTgfCvFHPX3UrdYyPXq38gR2+Gde+WQjJcrxBiY3zxqVoLgZ7v+6QXLVDT1xT0zlp99+/atGZmOw=="],
+    "@ue-too/board": ["@ue-too/board@0.22.0", "", { "dependencies": { "@ue-too/being": "^0.22.0", "@ue-too/math": "^0.22.0" } }, "sha512-Y87wEpKy/B9OsW7M2v9X1+rF2F/JNLu8bsVBFgZjVeKiZ6AYP9CkTBI+9luvYLTBoLzKU59oJzuUuMkb45sApA=="],
 
-    "@ue-too/math": ["@ue-too/math@0.21.1", "", {}, "sha512-2NnVk/STdvCmhjz8sMUiofRmENg1h5QhtRMi2tYE8NXomAR3/gcIl0W1qun9bzgQgOb4pbTCf8Ynpks10Elxdw=="],
+    "@ue-too/math": ["@ue-too/math@0.22.0", "", {}, "sha512-QT4y5MrjylOdZnmecR+Neu2MJTKPyIgl5JubxIb4xXPhJvbf38PvYlCTcSDH9OlJgDZx40D7wj82sJpYY4lTBQ=="],
 
     "@ungap/structured-clone": ["@ungap/structured-clone@1.3.0", "", {}, "sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g=="],
 

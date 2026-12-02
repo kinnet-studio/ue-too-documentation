@@ -631,6 +631,30 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     await context.close()
   },
 
+  async 'dock-eraser'(browser) {
+    const { context, page } = await openHome(browser)
+    await waitForDock(page)
+    const dock = page.getByTestId('wb-dock')
+    const panel = page.getByTestId('wb-style')
+    const pens = () =>
+      page.evaluate(() => window.__canvasHome!.editor.document.all().filter(shape => shape.type === 'pen').length)
+    await dock.getByRole('button', { name: 'Pen', exact: true }).click()
+    await drag(page, { x: EMPTY.x, y: EMPTY.y - 40 }, { x: EMPTY.x + 200, y: EMPTY.y - 40 })
+    assert((await pens()) === 1, 'the pen stroke was not drawn')
+    await dock.getByRole('button', { name: 'Eraser', exact: true }).click()
+    assert(await panel.isVisible(), 'the panel is hidden with the eraser picked')
+    assert((await panel.getAttribute('aria-label')) === 'Eraser size', 'the panel is not labelled Eraser size')
+    assert((await panel.getByTestId('wb-eraser-16').getAttribute('aria-pressed')) === 'true', 'the medium eraser is not pressed')
+    await panel.getByRole('button', { name: 'Large eraser', exact: true }).click()
+    const width = await page.evaluate(() => window.__canvasHome!.editor.getState().eraserWidth)
+    assert(width === 32, `Large eraser set the width to ${width}`)
+    assert((await panel.getByTestId('wb-eraser-32').getAttribute('aria-pressed')) === 'true', 'the large eraser is not pressed')
+    // Erasing across the middle of the stroke leaves two pieces
+    await drag(page, { x: EMPTY.x + 100, y: EMPTY.y - 100 }, { x: EMPTY.x + 100, y: EMPTY.y + 20 })
+    assert((await pens()) === 2, `erasing across the stroke left ${await pens()} pen strokes`)
+    await context.close()
+  },
+
   async 'dock-keyboard'(browser) {
     const { context, page } = await openHome(browser)
     await waitForDock(page)
