@@ -2,7 +2,8 @@
 /**
  * The drawing dock at the bottom of the home page: a toolbar of the
  * whiteboard's tools, with the pan and zoom hint above it, or the style panel
- * while a drawing tool is picked or shapes are selected. Rendered once the
+ * while a drawing tool is picked or shapes are selected (the eraser's sizes
+ * while the eraser is picked). Rendered once the
  * canvas is up (CanvasHome.vue loads it on demand, with the whiteboard).
  */
 import {
@@ -17,7 +18,7 @@ import { useData } from 'vitepress'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import { iconSvg, type DockIcon } from './dock-icons'
 import { canvasHome } from './state'
-import { whiteboardLabels } from './whiteboard-labels'
+import { type EraserWidth, whiteboardLabels } from './whiteboard-labels'
 import { DARK_COLORS, LIGHT_COLORS } from './whiteboard-theme'
 
 const props = defineProps<{ hint: string }>()
@@ -45,6 +46,9 @@ const SHAPE_TOOLS: ToolName[] = ['rect', 'ellipse', 'arrow', 'line']
 const DRAWING_TOOLS = new Set<ToolName>([...SHAPE_TOOLS, 'pen', 'text', 'note'])
 const SIZES: ShapeSize[] = ['s', 'm', 'l']
 const FILLS: ShapeFill[] = ['none', 'hachure', 'solid']
+// Eraser widths in screen pixels, each drawn as a dot of the matching size
+const ERASER_WIDTHS: EraserWidth[] = [8, 16, 32]
+const ERASER_DOTS: Record<EraserWidth, number> = { 8: 4, 16: 7, 32: 10 }
 
 type Item = ToolName | 'undo' | 'redo' | 'clear' | 'shapes' | 'more'
 const WIDE: Item[][] = [['hand', 'select'], ['rect', 'ellipse', 'arrow', 'line', 'pen', 'text', 'note', 'eraser'], ['undo', 'redo'], ['clear']]
@@ -58,7 +62,10 @@ const groups = computed(() => (narrow.value ? NARROW : WIDE))
 const lastShape = ref<ToolName>('rect')
 const menu = ref<'shapes' | 'more' | null>(null)
 
-const showPanel = computed(() => DRAWING_TOOLS.has(state.value.tool) || state.value.selection.length > 0)
+const erasing = computed(() => state.value.tool === 'eraser')
+const showPanel = computed(
+  () => erasing.value || DRAWING_TOOLS.has(state.value.tool) || state.value.selection.length > 0
+)
 // What the panel shows: the selection's shared style, or the next shape's
 const shown = computed(() => state.value.selectionStyle ?? state.value.style)
 const fillable = computed(
@@ -223,58 +230,81 @@ onBeforeUnmount(() => {
 <template>
   <div ref="stack" class="wb-stack" data-testid="wb-stack" @click="onStackClick">
     <div v-show="!showPanel" class="wb-hint" data-testid="wb-hint">{{ props.hint }}</div>
-    <div v-show="showPanel" class="wb-bar wb-panel" role="group" :aria-label="labels.style" data-testid="wb-style">
-      <button
-        v-for="color in COLOR_NAMES"
-        :key="color"
-        type="button"
-        class="wb-option"
-        :aria-label="labels.colors[color]"
-        :title="labels.colors[color]"
-        :aria-pressed="shown.color === color"
-        @click="editor.setStyle({ color })"
-      >
-        <span class="wb-swatch" :style="{ background: swatch(color) }"></span>
-      </button>
-      <span class="wb-sep" aria-hidden="true"></span>
-      <button
-        v-for="(size, i) in SIZES"
-        :key="size"
-        type="button"
-        class="wb-option"
-        :aria-label="labels.sizes[size]"
-        :title="labels.sizes[size]"
-        :aria-pressed="shown.size === size"
-        @click="editor.setStyle({ size })"
-      >
-        <span class="wb-size" :style="{ height: `${2 + i * 2}px` }"></span>
-      </button>
-      <template v-if="fillable">
-        <span class="wb-sep" aria-hidden="true"></span>
+    <div
+      v-show="showPanel"
+      class="wb-bar wb-panel"
+      role="group"
+      :aria-label="erasing ? labels.eraserSize : labels.style"
+      data-testid="wb-style"
+    >
+      <template v-if="erasing">
         <button
-          v-for="fill in FILLS"
-          :key="fill"
+          v-for="width in ERASER_WIDTHS"
+          :key="width"
           type="button"
           class="wb-option"
-          :aria-label="labels.fills[fill]"
-          :title="labels.fills[fill]"
-          :aria-pressed="shown.fill === fill"
-          @click="editor.setStyle({ fill })"
+          :aria-label="labels.eraserWidths[width]"
+          :title="labels.eraserWidths[width]"
+          :aria-pressed="state.eraserWidth === width"
+          :data-testid="`wb-eraser-${width}`"
+          @click="editor.setEraserWidth(width)"
         >
-          <span class="wb-fill" :class="fill"></span>
+          <span class="wb-dot" :style="{ width: `${ERASER_DOTS[width]}px`, height: `${ERASER_DOTS[width]}px` }"></span>
         </button>
       </template>
-      <template v-if="state.selection.length > 0">
-        <span class="wb-sep" aria-hidden="true"></span>
+      <template v-else>
         <button
+          v-for="color in COLOR_NAMES"
+          :key="color"
           type="button"
           class="wb-option"
-          :aria-label="labels.delete"
-          :title="labels.delete"
-          data-testid="wb-delete"
-          @click="editor.deleteSelection()"
-          v-html="iconSvg('delete')"
-        ></button>
+          :aria-label="labels.colors[color]"
+          :title="labels.colors[color]"
+          :aria-pressed="shown.color === color"
+          @click="editor.setStyle({ color })"
+        >
+          <span class="wb-swatch" :style="{ background: swatch(color) }"></span>
+        </button>
+        <span class="wb-sep" aria-hidden="true"></span>
+        <button
+          v-for="(size, i) in SIZES"
+          :key="size"
+          type="button"
+          class="wb-option"
+          :aria-label="labels.sizes[size]"
+          :title="labels.sizes[size]"
+          :aria-pressed="shown.size === size"
+          @click="editor.setStyle({ size })"
+        >
+          <span class="wb-size" :style="{ height: `${2 + i * 2}px` }"></span>
+        </button>
+        <template v-if="fillable">
+          <span class="wb-sep" aria-hidden="true"></span>
+          <button
+            v-for="fill in FILLS"
+            :key="fill"
+            type="button"
+            class="wb-option"
+            :aria-label="labels.fills[fill]"
+            :title="labels.fills[fill]"
+            :aria-pressed="shown.fill === fill"
+            @click="editor.setStyle({ fill })"
+          >
+            <span class="wb-fill" :class="fill"></span>
+          </button>
+        </template>
+        <template v-if="state.selection.length > 0">
+          <span class="wb-sep" aria-hidden="true"></span>
+          <button
+            type="button"
+            class="wb-option"
+            :aria-label="labels.delete"
+            :title="labels.delete"
+            data-testid="wb-delete"
+            @click="editor.deleteSelection()"
+            v-html="iconSvg('delete')"
+          ></button>
+        </template>
       </template>
     </div>
     <div
@@ -463,6 +493,10 @@ onBeforeUnmount(() => {
 .wb-size {
   width: 16px;
   border-radius: 2px;
+  background: currentColor;
+}
+.wb-dot {
+  border-radius: 50%;
   background: currentColor;
 }
 

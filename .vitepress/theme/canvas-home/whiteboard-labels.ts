@@ -4,6 +4,9 @@
  */
 import type { ColorName, ShapeFill, ShapeSize, ToolName } from '@ue-too/board/whiteboard'
 
+/** The eraser widths the panel offers, in screen pixels */
+export type EraserWidth = 8 | 16 | 32
+
 export interface WhiteboardLabels {
   toolbar: string
   style: string
@@ -14,6 +17,8 @@ export interface WhiteboardLabels {
   shapes: string
   more: string
   delete: string
+  eraserSize: string
+  eraserWidths: Record<EraserWidth, string>
   colors: Record<ColorName, string>
   sizes: Record<ShapeSize, string>
   fills: Record<ShapeFill, string>
@@ -41,6 +46,8 @@ const LABELS: Record<'en' | 'ja' | 'zh-TW', WhiteboardLabels> = {
     shapes: 'Shapes',
     more: 'More',
     delete: 'Delete',
+    eraserSize: 'Eraser size',
+    eraserWidths: { 8: 'Small eraser', 16: 'Medium eraser', 32: 'Large eraser' },
     colors: { ink: 'Ink', red: 'Red', blue: 'Blue', green: 'Green', orange: 'Orange' },
     sizes: { s: 'Small', m: 'Medium', l: 'Large' },
     fills: { none: 'No fill', hachure: 'Hatched', solid: 'Solid' },
@@ -66,6 +73,8 @@ const LABELS: Record<'en' | 'ja' | 'zh-TW', WhiteboardLabels> = {
     shapes: '図形',
     more: 'その他',
     delete: '削除',
+    eraserSize: '消しゴムの大きさ',
+    eraserWidths: { 8: '小さい消しゴム', 16: '中くらいの消しゴム', 32: '大きい消しゴム' },
     colors: { ink: 'インク', red: '赤', blue: '青', green: '緑', orange: 'オレンジ' },
     sizes: { s: '小', m: '中', l: '大' },
     fills: { none: '塗りなし', hachure: '斜線', solid: '塗りつぶし' },
@@ -91,6 +100,8 @@ const LABELS: Record<'en' | 'ja' | 'zh-TW', WhiteboardLabels> = {
     shapes: '形狀',
     more: '更多',
     delete: '刪除',
+    eraserSize: '橡皮擦大小',
+    eraserWidths: { 8: '小橡皮擦', 16: '中橡皮擦', 32: '大橡皮擦' },
     colors: { ink: '墨色', red: '紅', blue: '藍', green: '綠', orange: '橘' },
     sizes: { s: '小', m: '中', l: '大' },
     fills: { none: '無填色', hachure: '斜線', solid: '實心' },

@@ -17,7 +17,8 @@ describe('whiteboardLabels', () => {
       for (const color of COLOR_NAMES) expect(labels.colors[color]).toBeTruthy()
       for (const size of ['s', 'm', 'l'] as const) expect(labels.sizes[size]).toBeTruthy()
       for (const fill of ['none', 'hachure', 'solid'] as const) expect(labels.fills[fill]).toBeTruthy()
-      for (const key of ['toolbar', 'style', 'undo', 'redo', 'clear', 'shapes', 'more', 'delete'] as const) {
+      for (const width of [8, 16, 32] as const) expect(labels.eraserWidths[width]).toBeTruthy()
+      for (const key of ['toolbar', 'style', 'undo', 'redo', 'clear', 'shapes', 'more', 'delete', 'eraserSize'] as const) {
         expect(labels[key]).toBeTruthy()
       }
     }
