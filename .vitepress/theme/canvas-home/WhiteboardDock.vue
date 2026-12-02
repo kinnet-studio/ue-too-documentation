@@ -264,6 +264,18 @@ onBeforeUnmount(() => {
           <span class="wb-fill" :class="fill"></span>
         </button>
       </template>
+      <template v-if="state.selection.length > 0">
+        <span class="wb-sep" aria-hidden="true"></span>
+        <button
+          type="button"
+          class="wb-option"
+          :aria-label="labels.delete"
+          :title="labels.delete"
+          data-testid="wb-delete"
+          @click="editor.deleteSelection()"
+          v-html="iconSvg('delete')"
+        ></button>
+      </template>
     </div>
     <div
       ref="toolbar"

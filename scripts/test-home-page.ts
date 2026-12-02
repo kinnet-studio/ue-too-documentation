@@ -612,6 +612,25 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     await context.close()
   },
 
+  async 'dock-delete'(browser) {
+    const { context, page } = await openHome(browser)
+    await waitForDock(page)
+    const dock = page.getByTestId('wb-dock')
+    const panel = page.getByTestId('wb-style')
+    const size = () => page.evaluate(() => window.__canvasHome!.editor.document.size)
+    await dock.getByRole('button', { name: 'Rectangle', exact: true }).click()
+    assert(!(await page.getByTestId('wb-delete').isVisible()), 'Delete shows with nothing selected')
+    await drag(page, EMPTY, { x: EMPTY.x + 120, y: EMPTY.y - 80 })
+    // The rectangle is selected after drawing
+    const del = panel.getByTestId('wb-delete')
+    assert(await del.isVisible(), 'Delete is hidden with a shape selected')
+    assert((await size()) === 1, 'the rectangle was not drawn')
+    await del.click()
+    assert((await size()) === 0, 'Delete kept the rectangle')
+    assert(!(await del.isVisible()), 'Delete stays visible with nothing selected')
+    await context.close()
+  },
+
   async 'dock-keyboard'(browser) {
     const { context, page } = await openHome(browser)
     await waitForDock(page)

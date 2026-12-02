@@ -13,6 +13,7 @@ export interface WhiteboardLabels {
   clear: string
   shapes: string
   more: string
+  delete: string
   colors: Record<ColorName, string>
   sizes: Record<ShapeSize, string>
   fills: Record<ShapeFill, string>
@@ -39,6 +40,7 @@ const LABELS: Record<'en' | 'ja' | 'zh-TW', WhiteboardLabels> = {
     clear: 'Clear the board',
     shapes: 'Shapes',
     more: 'More',
+    delete: 'Delete',
     colors: { ink: 'Ink', red: 'Red', blue: 'Blue', green: 'Green', orange: 'Orange' },
     sizes: { s: 'Small', m: 'Medium', l: 'Large' },
     fills: { none: 'No fill', hachure: 'Hatched', solid: 'Solid' },
@@ -63,6 +65,7 @@ const LABELS: Record<'en' | 'ja' | 'zh-TW', WhiteboardLabels> = {
     clear: 'ボードを消去',
     shapes: '図形',
     more: 'その他',
+    delete: '削除',
     colors: { ink: 'インク', red: '赤', blue: '青', green: '緑', orange: 'オレンジ' },
     sizes: { s: '小', m: '中', l: '大' },
     fills: { none: '塗りなし', hachure: '斜線', solid: '塗りつぶし' },
@@ -87,6 +90,7 @@ const LABELS: Record<'en' | 'ja' | 'zh-TW', WhiteboardLabels> = {
     clear: '清除畫板',
     shapes: '形狀',
     more: '更多',
+    delete: '刪除',
     colors: { ink: '墨色', red: '紅', blue: '藍', green: '綠', orange: '橘' },
     sizes: { s: '小', m: '中', l: '大' },
     fills: { none: '無填色', hachure: '斜線', solid: '實心' },
