@@ -4,7 +4,7 @@
 
 > **LoadResult** = \{ `machine`: [`PortableMachine`](../interfaces/PortableMachine.md); `ok`: `true`; `restoreReport?`: [`RestoreReport`](RestoreReport.md); \} \| \{ `errors`: readonly [`LoadError`](LoadError.md)[]; `ok`: `false`; \}
 
-定義: [being-portable/src/api-types.ts:102](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/api-types.ts#L102)
+定義: [being-portable/src/api-types.ts:102](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/api-types.ts#L102)
 
 ## 型宣言
 

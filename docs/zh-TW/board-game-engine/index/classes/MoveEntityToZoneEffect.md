@@ -2,7 +2,7 @@
 
 # 類別: MoveEntityToZoneEffect
 
-定義於: [zone-system/effect.ts:13](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/effect.ts#L13)
+定義於: [zone-system/effect.ts:13](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/effect.ts#L13)
 
 ## 實作
 
@@ -14,7 +14,7 @@
 
 > **new MoveEntityToZoneEffect**(`coordinator`, `entity`, `zoneEntity`, `addToIfZoneOrdered`): `MoveEntityToZoneEffect`
 
-定義於: [zone-system/effect.ts:19](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/effect.ts#L19)
+定義於: [zone-system/effect.ts:19](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/effect.ts#L19)
 
 #### 參數
 
@@ -44,7 +44,7 @@
 
 > **apply**(): `void`
 
-定義於: [zone-system/effect.ts:31](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/effect.ts#L31)
+定義於: [zone-system/effect.ts:31](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/effect.ts#L31)
 
 #### 回傳
 

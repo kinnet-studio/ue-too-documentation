@@ -2,7 +2,7 @@
 
 # インターフェイス: EditorOptions
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:76](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L76)
+定義: [packages/board/src/whiteboard/editor/editor.ts:76](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L76)
 
 How to set up an [Editor](../classes/Editor.md).
 
@@ -12,7 +12,7 @@ How to set up an [Editor](../classes/Editor.md).
 
 > `optional` **background**: [`EditorBackground`](EditorBackground.md)
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:91](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L91)
+定義: [packages/board/src/whiteboard/editor/editor.ts:91](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L91)
 
 ***
 
@@ -20,7 +20,7 @@ How to set up an [Editor](../classes/Editor.md).
 
 > **board**: [`Board`](../../index/classes/Board.md)
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:78](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L78)
+定義: [packages/board/src/whiteboard/editor/editor.ts:78](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L78)
 
 The board whose camera the editor draws through
 
@@ -30,7 +30,7 @@ The board whose camera the editor draws through
 
 > `optional` **canvas**: `HTMLCanvasElement`
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:83](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L83)
+定義: [packages/board/src/whiteboard/editor/editor.ts:83](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L83)
 
 The board's canvas. Pointer and key listeners attach to it and its
 window; leave it out to feed [Editor.input](../classes/Editor.md#input) yourself.
@@ -41,7 +41,7 @@ window; leave it out to feed [Editor.input](../classes/Editor.md#input) yourself
 
 > `optional` **createPath**: () => `Path2D`
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:95](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L95)
+定義: [packages/board/src/whiteboard/editor/editor.ts:95](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L95)
 
 Makes an empty path; `new Path2D()` by default (for hosts without Path2D)
 
@@ -55,7 +55,7 @@ Makes an empty path; `new Path2D()` by default (for hosts without Path2D)
 
 > `optional` **document**: [`WhiteboardDocument`](../classes/WhiteboardDocument.md)
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:85](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L85)
+定義: [packages/board/src/whiteboard/editor/editor.ts:85](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L85)
 
 The document to edit; a new empty one by default
 
@@ -65,7 +65,7 @@ The document to edit; a new empty one by default
 
 > `optional` **eraserWidth**: `number`
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:97](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L97)
+定義: [packages/board/src/whiteboard/editor/editor.ts:97](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L97)
 
 The eraser's diameter in screen pixels; [DEFAULT\_ERASER\_WIDTH](../variables/DEFAULT_ERASER_WIDTH.md) by default
 
@@ -75,7 +75,7 @@ The eraser's diameter in screen pixels; [DEFAULT\_ERASER\_WIDTH](../variables/DE
 
 > `optional` **initialTool**: `"rect"` \| `"ellipse"` \| `"arrow"` \| `"line"` \| `"pen"` \| `"text"` \| `"note"` \| `"hand"` \| `"select"` \| `"eraser"`
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:93](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L93)
+定義: [packages/board/src/whiteboard/editor/editor.ts:93](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L93)
 
 The tool picked at the start; `'hand'` by default
 
@@ -85,7 +85,7 @@ The tool picked at the start; `'hand'` by default
 
 > `optional` **overlayParent**: `HTMLElement`
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:89](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L89)
+定義: [packages/board/src/whiteboard/editor/editor.ts:89](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L89)
 
 Holds the text-editing overlay; the canvas's parent by default
 
@@ -95,7 +95,7 @@ Holds the text-editing overlay; the canvas's parent by default
 
 > `optional` **textInput**: [`TextInput`](TextInput.md)
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:87](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L87)
+定義: [packages/board/src/whiteboard/editor/editor.ts:87](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L87)
 
 Where typing happens while text is edited (see `DomTextInput`)
 
@@ -105,4 +105,4 @@ Where typing happens while text is edited (see `DomTextInput`)
 
 > `optional` **theme**: `Partial`\<[`WhiteboardTheme`](WhiteboardTheme.md)\>
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:90](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/editor/editor.ts#L90)
+定義: [packages/board/src/whiteboard/editor/editor.ts:90](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L90)

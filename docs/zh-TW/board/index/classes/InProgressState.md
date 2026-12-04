@@ -2,7 +2,7 @@
 
 # 類別: InProgressState
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:295](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L295)
+定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:295](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L295)
 
 ## Description
 
@@ -80,7 +80,7 @@ The in progress state of the touch input state machine.
 
 > `protected` **\_eventReactions**: `EventReactions`\<[`TouchEventMapping`](../type-aliases/TouchEventMapping.md), [`TouchContext`](../interfaces/TouchContext.md), [`TouchStates`](../type-aliases/TouchStates.md), [`TouchInputEventOutputMapping`](../type-aliases/TouchInputEventOutputMapping.md)\>
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:301](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L301)
+定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:301](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L301)
 
 #### 覆寫了
 
@@ -282,7 +282,7 @@ keyof `EventPayloadMapping`[]
 
 > **touchend**(`context`, `payload`): `void`
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:328](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L328)
+定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:328](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L328)
 
 #### 參數
 
@@ -304,7 +304,7 @@ keyof `EventPayloadMapping`[]
 
 > **touchmove**(`context`, `payload`): [`TouchOutputEvent`](../type-aliases/TouchOutputEvent.md)
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:321](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L321)
+定義於: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:321](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L321)
 
 #### 參數
 

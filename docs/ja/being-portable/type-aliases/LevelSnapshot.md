@@ -4,7 +4,7 @@
 
 > **LevelSnapshot** = `object`
 
-定義: [being-portable/src/format/types.ts:183](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/format/types.ts#L183)
+定義: [being-portable/src/format/types.ts:183](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L183)
 
 The running state of one machine level inside a snapshot.
 
@@ -14,7 +14,7 @@ The running state of one machine level inside a snapshot.
 
 > `readonly` `optional` **child**: `LevelSnapshot`
 
-定義: [being-portable/src/format/types.ts:186](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/format/types.ts#L186)
+定義: [being-portable/src/format/types.ts:186](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L186)
 
 ***
 
@@ -22,7 +22,7 @@ The running state of one machine level inside a snapshot.
 
 > `readonly` **context**: `Readonly`\<`Record`\<`string`, [`Value`](Value.md)\>\>
 
-定義: [being-portable/src/format/types.ts:185](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/format/types.ts#L185)
+定義: [being-portable/src/format/types.ts:185](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L185)
 
 ***
 
@@ -30,4 +30,4 @@ The running state of one machine level inside a snapshot.
 
 > `readonly` **state**: `string`
 
-定義: [being-portable/src/format/types.ts:184](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-portable/src/format/types.ts#L184)
+定義: [being-portable/src/format/types.ts:184](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L184)

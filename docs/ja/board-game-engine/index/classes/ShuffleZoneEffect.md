@@ -2,7 +2,7 @@
 
 # クラス: ShuffleZoneEffect
 
-定義: [zone-system/effect.ts:45](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/effect.ts#L45)
+定義: [zone-system/effect.ts:45](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/effect.ts#L45)
 
 ## 実装
 
@@ -14,7 +14,7 @@
 
 > **new ShuffleZoneEffect**(`_locationSystem`, `_zoneEntity`): `ShuffleZoneEffect`
 
-定義: [zone-system/effect.ts:46](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/effect.ts#L46)
+定義: [zone-system/effect.ts:46](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/effect.ts#L46)
 
 #### パラメータ
 
@@ -36,7 +36,7 @@
 
 > **apply**(): `void`
 
-定義: [zone-system/effect.ts:51](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/effect.ts#L51)
+定義: [zone-system/effect.ts:51](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/effect.ts#L51)
 
 #### 戻り値
 

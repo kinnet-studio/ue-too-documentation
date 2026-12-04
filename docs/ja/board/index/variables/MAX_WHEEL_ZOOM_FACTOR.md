@@ -4,7 +4,7 @@
 
 > `const` **MAX\_WHEEL\_ZOOM\_FACTOR**: `1.25` = `1.25`
 
-定義: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:226](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L226)
+定義: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:226](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L226)
 
 Largest zoom change a single wheel event may make: ×1.25 in, ÷1.25 out.
 

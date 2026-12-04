@@ -4,7 +4,7 @@
 
 > **convertDeltaToComplyWithRestriction**(`delta`, `camera`, `config`): `Point`
 
-定義: [packages/board/src/camera/camera-rig/pan-handler.ts:632](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-rig/pan-handler.ts#L632)
+定義: [packages/board/src/camera/camera-rig/pan-handler.ts:632](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/pan-handler.ts#L632)
 
 Transforms a movement delta to comply with axis restriction configuration.
 

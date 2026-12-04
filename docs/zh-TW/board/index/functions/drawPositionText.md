@@ -4,7 +4,7 @@
 
 > **drawPositionText**(`context`, `pos`, `cameraZoomLevel`, `alignCoordinateSystem`, `offset`, `color`): `void`
 
-定義於: [packages/board/src/utils/drawing-utils.ts:696](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/utils/drawing-utils.ts#L696)
+定義於: [packages/board/src/utils/drawing-utils.ts:696](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/drawing-utils.ts#L696)
 
 ## 參數
 

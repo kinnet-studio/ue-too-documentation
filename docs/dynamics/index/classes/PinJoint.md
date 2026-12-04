@@ -2,7 +2,7 @@
 
 # Class: PinJoint
 
-Defined in: [constraint.ts:149](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L149)
+Defined in: [constraint.ts:149](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L149)
 
 Pin joint connecting two bodies together.
 
@@ -42,7 +42,7 @@ world.addConstraint(joint);
 
 > **new PinJoint**(`bodyA`, `bodyB`, `anchorA`, `anchorB`): `PinJoint`
 
-Defined in: [constraint.ts:155](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L155)
+Defined in: [constraint.ts:155](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L155)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [constraint.ts:155](https://github.com/kinnet-studio/ue-too/blob/4a4
 
 > **enforce**(`dt`): `void`
 
-Defined in: [constraint.ts:167](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L167)
+Defined in: [constraint.ts:167](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L167)
 
 Enforces the constraint for one timestep.
 
@@ -98,7 +98,7 @@ Timestep in seconds
 
 > **solvePinJointConstraint**(`dt`): `void`
 
-Defined in: [constraint.ts:171](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/constraint.ts#L171)
+Defined in: [constraint.ts:171](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/constraint.ts#L171)
 
 #### Parameters
 

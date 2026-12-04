@@ -2,7 +2,7 @@
 
 # インターフェイス: AnimatableAttributeHelper\<T\>
 
-定義: [animatable-attribute.ts:59](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/animate/src/animatable-attribute.ts#L59)
+定義: [animatable-attribute.ts:59](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/animate/src/animatable-attribute.ts#L59)
 
 Interface for type-specific interpolation helpers.
 
@@ -40,7 +40,7 @@ The type of value being interpolated
 
 > **lerp**(`ratio`, `start`, `end`): `T`
 
-定義: [animatable-attribute.ts:68](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/animate/src/animatable-attribute.ts#L68)
+定義: [animatable-attribute.ts:68](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/animate/src/animatable-attribute.ts#L68)
 
 Interpolates between two keyframes at a given ratio.
 

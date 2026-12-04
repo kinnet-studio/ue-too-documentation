@@ -4,7 +4,7 @@
 
 > **createDefaultPanControlStates**(): `Record`\<[`PanControlStates`](../type-aliases/PanControlStates.md), `State`\<[`PanEventPayloadMapping`](../type-aliases/PanEventPayloadMapping.md), `BaseContext`, [`PanControlStates`](../type-aliases/PanControlStates.md), [`PanControlOutputMapping`](../type-aliases/PanControlOutputMapping.md)\>\>
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:402](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L402)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:402](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L402)
 
 Creates the default set of pan control states.
 

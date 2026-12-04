@@ -2,7 +2,7 @@
 
 # 介面: SelectionOverlay
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:40](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L40)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:40](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/overlay.ts#L40)
 
 What the selection overlay shows this frame.
 
@@ -12,7 +12,7 @@ What the selection overlay shows this frame.
 
 > **handles**: [`Handle`](Handle.md)[]
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:43](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L43)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/overlay.ts#L43)
 
 ***
 
@@ -20,7 +20,7 @@ What the selection overlay shows this frame.
 
 > **marquee**: [`Box`](Box.md) \| `null`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:45](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L45)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:45](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/overlay.ts#L45)
 
 The rubber band being dragged, or null
 
@@ -30,7 +30,7 @@ The rubber band being dragged, or null
 
 > **selection**: [`Box`](Box.md) \| `null`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:42](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L42)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:42](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/overlay.ts#L42)
 
 Box around the selected shapes, or null
 
@@ -40,6 +40,6 @@ Box around the selected shapes, or null
 
 > **zoom**: `number`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:47](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/render/overlay.ts#L47)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:47](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/render/overlay.ts#L47)
 
 Camera zoom, so the overlay keeps its size on screen

@@ -4,7 +4,7 @@
 
 > **deg2rad**(`deg`): `number`
 
-Defined in: [packages/board/src/camera/utils/rotation.ts:306](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/utils/rotation.ts#L306)
+Defined in: [packages/board/src/camera/utils/rotation.ts:306](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/utils/rotation.ts#L306)
 
 Converts degrees to radians.
 

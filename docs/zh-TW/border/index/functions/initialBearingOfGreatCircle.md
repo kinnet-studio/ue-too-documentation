@@ -4,7 +4,7 @@
 
 > **initialBearingOfGreatCircle**(`startCoord`, `endCoord`): `number`
 
-定義於: [greateCircle.ts:112](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/border/src/greateCircle.ts#L112)
+定義於: [greateCircle.ts:112](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/border/src/greateCircle.ts#L112)
 
 Calculate the initial bearing between two points on the Earth's surface.
 (traveling along the great circle would result in different bearing from the start point to the end point)

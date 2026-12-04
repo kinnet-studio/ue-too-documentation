@@ -2,7 +2,7 @@
 
 # 介面: TextEnv
 
-定義於: [packages/board/src/whiteboard/geometry/text.ts:21](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/geometry/text.ts#L21)
+定義於: [packages/board/src/whiteboard/geometry/text.ts:21](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/text.ts#L21)
 
 What laying out text needs: a way to measure it and the font family that
 text and notes are drawn in.
@@ -13,7 +13,7 @@ text and notes are drawn in.
 
 > **family**: `string`
 
-定義於: [packages/board/src/whiteboard/geometry/text.ts:23](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/geometry/text.ts#L23)
+定義於: [packages/board/src/whiteboard/geometry/text.ts:23](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/text.ts#L23)
 
 ***
 
@@ -21,4 +21,4 @@ text and notes are drawn in.
 
 > **measure**: [`TextMeasure`](../type-aliases/TextMeasure.md)
 
-定義於: [packages/board/src/whiteboard/geometry/text.ts:22](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/geometry/text.ts#L22)
+定義於: [packages/board/src/whiteboard/geometry/text.ts:22](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/text.ts#L22)

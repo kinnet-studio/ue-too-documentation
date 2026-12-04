@@ -2,7 +2,7 @@
 
 # 介面: SpatialIndexObject
 
-定義於: [dynamic-tree.ts:7](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L7)
+定義於: [dynamic-tree.ts:7](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/dynamic-tree.ts#L7)
 
 Object that can be indexed spatially via AABB.
 
@@ -12,7 +12,7 @@ Object that can be indexed spatially via AABB.
 
 > **AABB**: `object`
 
-定義於: [dynamic-tree.ts:8](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/dynamics/src/dynamic-tree.ts#L8)
+定義於: [dynamic-tree.ts:8](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/dynamic-tree.ts#L8)
 
 #### max
 

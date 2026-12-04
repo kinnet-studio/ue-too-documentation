@@ -4,7 +4,7 @@
 
 > **RotateByHandlerFunction** = (`delta`, `camera`, `config`) => `number`
 
-定義: [packages/board/src/camera/camera-rig/rotation-handler.ts:137](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-rig/rotation-handler.ts#L137)
+定義: [packages/board/src/camera/camera-rig/rotation-handler.ts:137](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/rotation-handler.ts#L137)
 
 Handler function type for relative "rotate by" camera operations.
 

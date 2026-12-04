@@ -2,7 +2,7 @@
 
 # 介面: Effect
 
-定義於: [action-system/effect.ts:3](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/action-system/effect.ts#L3)
+定義於: [action-system/effect.ts:3](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/action-system/effect.ts#L3)
 
 ## 方法
 
@@ -10,7 +10,7 @@
 
 > **apply**(): `void`
 
-定義於: [action-system/effect.ts:4](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/action-system/effect.ts#L4)
+定義於: [action-system/effect.ts:4](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/action-system/effect.ts#L4)
 
 #### 回傳
 

@@ -2,7 +2,7 @@
 
 # クラス: ZoneHasEntitiesNumberRangePrecondition
 
-定義: [zone-system/precondition.ts:49](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/precondition.ts#L49)
+定義: [zone-system/precondition.ts:49](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/precondition.ts#L49)
 
 ## 実装
 
@@ -14,7 +14,7 @@
 
 > **new ZoneHasEntitiesNumberRangePrecondition**(`_coordinator`, `_zoneEntity`, `_minCount`, `_maxCount`): `ZoneHasEntitiesNumberRangePrecondition`
 
-定義: [zone-system/precondition.ts:50](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/precondition.ts#L50)
+定義: [zone-system/precondition.ts:50](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/precondition.ts#L50)
 
 #### パラメータ
 
@@ -44,7 +44,7 @@
 
 > **check**(): `boolean`
 
-定義: [zone-system/precondition.ts:57](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-game-engine/src/zone-system/precondition.ts#L57)
+定義: [zone-system/precondition.ts:57](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/zone-system/precondition.ts#L57)
 
 #### 戻り値
 

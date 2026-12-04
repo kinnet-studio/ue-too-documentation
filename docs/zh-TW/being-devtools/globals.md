@@ -1,4 +1,4 @@
-# @ue-too/being-devtools v0.22.0
+# @ue-too/being-devtools v0.23.0
 
 Attachable devtools for `@ue-too/being` state machines.
 

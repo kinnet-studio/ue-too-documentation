@@ -4,7 +4,7 @@
 
 > **StateExtender**\<`E`, `C`, `S`, `O`\> = (`original`, `extension`) => [`State`](../interfaces/State.md)\<`E`, `C`, `S`, `O`\>
 
-定義: [expansion.ts:249](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/expansion.ts#L249)
+定義: [expansion.ts:249](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/expansion.ts#L249)
 
 The function [createStateExtender](../functions/createStateExtender.md) returns: [extendState](../functions/extendState.md) with the
 target generics already bound.

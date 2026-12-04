@@ -4,7 +4,7 @@
 
 > **orthoProjection**(`interestPoint`, `origin`): `object`
 
-Defined in: [projection.ts:129](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/border/src/projection.ts#L129)
+Defined in: [projection.ts:129](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/border/src/projection.ts#L129)
 
 Projects a geographic coordinate to orthographic projection.
 

@@ -4,7 +4,7 @@
 
 > **MachineGraph** = `object`
 
-定義於: [introspect.ts:42](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L42)
+定義於: [introspect.ts:42](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/introspect.ts#L42)
 
 A state machine's structure as a directed graph.
 
@@ -14,7 +14,7 @@ A state machine's structure as a directed graph.
 
 > **edges**: [`MachineGraphEdge`](MachineGraphEdge.md)[]
 
-定義於: [introspect.ts:44](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L44)
+定義於: [introspect.ts:44](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/introspect.ts#L44)
 
 ***
 
@@ -22,4 +22,4 @@ A state machine's structure as a directed graph.
 
 > **nodes**: [`MachineGraphNode`](MachineGraphNode.md)[]
 
-定義於: [introspect.ts:43](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being/src/introspect.ts#L43)
+定義於: [introspect.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/introspect.ts#L43)

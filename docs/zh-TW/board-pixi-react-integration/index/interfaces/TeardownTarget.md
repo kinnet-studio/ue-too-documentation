@@ -2,7 +2,7 @@
 
 # 介面: TeardownTarget
 
-定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:3](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L3)
+定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:3](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L3)
 
 The slice of `BaseAppComponents` the teardown needs. Structural so it can
  be unit-tested without a Pixi renderer.
@@ -13,7 +13,7 @@ The slice of `BaseAppComponents` the teardown needs. Structural so it can
 
 > **app**: `object`
 
-定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:6](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L6)
+定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:6](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L6)
 
 #### destroy()
 
@@ -43,7 +43,7 @@ The slice of `BaseAppComponents` the teardown needs. Structural so it can
 
 > **cleanup**: () => `void`
 
-定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:4](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L4)
+定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:4](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L4)
 
 #### 回傳
 
@@ -55,7 +55,7 @@ The slice of `BaseAppComponents` the teardown needs. Structural so it can
 
 > **cleanups**: () => `void`[]
 
-定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:5](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L5)
+定義於: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:5](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L5)
 
 #### 回傳
 

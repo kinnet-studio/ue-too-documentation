@@ -4,7 +4,7 @@
 
 > **ArrayElementType** = \{ `kind`: `"builtin"`; `type`: `Exclude`\<[`ComponentFieldType`](ComponentFieldType.md), `"array"`\>; \} \| \{ `kind`: `"custom"`; `typeName`: [`ComponentName`](ComponentName.md); \}
 
-定義於: [index.ts:158](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/ecs/src/index.ts#L158)
+定義於: [index.ts:158](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/ecs/src/index.ts#L158)
 
 Discriminated union for array element types.
 Supports both built-in types and custom component types.

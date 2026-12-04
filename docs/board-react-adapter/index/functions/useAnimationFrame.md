@@ -4,7 +4,7 @@
 
 > **useAnimationFrame**(`callback`): `void`
 
-Defined in: [hooks/useAnimationFrame.ts:36](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-react-adapter/src/hooks/useAnimationFrame.ts#L36)
+Defined in: [hooks/useAnimationFrame.ts:36](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-react-adapter/src/hooks/useAnimationFrame.ts#L36)
 
 Hook to run a callback on every animation frame.
 

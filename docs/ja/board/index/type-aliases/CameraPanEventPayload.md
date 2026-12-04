@@ -4,7 +4,7 @@
 
 > **CameraPanEventPayload** = `object`
 
-定義: [packages/board/src/camera/update-publisher.ts:17](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/update-publisher.ts#L17)
+定義: [packages/board/src/camera/update-publisher.ts:17](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/update-publisher.ts#L17)
 
 Payload for camera pan (position change) events.
 
@@ -14,6 +14,6 @@ Payload for camera pan (position change) events.
 
 > **diff**: `Point`
 
-定義: [packages/board/src/camera/update-publisher.ts:19](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/update-publisher.ts#L19)
+定義: [packages/board/src/camera/update-publisher.ts:19](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/update-publisher.ts#L19)
 
 The displacement vector from previous to new position

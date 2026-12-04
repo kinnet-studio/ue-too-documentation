@@ -4,7 +4,7 @@
 
 > **usePixiCanvas**\<`C`\>(): `PixiCanvasContextType`\<`C`\>
 
-定義: [board-pixi-react-integration/src/contexts/pixi/index.tsx:68](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board-pixi-react-integration/src/contexts/pixi/index.tsx#L68)
+定義: [board-pixi-react-integration/src/contexts/pixi/index.tsx:68](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-react-integration/src/contexts/pixi/index.tsx#L68)
 
 Access the PixiJS canvas context with typed components.
 

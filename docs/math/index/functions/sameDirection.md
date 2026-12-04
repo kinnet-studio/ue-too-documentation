@@ -4,7 +4,7 @@
 
 > **sameDirection**(`a`, `b`, `precision`): `boolean`
 
-Defined in: [index.ts:858](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/math/src/index.ts#L858)
+Defined in: [index.ts:858](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/math/src/index.ts#L858)
 
 Checks if two vectors point in the same direction.
 

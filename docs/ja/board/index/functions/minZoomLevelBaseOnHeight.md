@@ -4,7 +4,7 @@
 
 > **minZoomLevelBaseOnHeight**(`boundaries`, `canvasWidth`, `canvasHeight`, `cameraRotation`): `number` \| `undefined`
 
-定義: [packages/board/src/utils/zoomlevel-adjustment.ts:258](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/utils/zoomlevel-adjustment.ts#L258)
+定義: [packages/board/src/utils/zoomlevel-adjustment.ts:258](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/zoomlevel-adjustment.ts#L258)
 
 Calculates minimum zoom level based only on boundary height.
 

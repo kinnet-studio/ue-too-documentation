@@ -4,7 +4,7 @@
 
 > **PanByInputEventPayload** = `object`
 
-Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:25](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L25)
+Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:25](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L25)
 
 Payload for pan-by input events (relative panning).
 
@@ -14,6 +14,6 @@ Payload for pan-by input events (relative panning).
 
 > **diff**: `Point`
 
-Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:27](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L27)
+Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:27](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L27)
 
 Pan displacement in viewport coordinates

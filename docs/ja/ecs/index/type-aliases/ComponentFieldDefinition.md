@@ -4,7 +4,7 @@
 
 > **ComponentFieldDefinition** = [`ComponentPrimitiveField`](../interfaces/ComponentPrimitiveField.md) \| [`ComponentArrayField`](../interfaces/ComponentArrayField.md)
 
-定義: [index.ts:204](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/ecs/src/index.ts#L204)
+定義: [index.ts:204](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/ecs/src/index.ts#L204)
 
 Discriminated union for field definitions in a component schema.
 Use type guards to distinguish between primitive and array fields.

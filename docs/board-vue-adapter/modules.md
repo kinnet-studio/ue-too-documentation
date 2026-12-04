@@ -1,4 +1,4 @@
-# @ue-too/board-vue-adapter v0.22.0
+# @ue-too/board-vue-adapter v0.23.0
 
 ## Documents
 

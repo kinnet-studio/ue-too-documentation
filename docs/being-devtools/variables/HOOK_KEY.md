@@ -4,6 +4,6 @@
 
 > `const` **HOOK\_KEY**: `"__UE_TOO_BEING__"` = `'__UE_TOO_BEING__'`
 
-Defined in: [hook.ts:4](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/being-devtools/src/hook.ts#L4)
+Defined in: [hook.ts:4](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-devtools/src/hook.ts#L4)
 
 The property name installed on `window`.

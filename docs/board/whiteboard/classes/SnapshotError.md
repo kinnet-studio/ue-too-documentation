@@ -2,7 +2,7 @@
 
 # Class: SnapshotError
 
-Defined in: [packages/board/src/whiteboard/document/snapshot.ts:33](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/snapshot.ts#L33)
+Defined in: [packages/board/src/whiteboard/document/snapshot.ts:33](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/snapshot.ts#L33)
 
 Thrown when a value isn't a whiteboard snapshot this version can read.
 
@@ -16,7 +16,7 @@ Thrown when a value isn't a whiteboard snapshot this version can read.
 
 > **new SnapshotError**(`message`): `SnapshotError`
 
-Defined in: [packages/board/src/whiteboard/document/snapshot.ts:34](https://github.com/kinnet-studio/ue-too/blob/4a4921998b7e55e3297fdfd999fde6095367f473/packages/board/src/whiteboard/document/snapshot.ts#L34)
+Defined in: [packages/board/src/whiteboard/document/snapshot.ts:34](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/snapshot.ts#L34)
 
 #### Parameters
 
