@@ -870,6 +870,8 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     assert((await checked()) === 'false', `the switch opened ${await checked()}`)
     assert((await hint()) === 'Drag to pan · Scroll or pinch to zoom · Pick a tool to draw', `the keyboard + mouse hint is ${await hint()}`)
 
+    // With the select tool a plain drag doesn't pan, so the Space + drag below has to be the board's
+    await page.evaluate(() => window.__canvasHome!.editor.setTool('select'))
     await toggle.click()
     assert((await checked()) === 'true', 'clicking the switch did not turn it on')
     assert((await mode()) === 'trackpad', `the switch put the board in ${await mode()} mode`)
@@ -880,6 +882,13 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     await page.mouse.move(EMPTY.x, EMPTY.y)
     await page.keyboard.press('Space')
     assert((await checked()) === 'true', 'Space flipped the switch after a click')
+    const before = await camera(page)
+    await page.keyboard.down('Space')
+    await drag(page, EMPTY, { x: EMPTY.x + 100, y: EMPTY.y })
+    await page.keyboard.up('Space')
+    const after = await camera(page)
+    assert(after.x !== before.x, `Space + drag after clicking the switch left the camera at ${JSON.stringify(after)}`)
+    assert((await checked()) === 'true', 'Space + drag flipped the switch')
 
     await page.reload()
     await waitForCanvas(page)
@@ -899,6 +908,42 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     assert((await mode()) === 'kmt', `switching back left the board in ${await mode()} mode`)
     const saved = await page.evaluate(() => localStorage.getItem('ue-too:home-input-mode'))
     assert(saved === 'kmt', `the browser remembers ${saved}`)
+    await context.close()
+  },
+
+  // On ordinary desktop windows the switch sits beside the hint, before and after a click
+  // (the Japanese trackpad hint is the longest)
+  async 'input-mode-row'(browser) {
+    for (const [path, width] of [['', 1024], ['ja/', 1440], ['ja/', 1470]] as const) {
+      const { context, page } = await openHome(browser, path, { viewport: { width, height: 800 } })
+      await waitForDock(page)
+      const toggle = page.getByTestId('wb-input-mode')
+      for (const when of ['before', 'after'] as const) {
+        const hint = await page.getByTestId('wb-hint').boundingBox()
+        const box = await toggle.boundingBox()
+        assert(hint && box && Math.abs(hint.y - box.y) < 1, `on ${path || 'en/'} at ${width}px the switch (${JSON.stringify(box)}) is not beside the hint (${JSON.stringify(hint)}) ${when} a click`)
+        if (when === 'before') await toggle.click()
+      }
+      await context.close()
+    }
+  },
+
+  // A touch screen that also has a trackpad (an iPad with a keyboard): the switch shows and the hint follows it
+  async 'input-mode-hybrid'(browser) {
+    const context = await browser.newContext({ viewport: { width: 1180, height: 820 } })
+    await context.addInitScript(() => {
+      const real = window.matchMedia.bind(window)
+      window.matchMedia = (query: string) => (query === '(pointer: coarse)' || query === '(any-pointer: fine)' ? real('all') : real(query))
+    })
+    const page = await context.newPage()
+    await page.goto(siteUrl)
+    await waitForCanvas(page)
+    await waitForDock(page)
+    const hint = async () => (await page.getByTestId('wb-hint').textContent())?.trim()
+    assert(await page.getByTestId('wb-input-mode').isVisible(), 'the switch is hidden on a touch screen with a trackpad')
+    assert((await hint()) === 'Drag to pan · Scroll or pinch to zoom · Pick a tool to draw', `the keyboard + mouse hint is ${await hint()}`)
+    await page.getByTestId('wb-input-mode').click()
+    assert((await hint()) === 'Swipe or drag to pan · Pinch to zoom · Pick a tool to draw', `after switching to trackpad the hint is ${await hint()}`)
     await context.close()
   },
 

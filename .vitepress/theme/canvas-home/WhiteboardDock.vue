@@ -57,17 +57,15 @@ const narrowQuery = typeof window === 'undefined' ? null : window.matchMedia('(m
 const narrow = ref(narrowQuery?.matches ?? false)
 const groups = computed(() => (narrow.value ? NARROW : WIDE))
 
-// The input mode switch shows wherever there's a mouse or trackpad; a touch
-// screen as the main pointer gets the touch hint
+// The input mode switch, and a hint that follows it, show wherever there's a
+// mouse or trackpad (a touch screen with a trackpad too); touch-only devices
+// get the touch hint
 const fineQuery = typeof window === 'undefined' ? null : window.matchMedia('(any-pointer: fine)')
-const coarseQuery = typeof window === 'undefined' ? null : window.matchMedia('(pointer: coarse)')
 const finePointer = ref(fineQuery?.matches ?? true)
-const coarse = ref(coarseQuery?.matches ?? false)
 const onFineChange = (event: MediaQueryListEvent) => (finePointer.value = event.matches)
-const onCoarseChange = (event: MediaQueryListEvent) => (coarse.value = event.matches)
 
 const trackpad = computed(() => inputMode.value === 'trackpad')
-const hint = computed(() => (coarse.value ? labels.value.hints.touch : labels.value.hints[inputMode.value]))
+const hint = computed(() => (finePointer.value ? labels.value.hints[inputMode.value] : labels.value.hints.touch))
 
 function toggleInputMode() {
   inputMode.value = trackpad.value ? 'kmt' : 'trackpad'
@@ -227,7 +225,6 @@ onMounted(() => {
   state.value = editor.getState()
   narrowQuery?.addEventListener('change', onNarrowChange)
   fineQuery?.addEventListener('change', onFineChange)
-  coarseQuery?.addEventListener('change', onCoarseChange)
   document.addEventListener('pointerdown', onDocumentPointerDown)
   observer = new ResizeObserver(reportInset)
   if (stack.value) observer.observe(stack.value)
@@ -239,7 +236,6 @@ onBeforeUnmount(() => {
   stopEditor()
   narrowQuery?.removeEventListener('change', onNarrowChange)
   fineQuery?.removeEventListener('change', onFineChange)
-  coarseQuery?.removeEventListener('change', onCoarseChange)
   document.removeEventListener('pointerdown', onDocumentPointerDown)
   observer?.disconnect()
   window.removeEventListener('resize', reportInset)
@@ -419,6 +415,10 @@ onBeforeUnmount(() => {
   flex-direction: column;
   align-items: center;
   gap: 10px;
+  /* As wide as its widest row, rather than the half of the window right of
+     left: 50%, so the hint and the switch share a line until the window
+     itself is too narrow */
+  width: max-content;
   max-width: calc(100vw - 16px);
 }
 
