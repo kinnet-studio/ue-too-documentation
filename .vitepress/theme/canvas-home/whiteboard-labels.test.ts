@@ -21,6 +21,19 @@ describe('whiteboardLabels', () => {
       for (const key of ['toolbar', 'style', 'undo', 'redo', 'clear', 'shapes', 'more', 'delete', 'eraserSize'] as const) {
         expect(labels[key]).toBeTruthy()
       }
+      for (const mode of ['kmt', 'trackpad'] as const) expect(labels.inputMode[mode]).toBeTruthy()
+      for (const device of ['kmt', 'trackpad', 'touch'] as const) expect(labels.hints[device]).toBeTruthy()
     }
+  })
+
+  test('names the input modes and gives a hint for each', () => {
+    expect(whiteboardLabels('en-US').inputMode).toEqual({ kmt: 'Keyboard + Mouse', trackpad: 'Trackpad' })
+    expect(whiteboardLabels('ja').inputMode.trackpad).toBe('トラックパッド')
+    expect(whiteboardLabels('zh-TW').inputMode.kmt).toBe('鍵盤與滑鼠')
+    expect(whiteboardLabels('en-US').hints).toEqual({
+      kmt: 'Drag to pan · Scroll or pinch to zoom · Pick a tool to draw',
+      trackpad: 'Swipe or drag to pan · Pinch to zoom · Pick a tool to draw',
+      touch: 'Drag to pan · Pinch to zoom · Pick a tool to draw',
+    })
   })
 })
