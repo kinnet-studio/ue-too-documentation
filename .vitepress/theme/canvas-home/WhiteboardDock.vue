@@ -1,10 +1,11 @@
 <script setup lang="ts">
 /**
  * The drawing dock at the bottom of the home page: a toolbar of the
- * whiteboard's tools, with the pan and zoom hint above it, or the style panel
- * while a drawing tool is picked or shapes are selected (the eraser's sizes
- * while the eraser is picked). Rendered once the
- * canvas is up (CanvasHome.vue loads it on demand, with the whiteboard).
+ * whiteboard's tools, with the pan and zoom hint and the keyboard + mouse /
+ * trackpad switch above it, or the style panel while a drawing tool is picked
+ * or shapes are selected (the eraser's sizes while the eraser is picked).
+ * Rendered once the canvas is up (CanvasHome.vue loads it on demand, with the
+ * whiteboard).
  */
 import {
   COLOR_NAMES,
@@ -17,11 +18,9 @@ import {
 import { useData } from 'vitepress'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import { iconSvg, type DockIcon } from './dock-icons'
-import { canvasHome } from './state'
+import { canvasHome, inputMode } from './state'
 import { type EraserWidth, whiteboardLabels } from './whiteboard-labels'
 import { DARK_COLORS, LIGHT_COLORS } from './whiteboard-theme'
-
-const props = defineProps<{ hint: string }>()
 
 const { lang, isDark } = useData()
 const labels = computed(() => whiteboardLabels(lang.value))
@@ -57,6 +56,20 @@ const NARROW: Item[][] = [['hand', 'select'], ['shapes', 'pen', 'text', 'note', 
 const narrowQuery = typeof window === 'undefined' ? null : window.matchMedia('(max-width: 639px)')
 const narrow = ref(narrowQuery?.matches ?? false)
 const groups = computed(() => (narrow.value ? NARROW : WIDE))
+
+// The input mode switch, and a hint that follows it, show wherever there's a
+// mouse or trackpad (a touch screen with a trackpad too); touch-only devices
+// get the touch hint
+const fineQuery = typeof window === 'undefined' ? null : window.matchMedia('(any-pointer: fine)')
+const finePointer = ref(fineQuery?.matches ?? true)
+const onFineChange = (event: MediaQueryListEvent) => (finePointer.value = event.matches)
+
+const trackpad = computed(() => inputMode.value === 'trackpad')
+const hint = computed(() => (finePointer.value ? labels.value.hints[inputMode.value] : labels.value.hints.touch))
+
+function toggleInputMode() {
+  inputMode.value = trackpad.value ? 'kmt' : 'trackpad'
+}
 
 // The shape tool the Shapes button stands for on narrow screens
 const lastShape = ref<ToolName>('rect')
@@ -211,6 +224,7 @@ onMounted(() => {
   stopEditor = editor.subscribe(next => (state.value = next))
   state.value = editor.getState()
   narrowQuery?.addEventListener('change', onNarrowChange)
+  fineQuery?.addEventListener('change', onFineChange)
   document.addEventListener('pointerdown', onDocumentPointerDown)
   observer = new ResizeObserver(reportInset)
   if (stack.value) observer.observe(stack.value)
@@ -221,6 +235,7 @@ onMounted(() => {
 onBeforeUnmount(() => {
   stopEditor()
   narrowQuery?.removeEventListener('change', onNarrowChange)
+  fineQuery?.removeEventListener('change', onFineChange)
   document.removeEventListener('pointerdown', onDocumentPointerDown)
   observer?.disconnect()
   window.removeEventListener('resize', reportInset)
@@ -229,7 +244,23 @@ onBeforeUnmount(() => {
 
 <template>
   <div ref="stack" class="wb-stack" data-testid="wb-stack" @click="onStackClick">
-    <div v-show="!showPanel" class="wb-hint" data-testid="wb-hint">{{ props.hint }}</div>
+    <div v-show="!showPanel" class="wb-hint-row" data-testid="wb-hint-row">
+      <div class="wb-hint" data-testid="wb-hint">{{ hint }}</div>
+      <button
+        v-if="finePointer"
+        type="button"
+        role="switch"
+        class="wb-mode"
+        :aria-checked="String(trackpad)"
+        :aria-label="labels.inputMode.trackpad"
+        data-testid="wb-input-mode"
+        @click="toggleInputMode"
+      >
+        <span class="wb-mode-label" :class="{ on: !trackpad }" aria-hidden="true">{{ labels.inputMode.kmt }}</span>
+        <span class="wb-mode-track" aria-hidden="true"><span class="wb-mode-knob"></span></span>
+        <span class="wb-mode-label" :class="{ on: trackpad }" aria-hidden="true">{{ labels.inputMode.trackpad }}</span>
+      </button>
+    </div>
     <div
       v-show="showPanel"
       class="wb-bar wb-panel"
@@ -384,6 +415,10 @@ onBeforeUnmount(() => {
   flex-direction: column;
   align-items: center;
   gap: 10px;
+  /* As wide as its widest row, rather than the half of the window right of
+     left: 50%, so the hint and the switch share a line until the window
+     itself is too narrow */
+  width: max-content;
   max-width: calc(100vw - 16px);
 }
 
@@ -402,6 +437,80 @@ onBeforeUnmount(() => {
   max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+/* The hint and the input mode switch, side by side; a window too narrow for
+   both puts the switch on its own line */
+.wb-hint-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+/* The examples site's switch (examples.ue-too.dev), in a pill like the hint */
+.wb-mode {
+  flex: none;
+  height: 30px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 15px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.wb-mode:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.wb-mode:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.wb-mode-label.on {
+  color: var(--vp-c-text-1);
+}
+
+.wb-mode-track {
+  position: relative;
+  flex: none;
+  width: 30px;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--vp-c-brand-1);
+}
+
+.wb-mode-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease;
+}
+
+.wb-mode[aria-checked='true'] .wb-mode-knob {
+  transform: translateX(12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wb-mode-knob {
+    transition: none;
+  }
 }
 
 .wb-bar {

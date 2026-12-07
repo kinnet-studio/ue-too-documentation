@@ -10,7 +10,7 @@
  * CanvasHome.vue, so only the home page downloads the board.
  */
 
-import { Board, type CameraMuxWithAnimationAndLock, createZoomPanPath, type ZoomPanPath } from '@ue-too/board'
+import { Board, type CameraMuxWithAnimationAndLock, createZoomPanPath, type KmtInputMode, type ZoomPanPath } from '@ue-too/board'
 import { Editor, type WhiteboardDocument, type WhiteboardTheme } from '@ue-too/board/whiteboard'
 import { backPillRect, inRect, isAway, PILL_HEIGHT, type Rect, type View } from './back-to-start'
 import { hitButton, layoutHero, type HeroButton, type HeroContent, type HeroLayout, type Measure } from './hero-layout'
@@ -28,6 +28,8 @@ export interface CanvasHomeOptions {
   document: WhiteboardDocument
   /** Colours and font for the drawing (see whiteboard-theme.ts) */
   theme: Partial<WhiteboardTheme>
+  /** Whether a plain scroll zooms (keyboard + mouse) or pans (trackpad) */
+  inputMode: KmtInputMode
   /** A hero button was clicked; `newTab` for Ctrl/Cmd/Shift or a middle click */
   onActivate: (index: number, newTab: boolean) => void
   /** Drawing failed; the canvas has already been torn down */
@@ -44,6 +46,10 @@ export interface CanvasHomeHandle {
   setFocused(index: number): void
   /** Flies the camera back to the view the page opened with */
   goBack(): void
+  /** Switches between keyboard + mouse (a plain scroll zooms) and trackpad (a plain scroll pans, a pinch zooms) */
+  setInputMode(mode: KmtInputMode): void
+  /** The board's input mode (for tests) */
+  inputMode(): 'kmt' | 'trackpad' | 'TBD'
   /** Shows the Back to start pill with a focus ring while its HTML copy has focus */
   setBackFocused(focused: boolean): void
   /**
@@ -147,6 +153,7 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
   board.camera.boundaries = { min: { x: -PAN_LIMIT, y: -PAN_LIMIT }, max: { x: PAN_LIMIT, y: PAN_LIMIT } }
   board.camera.setMinZoomLevel(MIN_ZOOM)
   board.camera.setMaxZoomLevel(MAX_ZOOM)
+  board.setInputMode(options.inputMode)
   const rig = board.getCameraRig()
   const mux = board.cameraMux as CameraMuxWithAnimationAndLock
 
@@ -522,6 +529,12 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
       }
     },
     goBack,
+    setInputMode(mode) {
+      board.setInputMode(mode)
+    },
+    inputMode() {
+      return board.inputMode
+    },
     setBackFocused(focusedNow) {
       backFocused = focusedNow
     },

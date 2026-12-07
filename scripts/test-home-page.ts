@@ -365,6 +365,25 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     await context.close()
   },
 
+  // A remembered trackpad choice: the board opens in trackpad mode, where a plain scroll pans
+  async 'input-mode-stored'(browser) {
+    const context = await browser.newContext({ viewport: { width: 1400, height: 1000 } })
+    await context.addInitScript(() => localStorage.setItem('ue-too:home-input-mode', 'trackpad'))
+    const page = await context.newPage()
+    await page.goto(siteUrl)
+    await waitForCanvas(page)
+    const mode = await page.evaluate(() => window.__canvasHome!.inputMode())
+    assert(mode === 'trackpad', `the board opened in ${mode} mode`)
+    const before = await camera(page)
+    await page.mouse.move(700, 500)
+    await page.mouse.wheel(0, 200)
+    await page.waitForTimeout(100)
+    const after = await camera(page)
+    near(after.zoom, before.zoom, 1e-6, 'zoom after a plain scroll in trackpad mode')
+    assert(after.x !== before.x || after.y !== before.y, `a plain scroll in trackpad mode left the camera at ${JSON.stringify(after)}`)
+    await context.close()
+  },
+
   // There's room to draw: the camera can travel 4,000 world units from the hero
   async 'pan-room'(browser) {
     const { context, page } = await openHome(browser)
@@ -835,6 +854,134 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
       const { context, page } = await openHome(browser, path)
       await waitForDock(page)
       assert(await page.getByTestId('wb-dock').getByRole('button', { name: note }).isVisible(), `${path} has no ${note} button`)
+      await context.close()
+    }
+  },
+
+  // The keyboard + mouse / trackpad switch beside the hint: sets the board's mode, changes the hint, is remembered
+  async 'input-mode'(browser) {
+    const { context, page } = await openHome(browser)
+    await waitForDock(page)
+    const toggle = page.getByTestId('wb-input-mode')
+    const checked = () => toggle.getAttribute('aria-checked')
+    const hint = async () => (await page.getByTestId('wb-hint').textContent())?.trim()
+    const mode = () => page.evaluate(() => window.__canvasHome!.inputMode())
+    assert(await page.getByRole('switch', { name: 'Trackpad' }).isVisible(), 'there is no Trackpad switch')
+    assert((await checked()) === 'false', `the switch opened ${await checked()}`)
+    assert((await hint()) === 'Drag to pan · Scroll or pinch to zoom · Pick a tool to draw', `the keyboard + mouse hint is ${await hint()}`)
+
+    // With the select tool a plain drag doesn't pan, so the Space + drag below has to be the board's
+    await page.evaluate(() => window.__canvasHome!.editor.setTool('select'))
+    await toggle.click()
+    assert((await checked()) === 'true', 'clicking the switch did not turn it on')
+    assert((await mode()) === 'trackpad', `the switch put the board in ${await mode()} mode`)
+    assert((await hint()) === 'Swipe or drag to pan · Pinch to zoom · Pick a tool to draw', `the trackpad hint is ${await hint()}`)
+    // It lets go of focus, so Space is the board's again
+    const focused = await page.evaluate(() => document.activeElement?.getAttribute('data-testid'))
+    assert(focused !== 'wb-input-mode', 'the switch kept focus after a click')
+    await page.mouse.move(EMPTY.x, EMPTY.y)
+    await page.keyboard.press('Space')
+    assert((await checked()) === 'true', 'Space flipped the switch after a click')
+    const before = await camera(page)
+    await page.keyboard.down('Space')
+    await drag(page, EMPTY, { x: EMPTY.x + 100, y: EMPTY.y })
+    await page.keyboard.up('Space')
+    const after = await camera(page)
+    assert(after.x !== before.x, `Space + drag after clicking the switch left the camera at ${JSON.stringify(after)}`)
+    assert((await checked()) === 'true', 'Space + drag flipped the switch')
+
+    await page.reload()
+    await waitForCanvas(page)
+    await waitForDock(page)
+    assert((await checked()) === 'true', 'the switch forgot trackpad after a reload')
+    assert((await mode()) === 'trackpad', `after a reload the board is in ${await mode()} mode`)
+
+    // A drawing tool swaps the hint row for the style panel; Hand brings it back as it was
+    const dock = page.getByTestId('wb-dock')
+    await dock.getByRole('button', { name: 'Pen', exact: true }).click()
+    assert(!(await toggle.isVisible()), 'the switch shows with a drawing tool')
+    await dock.getByRole('button', { name: 'Hand', exact: true }).click()
+    assert(await toggle.isVisible(), 'the switch did not come back with the hand tool')
+    assert((await checked()) === 'true', 'the switch lost its state behind the style panel')
+
+    await toggle.click()
+    assert((await mode()) === 'kmt', `switching back left the board in ${await mode()} mode`)
+    const saved = await page.evaluate(() => localStorage.getItem('ue-too:home-input-mode'))
+    assert(saved === 'kmt', `the browser remembers ${saved}`)
+    await context.close()
+  },
+
+  // On ordinary desktop windows the switch sits beside the hint, before and after a click
+  // (the Japanese trackpad hint is the longest)
+  async 'input-mode-row'(browser) {
+    for (const [path, width] of [['', 1024], ['ja/', 1440], ['ja/', 1470]] as const) {
+      const { context, page } = await openHome(browser, path, { viewport: { width, height: 800 } })
+      await waitForDock(page)
+      const toggle = page.getByTestId('wb-input-mode')
+      for (const when of ['before', 'after'] as const) {
+        const hint = await page.getByTestId('wb-hint').boundingBox()
+        const box = await toggle.boundingBox()
+        assert(hint && box && Math.abs(hint.y - box.y) < 1, `on ${path || 'en/'} at ${width}px the switch (${JSON.stringify(box)}) is not beside the hint (${JSON.stringify(hint)}) ${when} a click`)
+        if (when === 'before') await toggle.click()
+      }
+      await context.close()
+    }
+  },
+
+  // A touch screen that also has a trackpad (an iPad with a keyboard): the switch shows and the hint follows it
+  async 'input-mode-hybrid'(browser) {
+    const context = await browser.newContext({ viewport: { width: 1180, height: 820 } })
+    await context.addInitScript(() => {
+      const real = window.matchMedia.bind(window)
+      window.matchMedia = (query: string) => (query === '(pointer: coarse)' || query === '(any-pointer: fine)' ? real('all') : real(query))
+    })
+    const page = await context.newPage()
+    await page.goto(siteUrl)
+    await waitForCanvas(page)
+    await waitForDock(page)
+    const hint = async () => (await page.getByTestId('wb-hint').textContent())?.trim()
+    assert(await page.getByTestId('wb-input-mode').isVisible(), 'the switch is hidden on a touch screen with a trackpad')
+    assert((await hint()) === 'Drag to pan · Scroll or pinch to zoom · Pick a tool to draw', `the keyboard + mouse hint is ${await hint()}`)
+    await page.getByTestId('wb-input-mode').click()
+    assert((await hint()) === 'Swipe or drag to pan · Pinch to zoom · Pick a tool to draw', `after switching to trackpad the hint is ${await hint()}`)
+    await context.close()
+  },
+
+  // A narrow desktop window wraps the hint row rather than pushing anything off screen
+  async 'input-mode-narrow'(browser) {
+    const width = 360
+    const { context, page } = await openHome(browser, '', { viewport: { width, height: 800 } })
+    await waitForDock(page)
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+    assert(overflow === 0, `the page scrolls sideways by ${overflow}px`)
+    for (const testId of ['wb-input-mode', 'wb-hint', 'wb-dock']) {
+      const box = await page.getByTestId(testId).boundingBox()
+      assert(box && box.x >= 0 && box.x + box.width <= width, `at ${width}px ${testId} is ${JSON.stringify(box)}`)
+    }
+    // Back to start still sits above the taller column
+    await drag(page, { x: 180, y: 300 }, { x: 300, y: 380 })
+    await page.waitForTimeout(100)
+    const back = await backRect(page)
+    const stack = await page.getByTestId('wb-stack').boundingBox()
+    assert(back && stack && back.y + back.height <= stack.y, `Back to start (${JSON.stringify(back)}) overlaps the column (${JSON.stringify(stack)})`)
+    await context.close()
+  },
+
+  // Touch-only devices have nothing to switch: no switch, and the touch hint
+  async 'input-mode-phone'(browser) {
+    const { context, page } = await openHome(browser, '', PHONE)
+    await waitForDock(page)
+    assert(!(await page.getByTestId('wb-input-mode').isVisible()), 'the input mode switch shows on a phone')
+    const hint = (await page.getByTestId('wb-hint').textContent())?.trim()
+    assert(hint === 'Drag to pan · Pinch to zoom · Pick a tool to draw', `the phone hint is ${hint}`)
+    await context.close()
+  },
+
+  async 'input-mode-locales'(browser) {
+    for (const [path, name] of [['ja/', 'トラックパッド'], ['zh-TW/', '觸控板']] as const) {
+      const { context, page } = await openHome(browser, path)
+      await waitForDock(page)
+      assert(await page.getByRole('switch', { name }).isVisible(), `${path} has no ${name} switch`)
       await context.close()
     }
   },
