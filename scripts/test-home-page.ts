@@ -365,6 +365,25 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     await context.close()
   },
 
+  // A remembered trackpad choice: the board opens in trackpad mode, where a plain scroll pans
+  async 'input-mode-stored'(browser) {
+    const context = await browser.newContext({ viewport: { width: 1400, height: 1000 } })
+    await context.addInitScript(() => localStorage.setItem('ue-too:home-input-mode', 'trackpad'))
+    const page = await context.newPage()
+    await page.goto(siteUrl)
+    await waitForCanvas(page)
+    const mode = await page.evaluate(() => window.__canvasHome!.inputMode())
+    assert(mode === 'trackpad', `the board opened in ${mode} mode`)
+    const before = await camera(page)
+    await page.mouse.move(700, 500)
+    await page.mouse.wheel(0, 200)
+    await page.waitForTimeout(100)
+    const after = await camera(page)
+    near(after.zoom, before.zoom, 1e-6, 'zoom after a plain scroll in trackpad mode')
+    assert(after.x !== before.x || after.y !== before.y, `a plain scroll in trackpad mode left the camera at ${JSON.stringify(after)}`)
+    await context.close()
+  },
+
   // There's room to draw: the camera can travel 4,000 world units from the hero
   async 'pan-room'(browser) {
     const { context, page } = await openHome(browser)

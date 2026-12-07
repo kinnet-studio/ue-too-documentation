@@ -9,7 +9,8 @@ import { useData } from 'vitepress'
 import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { CanvasHomeHandle } from './canvas-home'
 import type { HeroContent } from './hero-layout'
-import { backLabel, canvasHome } from './state'
+import { loadInputMode, saveInputMode } from './input-mode'
+import { backLabel, canvasHome, inputMode } from './state'
 import { whiteboardTheme } from './whiteboard-theme'
 import type { BoardSaver } from './whiteboard-storage'
 
@@ -42,6 +43,8 @@ const { frontmatter, isDark, lang } = useData()
 const canvasEl = ref<HTMLCanvasElement>()
 let handle: CanvasHomeHandle | null = null
 let saver: BoardSaver | null = null
+// Where the drawing and the input mode are kept, or null where storage is blocked
+let store: Storage | null = null
 // Stops reloading the drawing when another tab saves it
 let stopWatching = () => {}
 let unmounted = false
@@ -120,13 +123,15 @@ onMounted(async () => {
       import('./whiteboard-storage'),
     ])
     if (unmounted || !canvasEl.value) return
-    const store = storage.browserStorage()
+    store = storage.browserStorage()
     const drawing = storage.loadBoard(store)
+    inputMode.value = loadInputMode(store)
     handle = mountCanvasHome(canvasEl.value, {
       content: content(),
       backLabel: backLabel(lang.value),
       document: drawing,
       theme: theme(),
+      inputMode: inputMode.value,
       onActivate: activate,
       onError: fallBack,
     })
@@ -140,6 +145,11 @@ onMounted(async () => {
 })
 
 watch(isDark, () => nextTick(() => handle?.refreshTheme(theme())))
+// The dock's switch sets the mode; the board follows it and the browser remembers it
+watch(inputMode, mode => {
+  handle?.setInputMode(mode)
+  saveInputMode(store, mode)
+})
 watch([() => frontmatter.value.hero, lang], () => handle?.setContent(content(), backLabel(lang.value)))
 
 onBeforeUnmount(() => {
