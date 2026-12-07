@@ -6,7 +6,7 @@
  * focusing one draws a focus ring on the canvas.
  */
 import { useData } from 'vitepress'
-import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { CanvasHomeHandle } from './canvas-home'
 import type { HeroContent } from './hero-layout'
 import { loadInputMode, saveInputMode } from './input-mode'
@@ -19,21 +19,6 @@ interface HeroFrontmatter {
   text?: string
   tagline?: string
   actions?: { text?: string; theme?: string }[]
-}
-
-const HINTS: Record<'en' | 'ja' | 'zh-TW', { fine: string; touch: string }> = {
-  en: {
-    fine: 'Drag to pan · Scroll or pinch to zoom · Pick a tool to draw',
-    touch: 'Drag to pan · Pinch to zoom · Pick a tool to draw',
-  },
-  ja: {
-    fine: 'ドラッグで移動 · スクロールかピンチでズーム · ツールを選んで描く',
-    touch: 'ドラッグで移動 · ピンチでズーム · ツールを選んで描く',
-  },
-  'zh-TW': {
-    fine: '拖曳平移 · 滾輪或雙指縮放 · 選擇工具開始畫',
-    touch: '拖曳平移 · 雙指縮放 · 選擇工具開始畫',
-  },
 }
 
 // The drawing dock loads with the canvas, so other pages never download the whiteboard
@@ -56,13 +41,6 @@ const flushDrawing = () => saver?.flush()
 function theme() {
   const brand = getComputedStyle(document.documentElement).getPropertyValue('--vp-c-brand-1').trim()
   return whiteboardTheme(isDark.value, brand, getComputedStyle(document.body).fontFamily)
-}
-
-const hintText = computed(() => hint(lang.value))
-
-function hint(lang: string): string {
-  const locale = lang.startsWith('ja') ? 'ja' : lang === 'zh-TW' ? 'zh-TW' : 'en'
-  return HINTS[locale][matchMedia('(pointer: coarse)').matches ? 'touch' : 'fine']
 }
 
 // Hero frontmatter is rendered as HTML, so it may hold tags and entities
@@ -170,7 +148,7 @@ onBeforeUnmount(() => {
 
 <template>
   <canvas ref="canvasEl" class="canvas-home" data-testid="canvas-home" aria-hidden="true"></canvas>
-  <WhiteboardDock v-if="canvasHome" :hint="hintText" />
+  <WhiteboardDock v-if="canvasHome" />
 </template>
 
 <style scoped>
