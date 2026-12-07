@@ -24,6 +24,8 @@ Static files that every version serves, like the logo and favicons, live in `.vi
 - Try the version menu locally: build with `DOCS_SITE_URL=http://localhost:4173/ bun run docs:build`, then `bun run docs:preview`
 - Drop an old version: delete its folder and remove it from `versions.json`
 
+Every version adds a full build to the deployed site, which GitHub Pages refuses past 10 GB. Each version's site data and page hash map go in one shared script (`metaChunk` in `.vitepress/config.ts`) rather than in every page, which keeps a version to about 0.4 GB (2.2 GB for v0.18–v0.23); inlined, the same six versions came to 11.4 GB.
+
 ## Release updates
 
 Each ue-too release opens a PR here that runs `bun run docs:import <version> <ue-too docs dir>`:

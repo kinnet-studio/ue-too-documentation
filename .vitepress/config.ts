@@ -303,6 +303,11 @@ export default defineConfigWithTheme<ThemeConfig>({
   srcDir,
   base,
   outDir: `.vitepress/dist/${versionPath(versions, docsVersion)}`,
+  // Put the site data (every locale's sidebar) and the page hash map in one
+  // shared script instead of inlining them in every page: with ~3,600 pages a
+  // version, inlining them took each version's build to ~2 GB and the site
+  // past GitHub Pages' 10 GB deploy limit. With this, a version is ~0.4 GB.
+  metaChunk: true,
 
   vite: {
     // One public folder (logo, favicons) for every version, instead of a
