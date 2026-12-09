@@ -4,7 +4,7 @@
 
 > **Services** = `object`
 
-定義: [being-portable/src/host.ts:32](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L32)
+定義: [being-portable/src/host.ts:32](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L32)
 
 Sources of randomness and time for `randomInt` and `now`.
 
@@ -14,7 +14,7 @@ Sources of randomness and time for `randomInt` and `now`.
 
 > `readonly` **now**: () => `number`
 
-定義: [being-portable/src/host.ts:36](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L36)
+定義: [being-portable/src/host.ts:36](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L36)
 
 A finite number, usually milliseconds.
 
@@ -28,7 +28,7 @@ A finite number, usually milliseconds.
 
 > `readonly` **random**: () => `number`
 
-定義: [being-portable/src/host.ts:34](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L34)
+定義: [being-portable/src/host.ts:34](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L34)
 
 A number in `[0, 1)`.
 

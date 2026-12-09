@@ -1,4 +1,4 @@
-# @ue-too/board-pixi-react-integration v0.23.0
+# @ue-too/board-pixi-react-integration v0.23.1
 
 ## ドキュメント
 

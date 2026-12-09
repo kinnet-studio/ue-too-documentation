@@ -4,7 +4,7 @@
 
 > **Branch** = `object`
 
-定義: [being-portable/src/format/types.ts:81](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L81)
+定義: [being-portable/src/format/types.ts:81](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/format/types.ts#L81)
 
 A conditional transition, checked after `do`.
 
@@ -14,7 +14,7 @@ A conditional transition, checked after `do`.
 
 > `readonly` **if**: [`GuardRef`](GuardRef.md)
 
-定義: [being-portable/src/format/types.ts:81](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L81)
+定義: [being-portable/src/format/types.ts:81](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/format/types.ts#L81)
 
 ***
 
@@ -22,4 +22,4 @@ A conditional transition, checked after `do`.
 
 > `readonly` **target**: `string`
 
-定義: [being-portable/src/format/types.ts:81](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/format/types.ts#L81)
+定義: [being-portable/src/format/types.ts:81](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/format/types.ts#L81)

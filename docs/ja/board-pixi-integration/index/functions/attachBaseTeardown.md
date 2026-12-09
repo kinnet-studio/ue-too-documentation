@@ -4,7 +4,7 @@
 
 > **attachBaseTeardown**\<`T`\>(`components`): `T` & `object`
 
-定義: [base-teardown.ts:26](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/base-teardown.ts#L26)
+定義: [base-teardown.ts:26](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/base-teardown.ts#L26)
 
 Attaches the base teardown to a components object and returns THAT SAME
  object with `cleanup` set.

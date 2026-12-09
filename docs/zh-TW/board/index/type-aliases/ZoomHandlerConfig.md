@@ -4,7 +4,7 @@
 
 > **ZoomHandlerConfig** = [`ZoomHandlerClampConfig`](ZoomHandlerClampConfig.md) & [`ZoomHandlerRestrictConfig`](ZoomHandlerRestrictConfig.md)
 
-定義於: [packages/board/src/camera/camera-rig/zoom-handler.ts:20](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/zoom-handler.ts#L20)
+定義於: [packages/board/src/camera/camera-rig/zoom-handler.ts:20](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/zoom-handler.ts#L20)
 
 Combined configuration for zoom handler behavior, merging restriction and clamping settings.
 

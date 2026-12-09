@@ -4,7 +4,7 @@
 
 > **KmtInputMode** = `"kmt"` \| `"trackpad"`
 
-定義: [packages/board/src/input-interpretation/input-state-machine/kmt-input-context.ts:596](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/kmt-input-context.ts#L596)
+定義: [packages/board/src/input-interpretation/input-state-machine/kmt-input-context.ts:596](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/kmt-input-context.ts#L596)
 
 The input device a KMT board is set up for.
 

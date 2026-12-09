@@ -4,7 +4,7 @@
 
 > **translationWidthOf**(`boundaries`): `number` \| `undefined`
 
-Defined in: [packages/board/src/camera/utils/position.ts:300](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/utils/position.ts#L300)
+Defined in: [packages/board/src/camera/utils/position.ts:300](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/utils/position.ts#L300)
 
 Calculates the width (x-axis span) of the boundaries.
 

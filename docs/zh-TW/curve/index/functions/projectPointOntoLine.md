@@ -4,7 +4,7 @@
 
 > **projectPointOntoLine**(`point`, `lineStartPoint`, `lineEndPoint`): `object`
 
-定義於: [packages/curve/src/line.ts:146](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/curve/src/line.ts#L146)
+定義於: [packages/curve/src/line.ts:146](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/line.ts#L146)
 
 ## 參數
 

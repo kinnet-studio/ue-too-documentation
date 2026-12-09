@@ -4,7 +4,7 @@
 
 > `const` **numberHelperFunctions**: [`AnimatableAttributeHelper`](../interfaces/AnimatableAttributeHelper.md)\<`number`\>
 
-定義: [animatable-attribute.ts:132](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/animate/src/animatable-attribute.ts#L132)
+定義: [animatable-attribute.ts:132](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/animate/src/animatable-attribute.ts#L132)
 
 Built-in interpolation helper for animating number values.
 

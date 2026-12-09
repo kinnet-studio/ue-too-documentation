@@ -2,7 +2,7 @@
 
 # インターフェイス: ShapeStyle
 
-定義: [packages/board/src/whiteboard/document/types.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L43)
+定義: [packages/board/src/whiteboard/document/types.ts:43](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/types.ts#L43)
 
 The style every shape carries.
 
@@ -12,7 +12,7 @@ The style every shape carries.
 
 > **color**: [`ColorName`](../type-aliases/ColorName.md)
 
-定義: [packages/board/src/whiteboard/document/types.ts:44](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L44)
+定義: [packages/board/src/whiteboard/document/types.ts:44](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/types.ts#L44)
 
 ***
 
@@ -20,7 +20,7 @@ The style every shape carries.
 
 > **fill**: [`ShapeFill`](../type-aliases/ShapeFill.md)
 
-定義: [packages/board/src/whiteboard/document/types.ts:46](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L46)
+定義: [packages/board/src/whiteboard/document/types.ts:46](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/types.ts#L46)
 
 ***
 
@@ -28,4 +28,4 @@ The style every shape carries.
 
 > **size**: [`ShapeSize`](../type-aliases/ShapeSize.md)
 
-定義: [packages/board/src/whiteboard/document/types.ts:45](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L45)
+定義: [packages/board/src/whiteboard/document/types.ts:45](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/types.ts#L45)

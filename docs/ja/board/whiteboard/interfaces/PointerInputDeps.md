@@ -2,7 +2,7 @@
 
 # インターフェイス: PointerInputDeps
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:16](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L16)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:16](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L16)
 
 What [PointerInput](../classes/PointerInput.md) needs from the editor around it.
 
@@ -12,7 +12,7 @@ What [PointerInput](../classes/PointerInput.md) needs from the editor around it.
 
 > **boardBusy**(): `boolean`
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:19](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L19)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:19](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L19)
 
 The board is in one of its own gestures (Space + drag, middle-drag)
 
@@ -26,7 +26,7 @@ The board is in one of its own gestures (Space + drag, middle-drag)
 
 > **dispatch**(`event`, `payload`): `void`
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:22](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L22)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:22](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L22)
 
 #### パラメータ
 
@@ -48,7 +48,7 @@ The board is in one of its own gestures (Space + drag, middle-drag)
 
 > **middleClick**(`pointer`): `void`
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:33](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L33)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:33](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L33)
 
 A middle-button click (no drag) happened
 
@@ -68,7 +68,7 @@ A middle-button click (no drag) happened
 
 > **ownsPointer**(`client`): `boolean`
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:21](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L21)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:21](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L21)
 
 The app's screen-space controls take presses at this point
 
@@ -88,7 +88,7 @@ The app's screen-space controls take presses at this point
 
 > **setCursor**(`cursor`): `void`
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:35](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L35)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:35](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L35)
 
 Overrides the cursor, or hands it back to the tool with null
 
@@ -108,7 +108,7 @@ Overrides the cursor, or hands it back to the tool with null
 
 > **toWorld**(`client`): `Point`
 
-定義: [packages/board/src/whiteboard/editor/pointer-input.ts:17](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/pointer-input.ts#L17)
+定義: [packages/board/src/whiteboard/editor/pointer-input.ts:17](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/pointer-input.ts#L17)
 
 #### パラメータ
 

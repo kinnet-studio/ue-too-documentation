@@ -2,7 +2,7 @@
 
 # 介面: Snapshot
 
-定義於: [packages/board/src/whiteboard/document/snapshot.ts:22](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/snapshot.ts#L22)
+定義於: [packages/board/src/whiteboard/document/snapshot.ts:22](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/snapshot.ts#L22)
 
 A whole document as plain JSON, for saving and loading.
 
@@ -12,7 +12,7 @@ A whole document as plain JSON, for saving and loading.
 
 > **records**: [`Shape`](../type-aliases/Shape.md)[]
 
-定義於: [packages/board/src/whiteboard/document/snapshot.ts:25](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/snapshot.ts#L25)
+定義於: [packages/board/src/whiteboard/document/snapshot.ts:25](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/snapshot.ts#L25)
 
 ***
 
@@ -20,7 +20,7 @@ A whole document as plain JSON, for saving and loading.
 
 > **schema**: `"ue-too-whiteboard"`
 
-定義於: [packages/board/src/whiteboard/document/snapshot.ts:23](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/snapshot.ts#L23)
+定義於: [packages/board/src/whiteboard/document/snapshot.ts:23](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/snapshot.ts#L23)
 
 ***
 
@@ -28,4 +28,4 @@ A whole document as plain JSON, for saving and loading.
 
 > **version**: `number`
 
-定義於: [packages/board/src/whiteboard/document/snapshot.ts:24](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/snapshot.ts#L24)
+定義於: [packages/board/src/whiteboard/document/snapshot.ts:24](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/snapshot.ts#L24)

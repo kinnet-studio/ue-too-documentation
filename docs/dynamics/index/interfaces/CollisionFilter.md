@@ -2,7 +2,7 @@
 
 # Interface: CollisionFilter
 
-Defined in: [collision-filter.ts:18](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/collision-filter.ts#L18)
+Defined in: [collision-filter.ts:18](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/collision-filter.ts#L18)
 
 Collision filtering configuration for rigid bodies.
 
@@ -25,7 +25,7 @@ Two bodies A and B can collide if ALL of these conditions are met:
 
 > **category**: `number`
 
-Defined in: [collision-filter.ts:27](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/collision-filter.ts#L27)
+Defined in: [collision-filter.ts:27](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/collision-filter.ts#L27)
 
 What category this body belongs to (bitmask).
 
@@ -41,7 +41,7 @@ category: CollisionCategory.PLAYER  // 0x0004
 
 > **group**: `number`
 
-Defined in: [collision-filter.ts:55](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/collision-filter.ts#L55)
+Defined in: [collision-filter.ts:55](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/collision-filter.ts#L55)
 
 Collision group for special rules.
 - 0: No group (use category/mask rules)
@@ -64,7 +64,7 @@ group: 1
 
 > **mask**: `number`
 
-Defined in: [collision-filter.ts:38](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/dynamics/src/collision-filter.ts#L38)
+Defined in: [collision-filter.ts:38](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/collision-filter.ts#L38)
 
 What categories this body can collide with (bitmask).
 

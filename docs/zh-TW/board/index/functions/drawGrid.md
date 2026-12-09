@@ -4,7 +4,7 @@
 
 > **drawGrid**(`context`, `topLeftCorner`, `topRightCorner`, `bottomLeftCorner`, `bottomRightCorner`, `alignCoordinateSystem`, `cameraZoomLevel`): `void`
 
-定義於: [packages/board/src/utils/drawing-utils.ts:144](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/drawing-utils.ts#L144)
+定義於: [packages/board/src/utils/drawing-utils.ts:144](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/utils/drawing-utils.ts#L144)
 
 ## 參數
 

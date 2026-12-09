@@ -4,7 +4,7 @@
 
 > **attachMachineDebugger**(`machine`, `options?`): [`AttachHandle`](../type-aliases/AttachHandle.md)
 
-Defined in: [attach.ts:98](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-devtools/src/attach.ts#L98)
+Defined in: [attach.ts:98](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-devtools/src/attach.ts#L98)
 
 Attaches a machine to the page's shared floating panel, creating the
 panel on first use. Press Ctrl+Shift+M (Cmd+Shift+M on macOS) to open it.

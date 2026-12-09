@@ -4,7 +4,7 @@
 
 > **OneFingerPanTouchInputStateMachineExpansion**\<`E`, `C`, `S`, `O`\> = (`stock`, `extend`) => `Record`\<`S`, `State`\<`E`, `C`, `S`, `O`\>\>
 
-定義: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:378](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L378)
+定義: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:378](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L378)
 
 The callback [expandOneFingerPanTouchInputStateMachine](../functions/expandOneFingerPanTouchInputStateMachine.md) calls with the
 stock states.

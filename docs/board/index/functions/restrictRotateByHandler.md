@@ -4,7 +4,7 @@
 
 > **restrictRotateByHandler**(`delta`, `camera`, `config`): `number`
 
-Defined in: [packages/board/src/camera/camera-rig/rotation-handler.ts:288](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/rotation-handler.ts#L288)
+Defined in: [packages/board/src/camera/camera-rig/rotation-handler.ts:288](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/rotation-handler.ts#L288)
 
 Handler pipeline step that prevents "rotate by" operations when rotation is locked.
 

@@ -4,7 +4,7 @@
 
 > **useCustomCameraMux**(`cameraMux`): `void`
 
-Defined in: [useBoard.ts:30](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-vue-adapter/src/useBoard.ts#L30)
+Defined in: [useBoard.ts:30](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-vue-adapter/src/useBoard.ts#L30)
 
 ## Parameters
 

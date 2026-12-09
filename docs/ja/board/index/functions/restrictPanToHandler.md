@@ -4,7 +4,7 @@
 
 > **restrictPanToHandler**(`destination`, `camera`, `config`): `Point`
 
-定義: [packages/board/src/camera/camera-rig/pan-handler.ts:359](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/pan-handler.ts#L359)
+定義: [packages/board/src/camera/camera-rig/pan-handler.ts:359](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/pan-handler.ts#L359)
 
 Handler pipeline step that applies axis restrictions to "pan to" destinations.
 

@@ -4,7 +4,7 @@
 
 > **OrthoGridLocationComponent** = `object`
 
-Defined in: [grid-system/ortho-grid.ts:24](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L24)
+Defined in: [grid-system/ortho-grid.ts:24](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L24)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [grid-system/ortho-grid.ts:24](https://github.com/kinnet-studio/ue-t
 
 > **column**: `number`
 
-Defined in: [grid-system/ortho-grid.ts:27](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L27)
+Defined in: [grid-system/ortho-grid.ts:27](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L27)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [grid-system/ortho-grid.ts:27](https://github.com/kinnet-studio/ue-t
 
 > **grid**: `Entity`
 
-Defined in: [grid-system/ortho-grid.ts:25](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L25)
+Defined in: [grid-system/ortho-grid.ts:25](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L25)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [grid-system/ortho-grid.ts:25](https://github.com/kinnet-studio/ue-t
 
 > **row**: `number`
 
-Defined in: [grid-system/ortho-grid.ts:26](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L26)
+Defined in: [grid-system/ortho-grid.ts:26](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L26)

@@ -4,7 +4,7 @@
 
 > **rotationWithinBoundary**(`rotation`, `rotationBoundary`): `boolean`
 
-Defined in: [packages/board/src/camera/utils/rotation.ts:179](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/utils/rotation.ts#L179)
+Defined in: [packages/board/src/camera/utils/rotation.ts:179](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/utils/rotation.ts#L179)
 
 Checks if a rotation angle is within an experimental rotation boundary.
 

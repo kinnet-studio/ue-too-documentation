@@ -4,7 +4,7 @@
 
 > **Point** = `object`
 
-定義於: [packages/curve/src/b-curve.ts:1851](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/curve/src/b-curve.ts#L1851)
+定義於: [packages/curve/src/b-curve.ts:1851](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/b-curve.ts#L1851)
 
 2D/3D point type.
 
@@ -14,7 +14,7 @@
 
 > **x**: `number`
 
-定義於: [packages/curve/src/b-curve.ts:1852](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/curve/src/b-curve.ts#L1852)
+定義於: [packages/curve/src/b-curve.ts:1852](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/b-curve.ts#L1852)
 
 ***
 
@@ -22,7 +22,7 @@
 
 > **y**: `number`
 
-定義於: [packages/curve/src/b-curve.ts:1853](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/curve/src/b-curve.ts#L1853)
+定義於: [packages/curve/src/b-curve.ts:1853](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/b-curve.ts#L1853)
 
 ***
 
@@ -30,4 +30,4 @@
 
 > `optional` **z**: `number`
 
-定義於: [packages/curve/src/b-curve.ts:1854](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/curve/src/b-curve.ts#L1854)
+定義於: [packages/curve/src/b-curve.ts:1854](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/b-curve.ts#L1854)

@@ -1,4 +1,4 @@
-# @ue-too/dynamics v0.23.0
+# @ue-too/dynamics v0.23.1
 
 ## ドキュメント
 

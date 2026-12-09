@@ -2,7 +2,7 @@
 
 # 介面: PointerSample
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:34](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L34)
+定義於: [packages/board/src/whiteboard/editor/events.ts:34](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L34)
 
 One pointer event as the editor needs it, from the DOM or any other
 source (tests, a custom event layer).
@@ -13,7 +13,7 @@ source (tests, a custom event layer).
 
 > **altKey**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:44](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L44)
+定義於: [packages/board/src/whiteboard/editor/events.ts:44](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L44)
 
 ***
 
@@ -21,7 +21,7 @@ source (tests, a custom event layer).
 
 > **button**: `number`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:38](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L38)
+定義於: [packages/board/src/whiteboard/editor/events.ts:38](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L38)
 
 0 primary, 1 middle, 2 secondary
 
@@ -31,7 +31,7 @@ source (tests, a custom event layer).
 
 > **client**: `Point`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:40](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L40)
+定義於: [packages/board/src/whiteboard/editor/events.ts:40](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L40)
 
 Window coordinates in CSS pixels
 
@@ -41,7 +41,7 @@ Window coordinates in CSS pixels
 
 > **ctrlKey**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:42](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L42)
+定義於: [packages/board/src/whiteboard/editor/events.ts:42](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L42)
 
 ***
 
@@ -49,7 +49,7 @@ Window coordinates in CSS pixels
 
 > **id**: `number`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:35](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L35)
+定義於: [packages/board/src/whiteboard/editor/events.ts:35](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L35)
 
 ***
 
@@ -57,7 +57,7 @@ Window coordinates in CSS pixels
 
 > **metaKey**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L43)
+定義於: [packages/board/src/whiteboard/editor/events.ts:43](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L43)
 
 ***
 
@@ -65,7 +65,7 @@ Window coordinates in CSS pixels
 
 > **pointerType**: `"pen"` \| `"mouse"` \| `"touch"`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:36](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L36)
+定義於: [packages/board/src/whiteboard/editor/events.ts:36](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L36)
 
 ***
 
@@ -73,7 +73,7 @@ Window coordinates in CSS pixels
 
 > **shiftKey**: `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:41](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L41)
+定義於: [packages/board/src/whiteboard/editor/events.ts:41](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L41)
 
 ***
 
@@ -81,6 +81,6 @@ Window coordinates in CSS pixels
 
 > **timeStamp**: `number`
 
-定義於: [packages/board/src/whiteboard/editor/events.ts:46](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/events.ts#L46)
+定義於: [packages/board/src/whiteboard/editor/events.ts:46](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/events.ts#L46)
 
 Milliseconds, as `event.timeStamp`

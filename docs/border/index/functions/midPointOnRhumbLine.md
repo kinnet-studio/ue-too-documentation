@@ -4,7 +4,7 @@
 
 > **midPointOnRhumbLine**(`startCoord`, `endCoord`): [`GeoCoord`](../type-aliases/GeoCoord.md)
 
-Defined in: [rhumbLine.ts:179](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/border/src/rhumbLine.ts#L179)
+Defined in: [rhumbLine.ts:179](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/border/src/rhumbLine.ts#L179)
 
 Calculates the midpoint along a rhumb line.
 

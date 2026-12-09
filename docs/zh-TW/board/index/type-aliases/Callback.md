@@ -4,7 +4,7 @@
 
 > **Callback**\<`K`\> = (`event`, `cameraState`) => `void`
 
-定義於: [packages/board/src/camera/update-publisher.ts:131](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/update-publisher.ts#L131)
+定義於: [packages/board/src/camera/update-publisher.ts:131](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L131)
 
 Generic callback function type for camera events.
 

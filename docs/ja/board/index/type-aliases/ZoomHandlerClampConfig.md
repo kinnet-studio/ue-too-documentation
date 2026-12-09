@@ -4,7 +4,7 @@
 
 > **ZoomHandlerClampConfig** = `object`
 
-定義: [packages/board/src/camera/camera-rig/zoom-handler.ts:44](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/zoom-handler.ts#L44)
+定義: [packages/board/src/camera/camera-rig/zoom-handler.ts:44](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/zoom-handler.ts#L44)
 
 Configuration for zoom level boundary clamping.
 
@@ -32,6 +32,6 @@ camera.zoomBoundaries = { min: 0.5, max: 4.0 };
 
 > **clampZoom**: `boolean`
 
-定義: [packages/board/src/camera/camera-rig/zoom-handler.ts:48](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/zoom-handler.ts#L48)
+定義: [packages/board/src/camera/camera-rig/zoom-handler.ts:48](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/zoom-handler.ts#L48)
 
 Whether to enforce zoom level boundaries.

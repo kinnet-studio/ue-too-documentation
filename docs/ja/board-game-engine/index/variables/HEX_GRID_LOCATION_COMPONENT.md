@@ -4,4 +4,4 @@
 
 > `const` **HEX\_GRID\_LOCATION\_COMPONENT**: `symbol`
 
-定義: [grid-system/hex-grid.ts:34](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/hex-grid.ts#L34)
+定義: [grid-system/hex-grid.ts:34](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/hex-grid.ts#L34)
