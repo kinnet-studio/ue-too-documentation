@@ -4,6 +4,6 @@
 
 > `const` **DEFAULT\_ERASER\_WIDTH**: `16` = `16`
 
-定義: [packages/board/src/whiteboard/editor/editor.ts:65](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L65)
+定義: [packages/board/src/whiteboard/editor/editor.ts:65](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L65)
 
 The eraser's diameter in screen pixels unless set otherwise.

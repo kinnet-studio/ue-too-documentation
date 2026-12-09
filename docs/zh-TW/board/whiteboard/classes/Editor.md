@@ -2,7 +2,7 @@
 
 # 類別: Editor
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:178](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L178)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:178](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L178)
 
 A whiteboard editor on a `@ue-too/board` board: tools, selection, undo,
 and drawing the document each frame.
@@ -36,7 +36,7 @@ requestAnimationFrame(frame);
 
 > **new Editor**(`options`): `Editor`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:212](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L212)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:212](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L212)
 
 #### 參數
 
@@ -54,7 +54,7 @@ requestAnimationFrame(frame);
 
 > `readonly` **document**: [`WhiteboardDocument`](WhiteboardDocument.md)
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:179](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L179)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:179](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L179)
 
 ***
 
@@ -62,7 +62,7 @@ requestAnimationFrame(frame);
 
 > `readonly` **history**: [`History`](History.md)
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:180](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L180)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:180](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L180)
 
 ***
 
@@ -70,7 +70,7 @@ requestAnimationFrame(frame);
 
 > `readonly` **input**: [`PointerInput`](PointerInput.md)
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:181](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L181)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:181](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L181)
 
 ## 存取器
 
@@ -80,7 +80,7 @@ requestAnimationFrame(frame);
 
 > **get** **erasing**(): `ReadonlySet`\<`string`\>
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:292](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L292)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:292](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L292)
 
 ##### 已棄用
 
@@ -99,7 +99,7 @@ empty.
 
 > **get** **tool**(): `"rect"` \| `"ellipse"` \| `"arrow"` \| `"line"` \| `"pen"` \| `"text"` \| `"note"` \| `"hand"` \| `"select"` \| `"eraser"`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:284](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L284)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:284](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L284)
 
 The tool in use
 
@@ -113,7 +113,7 @@ The tool in use
 
 > **clear**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:424](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L424)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:424](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L424)
 
 Removes every shape, as one undo step
 
@@ -127,7 +127,7 @@ Removes every shape, as one undo step
 
 > **deleteSelection**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:468](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L468)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:468](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L468)
 
 Deletes the selected shapes, as one undo step
 
@@ -141,7 +141,7 @@ Deletes the selected shapes, as one undo step
 
 > **destroy**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:480](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L480)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:480](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L480)
 
 Removes the editor's listeners; the document is left as it is
 
@@ -155,7 +155,7 @@ Removes the editor's listeners; the document is left as it is
 
 > **draw**(`ctx`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:339](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L339)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:339](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L339)
 
 Draws the document and the selection overlay. Call it each frame with
 the board's context, after the board's `step` and your own background.
@@ -176,7 +176,7 @@ the board's context, after the board's `step` and your own background.
 
 > **getState**(): [`EditorState`](../interfaces/EditorState.md)
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:320](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L320)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:320](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L320)
 
 #### 回傳
 
@@ -188,7 +188,7 @@ the board's context, after the board's `step` and your own background.
 
 > **getTheme**(): [`WhiteboardTheme`](../interfaces/WhiteboardTheme.md)
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:316](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L316)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:316](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L316)
 
 #### 回傳
 
@@ -200,7 +200,7 @@ the board's context, after the board's `step` and your own background.
 
 > **handleKey**(`event`): `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:437](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L437)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:437](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L437)
 
 Runs the shortcut a key press stands for (see `shortcutFor`). The
 editor calls it for key presses on the canvas's window; call it
@@ -224,7 +224,7 @@ Whether the key was handled (its default is then prevented)
 
 > **redo**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:390](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L390)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:390](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L390)
 
 Puts back the last change you undid
 
@@ -238,7 +238,7 @@ Puts back the last change you undid
 
 > **selectAll**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:474](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L474)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:474](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L474)
 
 Selects every shape, switching to the select tool
 
@@ -252,7 +252,7 @@ Selects every shape, switching to the select tool
 
 > **setEraserWidth**(`width`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:417](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L417)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:417](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L417)
 
 Sets the eraser's diameter in screen pixels (at least 1; non-finite
 widths are ignored)
@@ -273,7 +273,7 @@ widths are ignored)
 
 > **setStyle**(`style`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:399](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L399)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:399](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L399)
 
 Sets the style the next shape gets, and restyles the selected shapes
 (as one undo step)
@@ -294,7 +294,7 @@ Sets the style the next shape gets, and restyles the selected shapes
 
 > **setTheme**(`theme`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:310](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L310)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:310](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L310)
 
 Replaces parts of the theme (after a light/dark switch, say)
 
@@ -314,7 +314,7 @@ Replaces parts of the theme (after a light/dark switch, say)
 
 > **setTool**(`tool`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:297](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L297)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:297](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L297)
 
 Switches tools, abandoning any gesture under way
 
@@ -334,7 +334,7 @@ Switches tools, abandoning any gesture under way
 
 > **subscribe**(`listener`): () => `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:330](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L330)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:330](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L330)
 
 Listens for changes to [EditorState](../interfaces/EditorState.md); called only when something
 in it changed.
@@ -361,7 +361,7 @@ A function that stops the listener
 
 > **toWorld**(`client`): `Point`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:305](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L305)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:305](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L305)
 
 Converts a window point (CSS pixels) to world coordinates
 
@@ -381,7 +381,7 @@ Converts a window point (CSS pixels) to world coordinates
 
 > **undo**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/editor.ts:376](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/editor.ts#L376)
+定義於: [packages/board/src/whiteboard/editor/editor.ts:376](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/editor.ts#L376)
 
 Takes back your last change. During a gesture that has changed the
 document (a stroke being drawn, shapes being erased or moved), it takes

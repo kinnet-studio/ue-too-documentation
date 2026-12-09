@@ -4,7 +4,7 @@
 
 > **createStateExtender**\<`E`, `C`, `S`, `O`\>(): [`StateExtender`](../type-aliases/StateExtender.md)\<`E`, `C`, `S`, `O`\>
 
-定義: [expansion.ts:271](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/expansion.ts#L271)
+定義: [expansion.ts:271](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/expansion.ts#L271)
 
 Binds the target generics of [extendState](extendState.md) once so several states can
 be extended without repeating them. Mirrors [createStateWidener](createStateWidener.md).

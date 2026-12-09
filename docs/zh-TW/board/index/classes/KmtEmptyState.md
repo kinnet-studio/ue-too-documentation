@@ -2,7 +2,7 @@
 
 # 類別: KmtEmptyState
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:691](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L691)
+定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:691](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L691)
 
 ## Extends
 
@@ -14,7 +14,7 @@
 
 > **new KmtEmptyState**(): `KmtEmptyState`
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:697](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L697)
+定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:697](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L697)
 
 #### 回傳
 

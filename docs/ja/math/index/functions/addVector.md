@@ -4,7 +4,7 @@
 
 > **addVector**(`a`, `b`): \{ `x`: `number`; `y`: `number`; `z?`: `undefined`; \} \| \{ `x`: `number`; `y`: `number`; `z`: `number`; \}
 
-定義: [2dVector.ts:26](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/math/src/2dVector.ts#L26)
+定義: [2dVector.ts:26](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/math/src/2dVector.ts#L26)
 
 ## パラメータ
 

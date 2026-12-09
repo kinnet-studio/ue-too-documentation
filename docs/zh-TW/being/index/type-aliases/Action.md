@@ -4,7 +4,7 @@
 
 > **Action**\<`Context`, `EventPayloadMapping`, `States`, `EventOutputMapping`, `Output`\> = `object`
 
-定義於: [interface.ts:480](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/interface.ts#L480)
+定義於: [interface.ts:480](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L480)
 
 ## 型別參數
 
@@ -34,7 +34,7 @@
 
 > **action**: (`context`, `event`, `stateMachine`) => `Output` \| `void`
 
-定義於: [interface.ts:489](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/interface.ts#L489)
+定義於: [interface.ts:489](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L489)
 
 #### 參數
 
@@ -60,4 +60,4 @@
 
 > `optional` **defaultTargetState**: `States`
 
-定義於: [interface.ts:499](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/interface.ts#L499)
+定義於: [interface.ts:499](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L499)

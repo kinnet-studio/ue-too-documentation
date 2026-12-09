@@ -4,7 +4,7 @@
 
 > **TouchOutputEvent** = \{ `delta`: `Point`; `type`: `"pan"`; \} \| \{ `anchorPointInViewPort`: `Point`; `delta`: `number`; `type`: `"zoom"`; \} \| \{ `type`: `"none"`; \}
 
-定義: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:66](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L66)
+定義: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:66](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L66)
 
 Output events produced by the touch state machine for the orchestrator.
 

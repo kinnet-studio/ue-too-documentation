@@ -4,7 +4,7 @@
 
 > **EventResultCallback**\<`EventPayloadMapping`, `Context`, `States`\> = (`args`, `result`, `context`) => `void`
 
-定義於: [interface.ts:322](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/interface.ts#L322)
+定義於: [interface.ts:322](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L322)
 
 Callback invoked after a state has handled an event, with the event's
 full [EventResult](EventResult.md).

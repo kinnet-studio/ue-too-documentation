@@ -4,7 +4,7 @@
 
 > **attachBoardDebugger**(`board`, `options?`): [`AttachHandle`](../type-aliases/AttachHandle.md)
 
-定義於: [attach.ts:112](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-devtools/src/attach.ts#L112)
+定義於: [attach.ts:112](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-devtools/src/attach.ts#L112)
 
 Attaches every `being` machine a `Board` exposes — keyboard/mouse input,
 touch input, pan, zoom, and rotation control — to the shared panel.

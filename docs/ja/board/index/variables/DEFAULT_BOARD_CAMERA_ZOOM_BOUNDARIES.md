@@ -4,6 +4,6 @@
 
 > `const` **DEFAULT\_BOARD\_CAMERA\_ZOOM\_BOUNDARIES**: [`ZoomLevelLimits`](../type-aliases/ZoomLevelLimits.md)
 
-定義: [packages/board/src/camera/default-camera.ts:24](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/default-camera.ts#L24)
+定義: [packages/board/src/camera/default-camera.ts:24](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L24)
 
 Default zoom level constraints (0.1x to 10x)

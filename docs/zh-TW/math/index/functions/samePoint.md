@@ -4,7 +4,7 @@
 
 > **samePoint**(`a`, `b`, `precision?`): `boolean`
 
-定義於: [index.ts:931](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/math/src/index.ts#L931)
+定義於: [index.ts:931](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/math/src/index.ts#L931)
 
 Checks if two points are approximately at the same location.
 

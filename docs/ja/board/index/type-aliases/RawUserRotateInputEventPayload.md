@@ -4,7 +4,7 @@
 
 > **RawUserRotateInputEventPayload** = `object`
 
-定義: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:72](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L72)
+定義: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:72](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L72)
 
 Payload for rotate input events.
 
@@ -14,6 +14,6 @@ Payload for rotate input events.
 
 > **deltaRotation**: `number`
 
-定義: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:73](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L73)
+定義: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:73](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L73)
 
 The rotation delta in radians

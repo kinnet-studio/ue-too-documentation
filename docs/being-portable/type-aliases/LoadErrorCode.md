@@ -4,6 +4,6 @@
 
 > **LoadErrorCode** = `"not-plain-data"` \| `"limit-exceeded"` \| `"unsupported-format"` \| `"invalid-structure"` \| `"invalid-name"` \| `"reserved-name"` \| `"unknown-state"` \| `"unknown-event"` \| `"unknown-field"` \| `"unknown-effect"` \| `"unknown-guard"` \| `"unknown-machine"` \| `"unknown-operator"` \| `"machine-cycle"` \| `"type-mismatch"` \| `"arity-mismatch"` \| `"misplaced"` \| `"empty-list-needs-type"` \| `"output-not-declared"` \| `"into-without-returns"` \| `"child-event-mismatch"` \| `"on-done-without-child"` \| `"on-done-unreachable"` \| `"final-initial-state"` \| `"final-state-has-reactions"` \| `"missing-effect"` \| `"effect-signature-mismatch"` \| `"machine-mismatch"` \| `"revision-mismatch"` \| `"state-missing"` \| `"field-mismatch"` \| `"child-missing"` \| `"child-unexpected"` \| `"reentrant-call"`
 
-Defined in: [being-portable/src/errors.ts:6](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/errors.ts#L6)
+Defined in: [being-portable/src/errors.ts:6](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/errors.ts#L6)
 
 Why a definition or snapshot was rejected.

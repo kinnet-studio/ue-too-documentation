@@ -4,7 +4,7 @@
 
 > **createStateWidener**\<`E2`, `C2`, `S2`, `O2`\>(): \<`E1`, `C1`, `S1`, `O1`\>(`state`) => [`WidenedState`](../type-aliases/WidenedState.md)\<`E1`, `C1`, `S1`, `O1`, `E2`, `C2`, `S2`, `O2`\>
 
-定義於: [expansion.ts:55](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being/src/expansion.ts#L55)
+定義於: [expansion.ts:55](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/expansion.ts#L55)
 
 Creates a function that retypes a state for a machine with a superset of its
 events, states, context and outputs.

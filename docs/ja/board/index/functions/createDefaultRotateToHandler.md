@@ -4,7 +4,7 @@
 
 > **createDefaultRotateToHandler**(): [`RotateToHandlerFunction`](../type-aliases/RotateToHandlerFunction.md)
 
-定義: [packages/board/src/camera/camera-rig/rotation-handler.ts:486](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/camera-rig/rotation-handler.ts#L486)
+定義: [packages/board/src/camera/camera-rig/rotation-handler.ts:486](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/rotation-handler.ts#L486)
 
 Creates a default "rotate to" handler pipeline for absolute rotation operations.
 

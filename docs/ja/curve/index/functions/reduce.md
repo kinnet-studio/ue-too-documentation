@@ -4,7 +4,7 @@
 
 > **reduce**(`curve`): [`BCurve`](../classes/BCurve.md)[]
 
-定義: [packages/curve/src/b-curve.ts:1502](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/curve/src/b-curve.ts#L1502)
+定義: [packages/curve/src/b-curve.ts:1502](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/b-curve.ts#L1502)
 
 Reduces a Bezier curve into simpler segments.
 

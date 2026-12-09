@@ -4,7 +4,7 @@
 
 > **OrthoGridComponent** = `object`
 
-定義於: [grid-system/ortho-grid.ts:17](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L17)
+定義於: [grid-system/ortho-grid.ts:17](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L17)
 
 ## 屬性
 
@@ -12,7 +12,7 @@
 
 > **columns**: `number`
 
-定義於: [grid-system/ortho-grid.ts:20](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L20)
+定義於: [grid-system/ortho-grid.ts:20](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L20)
 
 ***
 
@@ -20,7 +20,7 @@
 
 > **name**: `string`
 
-定義於: [grid-system/ortho-grid.ts:18](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L18)
+定義於: [grid-system/ortho-grid.ts:18](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L18)
 
 ***
 
@@ -28,4 +28,4 @@
 
 > **rows**: `number`
 
-定義於: [grid-system/ortho-grid.ts:19](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-game-engine/src/grid-system/ortho-grid.ts#L19)
+定義於: [grid-system/ortho-grid.ts:19](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/grid-system/ortho-grid.ts#L19)

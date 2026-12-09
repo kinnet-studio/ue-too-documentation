@@ -4,7 +4,7 @@
 
 > **getLineIntersection**(`startPoint`, `endPoint`, `startPoint2`, `endPoint2`): `object`
 
-Defined in: [2dVector.ts:163](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/math/src/2dVector.ts#L163)
+Defined in: [2dVector.ts:163](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/math/src/2dVector.ts#L163)
 
 ## Parameters
 

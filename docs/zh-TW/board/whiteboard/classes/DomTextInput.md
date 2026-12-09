@@ -2,7 +2,7 @@
 
 # 類別: DomTextInput
 
-定義於: [packages/board/src/whiteboard/editor/text-input.ts:56](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/text-input.ts#L56)
+定義於: [packages/board/src/whiteboard/editor/text-input.ts:56](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/text-input.ts#L56)
 
 The editor's built-in [TextInput](../interfaces/TextInput.md): a transparent `<textarea>` laid
 over the shape, so typing, IME composition (Japanese, Chinese), selection
@@ -24,7 +24,7 @@ ends editing.
 
 > **new DomTextInput**(`_parent`): `DomTextInput`
 
-定義於: [packages/board/src/whiteboard/editor/text-input.ts:61](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/text-input.ts#L61)
+定義於: [packages/board/src/whiteboard/editor/text-input.ts:61](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/text-input.ts#L61)
 
 #### 參數
 
@@ -46,7 +46,7 @@ The element the textarea is added to
 
 > **get** **active**(): `boolean`
 
-定義於: [packages/board/src/whiteboard/editor/text-input.ts:63](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/text-input.ts#L63)
+定義於: [packages/board/src/whiteboard/editor/text-input.ts:63](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/text-input.ts#L63)
 
 ##### 回傳
 
@@ -62,7 +62,7 @@ The element the textarea is added to
 
 > **close**(): `void`
 
-定義於: [packages/board/src/whiteboard/editor/text-input.ts:123](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/text-input.ts#L123)
+定義於: [packages/board/src/whiteboard/editor/text-input.ts:123](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/text-input.ts#L123)
 
 Ends editing, committing the text
 
@@ -80,7 +80,7 @@ Ends editing, committing the text
 
 > **open**(`session`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/text-input.ts:67](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/text-input.ts#L67)
+定義於: [packages/board/src/whiteboard/editor/text-input.ts:67](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/text-input.ts#L67)
 
 #### 參數
 
@@ -102,7 +102,7 @@ Ends editing, committing the text
 
 > **reposition**(`rect`, `scale`): `void`
 
-定義於: [packages/board/src/whiteboard/editor/text-input.ts:119](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/editor/text-input.ts#L119)
+定義於: [packages/board/src/whiteboard/editor/text-input.ts:119](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/editor/text-input.ts#L119)
 
 Follows the camera while editing
 

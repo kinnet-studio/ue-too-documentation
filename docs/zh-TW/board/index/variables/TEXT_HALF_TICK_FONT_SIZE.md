@@ -4,6 +4,6 @@
 
 > `const` **TEXT\_HALF\_TICK\_FONT\_SIZE**: `10` = `10`
 
-定義於: [packages/board/src/utils/drawing.ts:128](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/drawing.ts#L128)
+定義於: [packages/board/src/utils/drawing.ts:128](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/utils/drawing.ts#L128)
 
 Font size for half-step tick labels in pixels (viewport space).

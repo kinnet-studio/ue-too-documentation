@@ -4,6 +4,6 @@
 
 > `const` **TEXT\_HALF\_TICK\_OFFSET**: `2.5` = `2.5`
 
-定義於: [packages/board/src/utils/drawing.ts:116](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/utils/drawing.ts#L116)
+定義於: [packages/board/src/utils/drawing.ts:116](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/utils/drawing.ts#L116)
 
 Offset for half-step tick labels in pixels (viewport space).

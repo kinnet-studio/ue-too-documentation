@@ -2,7 +2,7 @@
 
 # インターフェイス: Host
 
-定義: [being-portable/src/host.ts:65](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L65)
+定義: [being-portable/src/host.ts:65](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L65)
 
 A validated host, made by [defineHost](../functions/defineHost.md).
 
@@ -12,7 +12,7 @@ A validated host, made by [defineHost](../functions/defineHost.md).
 
 > `readonly` **effects**: `ReadonlyMap`\<`string`, [`HostEffect`](../type-aliases/HostEffect.md)\>
 
-定義: [being-portable/src/host.ts:66](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L66)
+定義: [being-portable/src/host.ts:66](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L66)
 
 ***
 
@@ -20,7 +20,7 @@ A validated host, made by [defineHost](../functions/defineHost.md).
 
 > `readonly` **limits**: [`Limits`](../type-aliases/Limits.md)
 
-定義: [being-portable/src/host.ts:68](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L68)
+定義: [being-portable/src/host.ts:68](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L68)
 
 ***
 
@@ -28,7 +28,7 @@ A validated host, made by [defineHost](../functions/defineHost.md).
 
 > `readonly` **onError**: (`error`) => `void`
 
-定義: [being-portable/src/host.ts:69](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L69)
+定義: [being-portable/src/host.ts:69](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L69)
 
 #### パラメータ
 
@@ -46,4 +46,4 @@ A validated host, made by [defineHost](../functions/defineHost.md).
 
 > `readonly` **services**: [`Services`](../type-aliases/Services.md)
 
-定義: [being-portable/src/host.ts:67](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/being-portable/src/host.ts#L67)
+定義: [being-portable/src/host.ts:67](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L67)

@@ -4,4 +4,4 @@
 
 > `const` **DEFAULT\_BOARD\_CAMERA\_OPTIONS**: [`CameraOptions`](../type-aliases/CameraOptions.md)
 
-Defined in: [packages/board/src/camera/default-camera.ts:40](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/camera/default-camera.ts#L40)
+Defined in: [packages/board/src/camera/default-camera.ts:40](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L40)

@@ -4,7 +4,7 @@
 
 > **inverseMatrix3x3**(`m`): [`Matrix3x3`](../interfaces/Matrix3x3.md) \| `null`
 
-定義於: [matrix.ts:43](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/math/src/matrix.ts#L43)
+定義於: [matrix.ts:43](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/math/src/matrix.ts#L43)
 
 ## 參數
 

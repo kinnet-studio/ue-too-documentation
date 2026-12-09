@@ -2,7 +2,7 @@
 
 # Interface: BaseAppComponents
 
-Defined in: [init-app.ts:32](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L32)
+Defined in: [init-app.ts:32](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L32)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [init-app.ts:32](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **app**: `Application`
 
-Defined in: [init-app.ts:33](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L33)
+Defined in: [init-app.ts:33](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L33)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [init-app.ts:33](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **camera**: `DefaultBoardCamera`
 
-Defined in: [init-app.ts:34](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L34)
+Defined in: [init-app.ts:34](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L34)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [init-app.ts:34](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **cameraRig**: `CameraRig`
 
-Defined in: [init-app.ts:36](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L36)
+Defined in: [init-app.ts:36](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L36)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [init-app.ts:36](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **canvasProxy**: `CanvasProxy`
 
-Defined in: [init-app.ts:35](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L35)
+Defined in: [init-app.ts:35](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L35)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [init-app.ts:35](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **cleanup**: () => `void`
 
-Defined in: [init-app.ts:45](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L45)
+Defined in: [init-app.ts:45](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L45)
 
 The base teardown (parsers + canvas proxy). Also registered as the
  first entry of `cleanups`; prefer extending via `cleanups.push(…)`
@@ -58,7 +58,7 @@ The base teardown (parsers + canvas proxy). Also registered as the
 
 > **cleanups**: () => `void`[]
 
-Defined in: [init-app.ts:49](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L49)
+Defined in: [init-app.ts:49](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L49)
 
 Teardown extension point: run in order by the React integration on
  unmount, before the Pixi app is destroyed. Push app-level teardown
@@ -74,7 +74,7 @@ Teardown extension point: run in order by the React integration on
 
 > **inputOrchestrator**: `InputOrchestrator`
 
-Defined in: [init-app.ts:37](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L37)
+Defined in: [init-app.ts:37](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L37)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [init-app.ts:37](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **kmtInputStateMachine**: `StateMachine`
 
-Defined in: [init-app.ts:39](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L39)
+Defined in: [init-app.ts:39](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L39)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [init-app.ts:39](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **kmtParser**: `VanillaKMTEventParser`
 
-Defined in: [init-app.ts:40](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L40)
+Defined in: [init-app.ts:40](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L40)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [init-app.ts:40](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **observableInputTracker**: `ObservableInputTracker`
 
-Defined in: [init-app.ts:38](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L38)
+Defined in: [init-app.ts:38](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L38)
 
 ***
 
@@ -106,4 +106,4 @@ Defined in: [init-app.ts:38](https://github.com/kinnet-studio/ue-too/blob/9e912a
 
 > **touchParser**: `TouchEventParser`
 
-Defined in: [init-app.ts:41](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board-pixi-integration/src/init-app.ts#L41)
+Defined in: [init-app.ts:41](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-pixi-integration/src/init-app.ts#L41)

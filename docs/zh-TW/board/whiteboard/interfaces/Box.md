@@ -2,7 +2,7 @@
 
 # 介面: Box
 
-定義於: [packages/board/src/whiteboard/geometry/box.ts:6](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/box.ts#L6)
+定義於: [packages/board/src/whiteboard/geometry/box.ts:6](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/geometry/box.ts#L6)
 
 An axis-aligned box in world units: top-left corner, width and height.
 
@@ -12,7 +12,7 @@ An axis-aligned box in world units: top-left corner, width and height.
 
 > **h**: `number`
 
-定義於: [packages/board/src/whiteboard/geometry/box.ts:10](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/box.ts#L10)
+定義於: [packages/board/src/whiteboard/geometry/box.ts:10](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/geometry/box.ts#L10)
 
 ***
 
@@ -20,7 +20,7 @@ An axis-aligned box in world units: top-left corner, width and height.
 
 > **w**: `number`
 
-定義於: [packages/board/src/whiteboard/geometry/box.ts:9](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/box.ts#L9)
+定義於: [packages/board/src/whiteboard/geometry/box.ts:9](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/geometry/box.ts#L9)
 
 ***
 
@@ -28,7 +28,7 @@ An axis-aligned box in world units: top-left corner, width and height.
 
 > **x**: `number`
 
-定義於: [packages/board/src/whiteboard/geometry/box.ts:7](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/box.ts#L7)
+定義於: [packages/board/src/whiteboard/geometry/box.ts:7](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/geometry/box.ts#L7)
 
 ***
 
@@ -36,4 +36,4 @@ An axis-aligned box in world units: top-left corner, width and height.
 
 > **y**: `number`
 
-定義於: [packages/board/src/whiteboard/geometry/box.ts:8](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/geometry/box.ts#L8)
+定義於: [packages/board/src/whiteboard/geometry/box.ts:8](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/geometry/box.ts#L8)

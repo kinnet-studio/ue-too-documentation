@@ -4,6 +4,6 @@
 
 > `const` **STROKE\_WIDTH**: `Record`\<[`ShapeSize`](../type-aliases/ShapeSize.md), `number`\>
 
-定義: [packages/board/src/whiteboard/document/types.ts:204](https://github.com/kinnet-studio/ue-too/blob/9e912a4f7794264e459907123420a6df1bb49e20/packages/board/src/whiteboard/document/types.ts#L204)
+定義: [packages/board/src/whiteboard/document/types.ts:204](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/types.ts#L204)
 
 Stroke width for each size, in world units.
