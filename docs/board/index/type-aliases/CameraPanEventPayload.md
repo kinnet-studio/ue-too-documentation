@@ -4,7 +4,7 @@
 
 > **CameraPanEventPayload** = `object`
 
-Defined in: [packages/board/src/camera/update-publisher.ts:17](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L17)
+Defined in: [packages/board/src/camera/update-publisher.ts:18](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L18)
 
 Payload for camera pan (position change) events.
 
@@ -14,6 +14,6 @@ Payload for camera pan (position change) events.
 
 > **diff**: `Point`
 
-Defined in: [packages/board/src/camera/update-publisher.ts:19](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L19)
+Defined in: [packages/board/src/camera/update-publisher.ts:20](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L20)
 
 The displacement vector from previous to new position

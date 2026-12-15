@@ -2,7 +2,7 @@
 
 # 介面: CArray
 
-定義於: [index.ts:578](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/ecs/src/index.ts#L578)
+定義於: [index.ts:578](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L578)
 
 **`Internal`**
 
@@ -14,7 +14,7 @@ Internal interface for component array lifecycle hooks.
 
 > **entityDestroyed**(`entity`): `void`
 
-定義於: [index.ts:579](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/ecs/src/index.ts#L579)
+定義於: [index.ts:579](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L579)
 
 #### 參數
 

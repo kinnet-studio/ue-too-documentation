@@ -4,7 +4,7 @@
 
 > **pointIsInViewPort**(`point`, `viewPortWidth`, `viewPortHeight`, `cameraPosition`, `cameraZoomLevel`, `cameraRotation`): `boolean`
 
-定義: [packages/board/src/camera/utils/coordinate-conversion.ts:314](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/utils/coordinate-conversion.ts#L314)
+定義: [packages/board/src/camera/utils/coordinate-conversion.ts:314](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/utils/coordinate-conversion.ts#L314)
 
 Checks if a world point is currently visible in the viewport.
 

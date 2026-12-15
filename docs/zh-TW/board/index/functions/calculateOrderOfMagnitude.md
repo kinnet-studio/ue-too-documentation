@@ -4,7 +4,7 @@
 
 > **calculateOrderOfMagnitude**(`value`): `number`
 
-定義於: [packages/board/src/utils/ruler.ts:37](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/utils/ruler.ts#L37)
+定義於: [packages/board/src/utils/ruler.ts:37](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/utils/ruler.ts#L37)
 
 Calculates the order of magnitude (power of 10) of a number.
 

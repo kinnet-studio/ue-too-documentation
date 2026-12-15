@@ -4,6 +4,6 @@
 
 > `const` **DEFAULT\_THEME**: [`WhiteboardTheme`](../interfaces/WhiteboardTheme.md)
 
-定義: [packages/board/src/whiteboard/render/theme.ts:32](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/render/theme.ts#L32)
+定義: [packages/board/src/whiteboard/render/theme.ts:32](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/render/theme.ts#L32)
 
 The light theme the editor uses unless told otherwise.

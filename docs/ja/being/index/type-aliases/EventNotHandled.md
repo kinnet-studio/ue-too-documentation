@@ -4,7 +4,7 @@
 
 > **EventNotHandled** = `object`
 
-定義: [interface.ts:99](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L99)
+定義: [interface.ts:99](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L99)
 
 Result type indicating an event was not handled by the current state.
 
@@ -19,4 +19,4 @@ The state machine will not transition and the event is effectively ignored.
 
 > **handled**: `false`
 
-定義: [interface.ts:100](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L100)
+定義: [interface.ts:100](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L100)

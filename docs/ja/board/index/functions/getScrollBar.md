@@ -4,7 +4,7 @@
 
 > **getScrollBar**(`camera`): `object`
 
-定義: [packages/board/src/utils/scrollbar/scrollbar.ts:76](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/utils/scrollbar/scrollbar.ts#L76)
+定義: [packages/board/src/utils/scrollbar/scrollbar.ts:76](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/utils/scrollbar/scrollbar.ts#L76)
 
 ## パラメータ
 

@@ -4,7 +4,7 @@
 
 > **validateDefinition**(`document`, `options`): [`ValidationResult`](../type-aliases/ValidationResult.md)
 
-定義: [being-portable/src/api.ts:18](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/api.ts#L18)
+定義: [being-portable/src/api.ts:18](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/api.ts#L18)
 
 Checks an untrusted document without building a machine. With a host, also
 checks that the host supplies every declared effect with matching types.

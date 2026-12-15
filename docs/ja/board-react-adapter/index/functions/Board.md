@@ -4,7 +4,7 @@
 
 > **Board**(`props`): `Element`
 
-定義: [components/Board.tsx:185](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-react-adapter/src/components/Board.tsx#L185)
+定義: [components/Board.tsx:185](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-react-adapter/src/components/Board.tsx#L185)
 
 Main Board component with provider wrapper for React applications.
 

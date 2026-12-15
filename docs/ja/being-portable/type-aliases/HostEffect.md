@@ -4,7 +4,7 @@
 
 > **HostEffect** = `object`
 
-定義: [being-portable/src/host.ts:54](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L54)
+定義: [being-portable/src/host.ts:54](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/host.ts#L54)
 
 An effect after [defineHost](../functions/defineHost.md) parsed its types.
 
@@ -14,7 +14,7 @@ An effect after [defineHost](../functions/defineHost.md) parsed its types.
 
 > `readonly` **args**: `ReadonlyMap`\<`string`, [`ValueType`](ValueType.md)\>
 
-定義: [being-portable/src/host.ts:55](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L55)
+定義: [being-portable/src/host.ts:55](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/host.ts#L55)
 
 ***
 
@@ -22,7 +22,7 @@ An effect after [defineHost](../functions/defineHost.md) parsed its types.
 
 > `readonly` **returns**: [`ValueType`](ValueType.md) \| `null`
 
-定義: [being-portable/src/host.ts:56](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L56)
+定義: [being-portable/src/host.ts:56](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/host.ts#L56)
 
 ***
 
@@ -30,7 +30,7 @@ An effect after [defineHost](../functions/defineHost.md) parsed its types.
 
 > `readonly` **run**: (`args`) => [`Value`](Value.md) \| `void`
 
-定義: [being-portable/src/host.ts:57](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being-portable/src/host.ts#L57)
+定義: [being-portable/src/host.ts:57](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/host.ts#L57)
 
 #### パラメータ
 

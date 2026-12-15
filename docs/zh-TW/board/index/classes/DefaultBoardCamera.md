@@ -2,7 +2,7 @@
 
 # 類別: DefaultBoardCamera
 
-定義於: [packages/board/src/camera/default-camera.ts:89](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L89)
+定義於: [packages/board/src/camera/default-camera.ts:116](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L116)
 
 Observable camera implementation that extends BaseCamera with event notification.
 This is the recommended camera class for most applications.
@@ -54,7 +54,7 @@ camera.setPosition({ x: 100, y: 200 });
 
 > **new DefaultBoardCamera**(`options`): `DefaultBoardCamera`
 
-定義於: [packages/board/src/camera/default-camera.ts:124](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L124)
+定義於: [packages/board/src/camera/default-camera.ts:151](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L151)
 
 Creates a new observable camera with event notification capabilities.
 
@@ -97,11 +97,18 @@ const camera3 = new DefaultBoardCamera(
 
 > **get** **boundaries**(): [`Boundaries`](../type-aliases/Boundaries.md) \| `undefined`
 
-定義於: [packages/board/src/camera/default-camera.ts:154](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L154)
+定義於: [packages/board/src/camera/default-camera.ts:187](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L187)
 
 ##### Description
 
 The boundaries of the camera in the world coordinate system.
+
+##### 備註
+
+Assigning boundaries that differ from the current ones triggers a
+'boundaries' event (and 'all'). Writing to the returned object in place
+does not: assign a new object, or use [setHorizontalBoundaries](#sethorizontalboundaries) /
+[setVerticalBoundaries](#setverticalboundaries).
 
 ##### 回傳
 
@@ -111,7 +118,7 @@ The boundaries of the camera in the world coordinate system.
 
 > **set** **boundaries**(`boundaries`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:158](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L158)
+定義於: [packages/board/src/camera/default-camera.ts:191](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L191)
 
 Optional position boundaries for the camera in world coordinates
 
@@ -139,7 +146,7 @@ Optional position boundaries for the camera in world coordinates
 
 > **get** **position**(): `Point`
 
-定義於: [packages/board/src/camera/default-camera.ts:193](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L193)
+定義於: [packages/board/src/camera/default-camera.ts:245](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L245)
 
 ##### Description
 
@@ -163,7 +170,7 @@ Current camera position in world coordinates (center of viewport)
 
 > **get** **rotationBoundaries**(): [`RotationLimits`](../type-aliases/RotationLimits.md) \| `undefined`
 
-定義於: [packages/board/src/camera/default-camera.ts:327](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L327)
+定義於: [packages/board/src/camera/default-camera.ts:379](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L379)
 
 ##### Description
 
@@ -177,7 +184,7 @@ The boundaries of the rotation of the camera.
 
 > **set** **rotationBoundaries**(`rotationBoundaries`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:331](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L331)
+定義於: [packages/board/src/camera/default-camera.ts:383](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L383)
 
 Optional rotation constraints (start and end angles)
 
@@ -205,7 +212,7 @@ Optional rotation constraints (start and end angles)
 
 > **get** **viewPortHeight**(): `number`
 
-定義於: [packages/board/src/camera/default-camera.ts:180](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L180)
+定義於: [packages/board/src/camera/default-camera.ts:232](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L232)
 
 ##### Description
 
@@ -219,7 +226,7 @@ The height of the viewport. (The height of the canvas in css pixels)
 
 > **set** **viewPortHeight**(`height`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:184](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L184)
+定義於: [packages/board/src/camera/default-camera.ts:236](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L236)
 
 Height of the viewport in CSS pixels
 
@@ -247,7 +254,7 @@ Height of the viewport in CSS pixels
 
 > **get** **viewPortWidth**(): `number`
 
-定義於: [packages/board/src/camera/default-camera.ts:167](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L167)
+定義於: [packages/board/src/camera/default-camera.ts:219](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L219)
 
 ##### Description
 
@@ -261,7 +268,7 @@ The width of the viewport. (The width of the canvas in css pixels)
 
 > **set** **viewPortWidth**(`width`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:171](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L171)
+定義於: [packages/board/src/camera/default-camera.ts:223](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L223)
 
 Width of the viewport in CSS pixels
 
@@ -289,7 +296,7 @@ Width of the viewport in CSS pixels
 
 > **get** **zoomBoundaries**(): [`ZoomLevelLimits`](../type-aliases/ZoomLevelLimits.md) \| `undefined`
 
-定義於: [packages/board/src/camera/default-camera.ts:246](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L246)
+定義於: [packages/board/src/camera/default-camera.ts:298](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L298)
 
 ##### Description
 
@@ -303,7 +310,7 @@ The boundaries of the zoom level of the camera.
 
 > **set** **zoomBoundaries**(`zoomBoundaries`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:250](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L250)
+定義於: [packages/board/src/camera/default-camera.ts:302](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L302)
 
 Optional zoom level constraints (min and max zoom)
 
@@ -331,7 +338,7 @@ Optional zoom level constraints (min and max zoom)
 
 > **get** **zoomLevel**(): `number`
 
-定義於: [packages/board/src/camera/default-camera.ts:237](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L237)
+定義於: [packages/board/src/camera/default-camera.ts:289](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L289)
 
 ##### Description
 
@@ -355,7 +362,7 @@ Current zoom level (1.0 = 100%, 2.0 = 200%, etc.)
 
 > **get** **rotation**(): `number`
 
-定義於: [packages/board/src/camera/default-camera.ts:318](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L318)
+定義於: [packages/board/src/camera/default-camera.ts:370](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L370)
 
 Gets the current camera rotation in radians.
 
@@ -377,7 +384,7 @@ Current rotation in radians (0 to 2π), normalized
 
 > **convertFromViewPort2WorldSpace**(`point`): `Point`
 
-定義於: [packages/board/src/camera/default-camera.ts:407](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L407)
+定義於: [packages/board/src/camera/default-camera.ts:459](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L459)
 
 #### 參數
 
@@ -407,7 +414,7 @@ Converts a point from the viewport coordinate system to the world coordinate sys
 
 > **convertFromWorld2ViewPort**(`point`): `Point`
 
-定義於: [packages/board/src/camera/default-camera.ts:422](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L422)
+定義於: [packages/board/src/camera/default-camera.ts:474](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L474)
 
 #### 參數
 
@@ -437,7 +444,7 @@ Converts a point from the world coordinate system to the viewport coordinate sys
 
 > **getCameraOriginInWindow**(`centerInWindow`): `Point`
 
-定義於: [packages/board/src/camera/default-camera.ts:397](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L397)
+定義於: [packages/board/src/camera/default-camera.ts:449](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L449)
 
 #### 參數
 
@@ -465,7 +472,7 @@ The origin of the camera in the window coordinate system.
 
 > **getTransform**(`devicePixelRatio`, `alignCoorindate`): [`TransformationMatrix`](../type-aliases/TransformationMatrix.md)
 
-定義於: [packages/board/src/camera/default-camera.ts:347](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L347)
+定義於: [packages/board/src/camera/default-camera.ts:399](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L399)
 
 #### 參數
 
@@ -506,7 +513,7 @@ The order of the transformation is as follows:
 
 > **getTRS**(`devicePixelRatio`, `alignCoordinateSystem`): `object`
 
-定義於: [packages/board/src/camera/default-camera.ts:554](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L554)
+定義於: [packages/board/src/camera/default-camera.ts:627](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L627)
 
 Decomposes the camera transformation into Translation, Rotation, and Scale components.
 
@@ -572,7 +579,7 @@ Object containing separate scale, rotation, and translation values
 
 > **invertFromWorldSpace2ViewPort**(`point`): `Point`
 
-定義於: [packages/board/src/camera/default-camera.ts:437](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L437)
+定義於: [packages/board/src/camera/default-camera.ts:489](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L489)
 
 #### 參數
 
@@ -598,7 +605,7 @@ Inverts a point from the world coordinate system to the viewport coordinate syst
 
 > **on**\<`K`\>(`eventName`, `callback`, `options?`): [`UnSubscribe`](../type-aliases/UnSubscribe.md)
 
-定義於: [packages/board/src/camera/default-camera.ts:546](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L546)
+定義於: [packages/board/src/camera/default-camera.ts:619](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L619)
 
 Subscribes to camera events with optional AbortController for cancellation.
 
@@ -616,7 +623,7 @@ The event type key from CameraEventMap
 
 `K`
 
-Event type to listen for: 'pan', 'zoom', 'rotate', or 'all'
+Event type to listen for: 'pan', 'zoom', 'rotate', 'boundaries', or 'all'
 
 ##### callback
 
@@ -642,7 +649,8 @@ Available events:
 - 'pan': Triggered when camera position changes
 - 'zoom': Triggered when zoom level changes
 - 'rotate': Triggered when rotation changes
-- 'all': Triggered for any camera change (pan, zoom, or rotate)
+- 'boundaries': Triggered when the position boundaries change
+- 'all': Triggered for any camera change (pan, zoom, rotate, or boundaries)
 
 Use the AbortController pattern to manage multiple subscriptions:
 
@@ -666,6 +674,8 @@ camera.on('all', (event, state) => {
     console.log('Zoom event:', event.deltaZoomAmount);
   } else if (event.type === 'rotate') {
     console.log('Rotate event:', event.deltaRotation);
+  } else if (event.type === 'boundaries') {
+    console.log('Boundaries event:', event.boundaries);
   }
 });
 
@@ -689,9 +699,10 @@ controller.abort();
 
 > **setHorizontalBoundaries**(`min`, `max`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:454](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L454)
+定義於: [packages/board/src/camera/default-camera.ts:513](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L513)
 
-Sets horizontal (x-axis) movement boundaries for the camera.
+Sets the horizontal (x-axis) boundaries, keeping the vertical ones.
+Triggers a 'boundaries' event (and 'all') if they change.
 
 #### 參數
 
@@ -699,21 +710,17 @@ Sets horizontal (x-axis) movement boundaries for the camera.
 
 `number`
 
-Minimum x coordinate in world space
+Minimum x in world coordinates
 
 ##### max
 
 `number`
 
-Maximum x coordinate in world space
+Maximum x in world coordinates (swapped with min if smaller)
 
 #### 回傳
 
 `void`
-
-#### 備註
-
-If min > max, values are automatically swapped.
 
 #### 實作了
 
@@ -725,7 +732,7 @@ If min > max, values are automatically swapped.
 
 > **setMaxZoomLevel**(`maxZoomLevel`): `boolean`
 
-定義於: [packages/board/src/camera/default-camera.ts:254](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L254)
+定義於: [packages/board/src/camera/default-camera.ts:306](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L306)
 
 Updates the maximum allowed zoom level.
 
@@ -751,7 +758,7 @@ Maximum zoom level constraint
 
 > **setMinZoomLevel**(`minZoomLevel`): `boolean`
 
-定義於: [packages/board/src/camera/default-camera.ts:270](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L270)
+定義於: [packages/board/src/camera/default-camera.ts:322](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L322)
 
 Updates the minimum allowed zoom level.
 
@@ -781,7 +788,7 @@ If current zoom is below the new minimum, camera will zoom in to match the minim
 
 > **setPosition**(`destination`): `boolean`
 
-定義於: [packages/board/src/camera/default-camera.ts:216](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L216)
+定義於: [packages/board/src/camera/default-camera.ts:268](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L268)
 
 Sets the camera position and notifies observers if successful.
 
@@ -824,7 +831,7 @@ camera.setPosition({ x: 100, y: 200 }); // Triggers pan event
 
 > **setRotation**(`rotation`): `boolean`
 
-定義於: [packages/board/src/camera/default-camera.ts:374](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L374)
+定義於: [packages/board/src/camera/default-camera.ts:426](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L426)
 
 Sets the camera rotation and notifies observers if successful.
 
@@ -868,7 +875,7 @@ camera.setRotation(Math.PI / 4); // Triggers rotate event
 
 > **setUsingTransformationMatrix**(`transformationMatrix`, `devicePixelRatio`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:566](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L566)
+定義於: [packages/board/src/camera/default-camera.ts:639](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L639)
 
 #### 參數
 
@@ -890,9 +897,10 @@ camera.setRotation(Math.PI / 4); // Triggers rotate event
 
 > **setVerticalBoundaries**(`min`, `max`): `void`
 
-定義於: [packages/board/src/camera/default-camera.ts:477](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L477)
+定義於: [packages/board/src/camera/default-camera.ts:545](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L545)
 
-Sets vertical (y-axis) movement boundaries for the camera.
+Sets the vertical (y-axis) boundaries, keeping the horizontal ones.
+Triggers a 'boundaries' event (and 'all') if they change.
 
 #### 參數
 
@@ -900,21 +908,17 @@ Sets vertical (y-axis) movement boundaries for the camera.
 
 `number`
 
-Minimum y coordinate in world space
+Minimum y in world coordinates
 
 ##### max
 
 `number`
 
-Maximum y coordinate in world space
+Maximum y in world coordinates (swapped with min if smaller)
 
 #### 回傳
 
 `void`
-
-#### 備註
-
-If min > max, values are automatically swapped.
 
 #### 實作了
 
@@ -926,7 +930,7 @@ If min > max, values are automatically swapped.
 
 > **setZoomLevel**(`zoomLevel`): `boolean`
 
-定義於: [packages/board/src/camera/default-camera.ts:297](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L297)
+定義於: [packages/board/src/camera/default-camera.ts:349](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L349)
 
 Sets the camera zoom level and notifies observers if successful.
 
@@ -970,7 +974,7 @@ camera.setZoomLevel(2.0); // Triggers zoom event
 
 > **viewPortAABB**(`alignCoordinate`): `object`
 
-定義於: [packages/board/src/camera/default-camera.ts:583](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L583)
+定義於: [packages/board/src/camera/default-camera.ts:656](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L656)
 
 Calculates the axis-aligned bounding box (AABB) of the viewport in world space.
 
@@ -1010,7 +1014,7 @@ Useful for culling and determining which objects are visible in the current view
 
 > **viewPortInWorldSpace**(`alignCoordinate`): `object`
 
-定義於: [packages/board/src/camera/default-camera.ts:576](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L576)
+定義於: [packages/board/src/camera/default-camera.ts:649](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L649)
 
 Calculates the four corners of the viewport in world space, accounting for rotation.
 

@@ -4,7 +4,7 @@
 
 > **createKmtInputStateMachine**(`context`): [`KmtInputStateMachine`](../type-aliases/KmtInputStateMachine.md)
 
-定義: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:760](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L760)
+定義: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:760](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L760)
 
 Creates a new KMT (Keyboard/Mouse/Trackpad) input state machine.
 

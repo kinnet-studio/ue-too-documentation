@@ -4,7 +4,7 @@
 
 > **computeWithControlPoints**(`tVal`, `controlPoints`): [`Point`](../type-aliases/Point.md)
 
-定義於: [packages/curve/src/b-curve.ts:2244](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/b-curve.ts#L2244)
+定義於: [packages/curve/src/b-curve.ts:2244](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/b-curve.ts#L2244)
 
 Computes point on curve using De Casteljau's algorithm.
 

@@ -2,7 +2,7 @@
 
 # 類別: ZoneHasEntitiesNumberRangePrecondition
 
-定義於: [zone-system/precondition.ts:49](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/zone-system/precondition.ts#L49)
+定義於: [zone-system/precondition.ts:49](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/zone-system/precondition.ts#L49)
 
 ## 實作
 
@@ -14,7 +14,7 @@
 
 > **new ZoneHasEntitiesNumberRangePrecondition**(`_coordinator`, `_zoneEntity`, `_minCount`, `_maxCount`): `ZoneHasEntitiesNumberRangePrecondition`
 
-定義於: [zone-system/precondition.ts:50](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/zone-system/precondition.ts#L50)
+定義於: [zone-system/precondition.ts:50](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/zone-system/precondition.ts#L50)
 
 #### 參數
 
@@ -44,7 +44,7 @@
 
 > **check**(): `boolean`
 
-定義於: [zone-system/precondition.ts:57](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/zone-system/precondition.ts#L57)
+定義於: [zone-system/precondition.ts:57](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/zone-system/precondition.ts#L57)
 
 #### 回傳
 

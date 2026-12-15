@@ -4,7 +4,7 @@
 
 > **useBoard**(): `Board`
 
-Defined in: [hooks/useBoardify.tsx:419](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-react-adapter/src/hooks/useBoardify.tsx#L419)
+Defined in: [hooks/useBoardify.tsx:419](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-react-adapter/src/hooks/useBoardify.tsx#L419)
 
 Hook to access the Board instance from context.
 

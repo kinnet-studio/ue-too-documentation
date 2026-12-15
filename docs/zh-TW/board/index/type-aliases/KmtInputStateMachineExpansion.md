@@ -4,7 +4,7 @@
 
 > **KmtInputStateMachineExpansion**\<`E`, `C`, `S`, `O`\> = (`stock`, `extend`) => `Record`\<`S`, `State`\<`E`, `C`, `S`, `O`\>\>
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:838](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L838)
+定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:838](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L838)
 
 The callback [expandKmtInputStateMachine](../functions/expandKmtInputStateMachine.md) calls with the stock states.
 

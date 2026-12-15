@@ -4,7 +4,7 @@
 
 > **rhumbDistance**(`startCoord`, `endCoord`): `number`
 
-定義於: [rhumbLine.ts:42](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/border/src/rhumbLine.ts#L42)
+定義於: [rhumbLine.ts:42](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/border/src/rhumbLine.ts#L42)
 
 Calculates the distance along a rhumb line between two points.
 

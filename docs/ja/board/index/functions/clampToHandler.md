@@ -4,7 +4,7 @@
 
 > **clampToHandler**(`destination`, `camera`, `config`): `Point`
 
-定義: [packages/board/src/camera/camera-rig/pan-handler.ts:467](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/pan-handler.ts#L467)
+定義: [packages/board/src/camera/camera-rig/pan-handler.ts:467](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-rig/pan-handler.ts#L467)
 
 Handler pipeline step that clamps "pan to" destinations to camera boundaries.
 

@@ -4,6 +4,6 @@
 
 > **PathOp** = \[`"M"`, `number`, `number`\] \| \[`"L"`, `number`, `number`\] \| \[`"C"`, `number`, `number`, `number`, `number`, `number`, `number`\] \| \[`"Z"`\]
 
-定義: [packages/board/src/whiteboard/render/sketch.ts:15](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/render/sketch.ts#L15)
+定義: [packages/board/src/whiteboard/render/sketch.ts:15](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/render/sketch.ts#L15)
 
 One path command in world units: move, line, cubic Bézier, close.

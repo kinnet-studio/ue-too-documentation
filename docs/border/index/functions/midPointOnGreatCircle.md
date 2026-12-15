@@ -4,7 +4,7 @@
 
 > **midPointOnGreatCircle**(`startCoord`, `endCoord`): [`GeoCoord`](../type-aliases/GeoCoord.md)
 
-Defined in: [greateCircle.ts:86](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/border/src/greateCircle.ts#L86)
+Defined in: [greateCircle.ts:86](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/border/src/greateCircle.ts#L86)
 
 Calculates the midpoint along a great circle path.
 

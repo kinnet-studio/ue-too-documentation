@@ -4,7 +4,7 @@
 
 > **inverseMatrix3x3**(`m`): [`Matrix3x3`](../interfaces/Matrix3x3.md) \| `null`
 
-Defined in: [matrix.ts:43](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/math/src/matrix.ts#L43)
+Defined in: [matrix.ts:43](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/math/src/matrix.ts#L43)
 
 ## Parameters
 

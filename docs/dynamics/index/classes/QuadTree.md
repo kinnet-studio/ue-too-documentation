@@ -2,7 +2,7 @@
 
 # Class: QuadTree\<T\>
 
-Defined in: [quadtree.ts:36](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L36)
+Defined in: [quadtree.ts:36](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L36)
 
 QuadTree spatial indexing structure for efficient collision detection.
 
@@ -22,7 +22,7 @@ QuadTree spatial indexing structure for efficient collision detection.
 
 > **new QuadTree**\<`T`\>(`level`, `bounds`): `QuadTree`\<`T`\>
 
-Defined in: [quadtree.ts:45](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L45)
+Defined in: [quadtree.ts:45](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L45)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [quadtree.ts:45](https://github.com/kinnet-studio/ue-too/blob/fab4cd
 
 > **clear**(): `void`
 
-Defined in: [quadtree.ts:70](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L70)
+Defined in: [quadtree.ts:70](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L70)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [quadtree.ts:70](https://github.com/kinnet-studio/ue-too/blob/fab4cd
 
 > **draw**(`context`): `void`
 
-Defined in: [quadtree.ts:52](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L52)
+Defined in: [quadtree.ts:52](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L52)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [quadtree.ts:52](https://github.com/kinnet-studio/ue-too/blob/fab4cd
 
 > **getIndex**(`vBody`): `-1` \| `0` \| `1` \| `2` \| `3`
 
-Defined in: [quadtree.ts:121](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L121)
+Defined in: [quadtree.ts:121](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L121)
 
 #### Parameters
 
@@ -100,7 +100,7 @@ Defined in: [quadtree.ts:121](https://github.com/kinnet-studio/ue-too/blob/fab4c
 
 > **insert**(`vBody`): `void`
 
-Defined in: [quadtree.ts:148](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L148)
+Defined in: [quadtree.ts:148](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L148)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [quadtree.ts:148](https://github.com/kinnet-studio/ue-too/blob/fab4c
 
 > **retrieve**(`vBody`): `T`[]
 
-Defined in: [quadtree.ts:183](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L183)
+Defined in: [quadtree.ts:183](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L183)
 
 #### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [quadtree.ts:183](https://github.com/kinnet-studio/ue-too/blob/fab4c
 
 > **split**(): `void`
 
-Defined in: [quadtree.ts:81](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/quadtree.ts#L81)
+Defined in: [quadtree.ts:81](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/quadtree.ts#L81)
 
 #### Returns
 
