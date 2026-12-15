@@ -1,4 +1,4 @@
-# @ue-too/animate v0.23.1
+# @ue-too/animate v0.24.0
 
 ## ドキュメント
 

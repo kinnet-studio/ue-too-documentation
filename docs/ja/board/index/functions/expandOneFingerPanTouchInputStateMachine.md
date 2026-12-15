@@ -4,7 +4,7 @@
 
 > **expandOneFingerPanTouchInputStateMachine**\<`E`, `C`, `S`, `O`\>(`context`, `define`, `initialState`): `TemplateStateMachine`\<`E`, `C`, `S`, `O`\>
 
-定義: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:434](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L434)
+定義: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:434](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L434)
 
 Builds a one-finger-pan touch input state machine with more events, states,
 context or outputs than the stock one, reusing every built-in state.

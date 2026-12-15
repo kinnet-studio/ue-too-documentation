@@ -4,7 +4,7 @@
 
 > **invertFromWorldSpace**(`point`, `viewPortWidth`, `viewPortHeight`, `cameraPosition`, `cameraZoomLevel`, `cameraRotation`): `Point`
 
-Defined in: [packages/board/src/camera/utils/coordinate-conversion.ts:263](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/utils/coordinate-conversion.ts#L263)
+Defined in: [packages/board/src/camera/utils/coordinate-conversion.ts:263](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/utils/coordinate-conversion.ts#L263)
 
 Converts a world point to canvas coordinates (bottom-left origin).
 

@@ -2,17 +2,17 @@
 
 # クラス: CameraUpdatePublisher
 
-定義: [packages/board/src/camera/update-publisher.ts:212](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L212)
+定義: [packages/board/src/camera/update-publisher.ts:251](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L251)
 
 Event publisher for camera state changes using the Observable pattern.
-Manages subscriptions and notifications for pan, zoom, and rotate events.
+Manages subscriptions and notifications for pan, zoom, rotate and boundaries events.
 
 ## Remarks
 
 This class is used internally by [DefaultBoardCamera](DefaultBoardCamera.md) to implement the event system.
 You typically don't instantiate this directly unless building custom camera implementations.
 
-Each specific event (pan, zoom, rotate) also triggers the 'all' event, allowing
+Each specific event (pan, zoom, rotate, boundaries) also triggers the 'all' event, allowing
 listeners to subscribe to any camera change with a single handler.
 
 ## 例
@@ -42,7 +42,7 @@ publisher.notifyPan(
 
 > **new CameraUpdatePublisher**(): `CameraUpdatePublisher`
 
-定義: [packages/board/src/camera/update-publisher.ts:221](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L221)
+定義: [packages/board/src/camera/update-publisher.ts:261](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L261)
 
 Creates a new camera event publisher with async observables for each event type.
 
@@ -52,11 +52,40 @@ Creates a new camera event publisher with async observables for each event type.
 
 ## メソッド
 
+### notifyBoundaries()
+
+> **notifyBoundaries**(`event`, `cameraState`): `void`
+
+定義: [packages/board/src/camera/update-publisher.ts:323](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L323)
+
+Notifies all boundaries event subscribers.
+Also triggers the 'all' event with type discrimination.
+
+#### パラメータ
+
+##### event
+
+[`CameraBoundariesEventPayload`](../type-aliases/CameraBoundariesEventPayload.md)
+
+Boundaries event payload containing the new boundaries
+
+##### cameraState
+
+[`CameraState`](../type-aliases/CameraState.md)
+
+Current camera state snapshot
+
+#### 戻り値
+
+`void`
+
+***
+
 ### notifyPan()
 
 > **notifyPan**(`event`, `cameraState`): `void`
 
-定義: [packages/board/src/camera/update-publisher.ts:235](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L235)
+定義: [packages/board/src/camera/update-publisher.ts:278](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L278)
 
 Notifies all pan event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -85,7 +114,7 @@ Current camera state snapshot
 
 > **notifyRotate**(`event`, `cameraState`): `void`
 
-定義: [packages/board/src/camera/update-publisher.ts:262](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L262)
+定義: [packages/board/src/camera/update-publisher.ts:305](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L305)
 
 Notifies all rotation event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -114,7 +143,7 @@ Current camera state snapshot
 
 > **notifyZoom**(`event`, `cameraState`): `void`
 
-定義: [packages/board/src/camera/update-publisher.ts:247](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L247)
+定義: [packages/board/src/camera/update-publisher.ts:290](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L290)
 
 Notifies all zoom event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -143,7 +172,7 @@ Current camera state snapshot
 
 > **on**\<`K`\>(`eventName`, `callback`, `options?`): [`UnSubscribe`](../type-aliases/UnSubscribe.md)
 
-定義: [packages/board/src/camera/update-publisher.ts:321](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/update-publisher.ts#L321)
+定義: [packages/board/src/camera/update-publisher.ts:385](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L385)
 
 Subscribes to camera events with type-safe callbacks and optional AbortController support.
 
@@ -161,7 +190,7 @@ The event type key from CameraEventMap
 
 `K`
 
-Event type to subscribe to ('pan', 'zoom', 'rotate', or 'all')
+Event type to subscribe to ('pan', 'zoom', 'rotate', 'boundaries', or 'all')
 
 ##### callback
 
@@ -219,6 +248,9 @@ publisher.on('all', (event, state) => {
       break;
     case 'rotate':
       console.log('Rotate:', event.deltaRotation);
+      break;
+    case 'boundaries':
+      console.log('Boundaries:', event.boundaries);
       break;
   }
 });

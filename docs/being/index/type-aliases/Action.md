@@ -4,7 +4,7 @@
 
 > **Action**\<`Context`, `EventPayloadMapping`, `States`, `EventOutputMapping`, `Output`\> = `object`
 
-Defined in: [interface.ts:480](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L480)
+Defined in: [interface.ts:480](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L480)
 
 ## Type Parameters
 
@@ -34,7 +34,7 @@ Defined in: [interface.ts:480](https://github.com/kinnet-studio/ue-too/blob/fab4
 
 > **action**: (`context`, `event`, `stateMachine`) => `Output` \| `void`
 
-Defined in: [interface.ts:489](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L489)
+Defined in: [interface.ts:489](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L489)
 
 #### Parameters
 
@@ -60,4 +60,4 @@ Defined in: [interface.ts:489](https://github.com/kinnet-studio/ue-too/blob/fab4
 
 > `optional` **defaultTargetState**: `States`
 
-Defined in: [interface.ts:499](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/being/src/interface.ts#L499)
+Defined in: [interface.ts:499](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L499)

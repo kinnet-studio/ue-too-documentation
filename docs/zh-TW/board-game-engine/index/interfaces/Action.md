@@ -2,7 +2,7 @@
 
 # 介面: Action
 
-定義於: [action-system/action.ts:7](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/action-system/action.ts#L7)
+定義於: [action-system/action.ts:7](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/action-system/action.ts#L7)
 
 ## 屬性
 
@@ -10,4 +10,4 @@
 
 > **type**: `string`
 
-定義於: [action-system/action.ts:8](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board-game-engine/src/action-system/action.ts#L8)
+定義於: [action-system/action.ts:8](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/action-system/action.ts#L8)

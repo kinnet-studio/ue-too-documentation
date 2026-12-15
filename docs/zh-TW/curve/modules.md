@@ -1,4 +1,4 @@
-# @ue-too/curve v0.23.1
+# @ue-too/curve v0.24.0
 
 ## 文件
 

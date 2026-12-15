@@ -4,7 +4,7 @@
 
 > **createDefaultPanToHandler**(): [`PanToHandlerFunction`](../type-aliases/PanToHandlerFunction.md)
 
-Defined in: [packages/board/src/camera/camera-rig/pan-handler.ts:258](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-rig/pan-handler.ts#L258)
+Defined in: [packages/board/src/camera/camera-rig/pan-handler.ts:258](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-rig/pan-handler.ts#L258)
 
 Creates a default "pan to" handler pipeline for absolute camera positioning.
 

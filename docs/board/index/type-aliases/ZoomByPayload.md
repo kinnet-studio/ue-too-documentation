@@ -4,7 +4,7 @@
 
 > **ZoomByPayload** = `object`
 
-Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts:47](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts#L47)
+Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts:47](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts#L47)
 
 Payload for zoom-by input events (relative zoom without anchor).
 
@@ -14,6 +14,6 @@ Payload for zoom-by input events (relative zoom without anchor).
 
 > **deltaZoom**: `number`
 
-Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts:49](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts#L49)
+Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts:49](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/zoom-control-state-machine.ts#L49)
 
 Zoom delta amount (multiplier)

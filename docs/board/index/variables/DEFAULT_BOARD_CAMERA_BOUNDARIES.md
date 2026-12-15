@@ -4,6 +4,6 @@
 
 > `const` **DEFAULT\_BOARD\_CAMERA\_BOUNDARIES**: [`Boundaries`](../type-aliases/Boundaries.md)
 
-Defined in: [packages/board/src/camera/default-camera.ts:30](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/camera/default-camera.ts#L30)
+Defined in: [packages/board/src/camera/default-camera.ts:57](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/default-camera.ts#L57)
 
 Default position boundaries (±10000 on both axes)

@@ -4,7 +4,7 @@
 
 > **getLineIntersection**(`startPoint`, `endPoint`, `startPoint2`, `endPoint2`): `object`
 
-定義於: [packages/curve/src/line.ts:112](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/curve/src/line.ts#L112)
+定義於: [packages/curve/src/line.ts:112](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L112)
 
 ## 參數
 

@@ -4,6 +4,6 @@
 
 > `const` **SNAPSHOT\_VERSION**: `1` = `1`
 
-定義於: [packages/board/src/whiteboard/document/snapshot.ts:15](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/board/src/whiteboard/document/snapshot.ts#L15)
+定義於: [packages/board/src/whiteboard/document/snapshot.ts:15](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/document/snapshot.ts#L15)
 
 The snapshot format this version writes and the newest it reads.

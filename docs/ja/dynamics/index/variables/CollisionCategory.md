@@ -4,7 +4,7 @@
 
 > `const` **CollisionCategory**: `object`
 
-定義: [collision-filter.ts:146](https://github.com/kinnet-studio/ue-too/blob/fab4cda2ee196c29485813b17d7855b694203db1/packages/dynamics/src/collision-filter.ts#L146)
+定義: [collision-filter.ts:146](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/collision-filter.ts#L146)
 
 Predefined collision categories for common game entities.
 

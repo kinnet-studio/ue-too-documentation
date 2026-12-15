@@ -1,4 +1,4 @@
-# @ue-too/border v0.23.1
+# @ue-too/border v0.24.0
 
 ## Documents
 
