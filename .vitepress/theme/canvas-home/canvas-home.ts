@@ -13,6 +13,7 @@
 import { Board, type CameraMuxWithAnimationAndLock, createWorldAnchorZoomPanPath, type KmtInputMode, type ZoomPanPath } from '@ue-too/board'
 import { Editor, type WhiteboardDocument, type WhiteboardTheme } from '@ue-too/board/whiteboard'
 import { backPillRect, inRect, isAway, PILL_HEIGHT, type Rect, type View } from './back-to-start'
+import { gridRows } from './dot-grid'
 import { hitButton, layoutHero, type HeroButton, type HeroContent, type HeroLayout, type Measure } from './hero-layout'
 import { textShear } from './text-tilt'
 
@@ -79,9 +80,6 @@ const MAX_ZOOM = 4
 const MIN_START_ZOOM = 0.5
 // How far the camera centre can move from the hero, in world units
 const PAN_LIMIT = 4000
-// Grid spacing in world units, doubled while the dots would be closer than MIN_GRID_PX on screen
-const GRID = 40
-const MIN_GRID_PX = 16
 const BUTTON_RADIUS = 20
 const PILL_FONT_SIZE = 13
 // How much of the window's bottom the HTML column (hint and dock) covers
@@ -364,20 +362,20 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
     ]
     const min = { x: Math.min(corners[0]!.x, corners[1]!.x), y: Math.min(corners[0]!.y, corners[1]!.y) }
     const max = { x: Math.max(corners[0]!.x, corners[1]!.x), y: Math.max(corners[0]!.y, corners[1]!.y) }
-    let spacing = GRID
-    while (spacing * zoom < MIN_GRID_PX) spacing *= 2
-    // Dots stay 2px wide on screen whatever the zoom
-    const size = 2 / zoom
+    // A dashed line per row, each dash a dot; one path of all the dots costs a pass over the whole window (see dot-grid.ts)
+    const rows = gridRows(min, max, zoom)
     ctx.save()
     ctx.globalAlpha = 0.35
-    ctx.fillStyle = colors.grid
-    ctx.beginPath()
-    for (let x = Math.floor(min.x / spacing) * spacing; x <= max.x; x += spacing) {
-      for (let y = Math.floor(min.y / spacing) * spacing; y <= max.y; y += spacing) {
-        ctx.rect(x - size / 2, y - size / 2, size, size)
-      }
+    ctx.strokeStyle = colors.grid
+    ctx.lineWidth = rows.size
+    ctx.setLineDash(rows.dash)
+    for (let i = 0; i < rows.count; i++) {
+      const y = rows.top + i * rows.spacing
+      ctx.beginPath()
+      ctx.moveTo(rows.x1, y)
+      ctx.lineTo(rows.x2, y)
+      ctx.stroke()
     }
-    ctx.fill()
     ctx.restore()
   }
 
