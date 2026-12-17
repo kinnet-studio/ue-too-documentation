@@ -10,10 +10,11 @@
  * CanvasHome.vue, so only the home page downloads the board.
  */
 
-import { Board, type CameraMuxWithAnimationAndLock, createZoomPanPath, type KmtInputMode, type ZoomPanPath } from '@ue-too/board'
+import { Board, type CameraMuxWithAnimationAndLock, createWorldAnchorZoomPanPath, type KmtInputMode, type ZoomPanPath } from '@ue-too/board'
 import { Editor, type WhiteboardDocument, type WhiteboardTheme } from '@ue-too/board/whiteboard'
 import { backPillRect, inRect, isAway, PILL_HEIGHT, type Rect, type View } from './back-to-start'
 import { hitButton, layoutHero, type HeroButton, type HeroContent, type HeroLayout, type Measure } from './hero-layout'
+import { textShear } from './text-tilt'
 
 interface Point {
   x: number
@@ -178,7 +179,7 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
   // The view the page opened with, set by frameHero()
   let home: View = currentView()
   // The flight back to it, while one is under way
-  let flight: { path: ZoomPanPath; start: number } | null = null
+  let flight: { path: Pick<ZoomPanPath, 'at'>; start: number } | null = null
   // The Back to start pill as last drawn (window coordinates), or null while hidden
   let backRect: Rect | null = null
   let backHovered = false
@@ -236,10 +237,11 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
     return { position: { ...board.camera.position }, zoomLevel: board.camera.zoomLevel }
   }
 
-  // Fly back along a smooth zoom-and-pan path: on a long trip the camera zooms
-  // out, glides across and zooms back in
+  // Fly straight back: everything on the canvas slides along a straight line on
+  // screen to where it sat when the page opened, and the zoom only changes if
+  // the visitor changed it
   function goBack() {
-    flight = { path: createZoomPanPath(currentView(), home, board.camera.viewPortWidth), start: performance.now() }
+    flight = { path: createWorldAnchorZoomPanPath(currentView(), home), start: performance.now() }
     // Put the mux's pan and zoom into their animation state; the board's own
     // gestures (Ctrl + scroll, pinch, Space + drag) move them out of it again
     mux.initatePanTransition()
@@ -379,6 +381,15 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
     ctx.restore()
   }
 
+  // Text that glides with the camera instead of hopping from pixel row to pixel row (see text-tilt.ts)
+  function fillGlidingText(ctx: CanvasRenderingContext2D, text: string, x: number, y: number, zoom: number) {
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.transform(1, textShear(zoom, window.devicePixelRatio), 0, 1, 0, 0)
+    ctx.fillText(text, 0, 0)
+    ctx.restore()
+  }
+
   function drawHero(ctx: LetterSpacingContext, zoom: number) {
     ctx.textAlign = 'center'
     ctx.textBaseline = 'middle'
@@ -386,7 +397,7 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
       ctx.font = line.font
       setLetterSpacing(ctx, line.letterSpacing)
       ctx.fillStyle = colors[line.role]
-      ctx.fillText(line.text, line.x, line.y)
+      fillGlidingText(ctx, line.text, line.x, line.y, zoom)
     }
     setLetterSpacing(ctx, 0)
     for (const button of layout.buttons) {
@@ -403,7 +414,7 @@ export function mountCanvasHome(canvas: HTMLCanvasElement, options: CanvasHomeOp
       }
       ctx.font = button.font
       ctx.fillStyle = palette.text
-      ctx.fillText(button.text, button.x + button.width / 2, button.y + button.height / 2)
+      fillGlidingText(ctx, button.text, button.x + button.width / 2, button.y + button.height / 2, zoom)
       if (focused === button.index) {
         // 2px ring, 3px out, both constant on screen
         const offset = 3 / zoom

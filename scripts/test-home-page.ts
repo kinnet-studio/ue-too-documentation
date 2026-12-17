@@ -84,6 +84,80 @@ async function drag(page: Page, from: { x: number; y: number }, to: { x: number;
 // Empty canvas well away from the hero, at the default 1400 × 1000 window
 const EMPTY = { x: 200, y: 760 }
 
+interface FrameSample {
+  x: number
+  y: number
+  zoom: number
+  /** Mean y of the pixels drawn inside the ink box, in canvas pixels (null without a box, or when it holds no ink) */
+  inkY: number | null
+}
+
+declare global {
+  interface Window {
+    __frames?: FrameSample[]
+  }
+}
+
+// Samples the camera after every frame the canvas draws, until stopFrames().
+// With `inkBox` (world coordinates), also measures where the pixels drawn
+// inside that box sit, to a fraction of a pixel
+async function startFrames(page: Page, inkBox?: Rect) {
+  await page.evaluate(box => {
+    const home = window.__canvasHome!
+    const canvas = document.querySelector<HTMLCanvasElement>('canvas.canvas-home')!
+    const context = canvas.getContext('2d')!
+    const frames: FrameSample[] = []
+    window.__frames = frames
+    // Asked for between two frames, so it runs after the canvas has drawn each one
+    const tick = () => {
+      if (window.__frames !== frames) return
+      const camera = home.camera()
+      let inkY: number | null = null
+      if (box) {
+        const ratio = window.devicePixelRatio
+        const left = Math.round(((box.x - camera.x) * camera.zoom + window.innerWidth / 2) * ratio)
+        const top = Math.round(((box.y - camera.y) * camera.zoom + window.innerHeight / 2) * ratio)
+        const width = Math.round(box.width * camera.zoom * ratio)
+        const height = Math.round(box.height * camera.zoom * ratio)
+        const alpha = context.getImageData(left, top, width, height).data
+        let ink = 0
+        let weighted = 0
+        for (let row = 0; row < height; row++) {
+          let rowInk = 0
+          for (let column = 0; column < width; column++) rowInk += alpha[(row * width + column) * 4 + 3]!
+          ink += rowInk
+          weighted += rowInk * (top + row + 0.5)
+        }
+        if (ink > 0) inkY = weighted / ink
+      }
+      frames.push({ ...camera, inkY })
+      requestAnimationFrame(tick)
+    }
+    requestAnimationFrame(tick)
+  }, inkBox ?? null)
+}
+
+async function stopFrames(page: Page): Promise<FrameSample[]> {
+  return page.evaluate(() => {
+    const frames = window.__frames ?? []
+    delete window.__frames
+    return frames
+  })
+}
+
+// Pans away, flies back with the pill and returns every frame from the click to the landing
+async function flyBack(page: Page, pan: { x: number; y: number }, inkBox?: Rect): Promise<FrameSample[]> {
+  await drag(page, EMPTY, { x: EMPTY.x + pan.x, y: EMPTY.y + pan.y })
+  await page.waitForTimeout(100)
+  const rect = await backRect(page)
+  assert(rect, 'Back to start did not show after panning')
+  const pill = centre(rect)
+  await startFrames(page, inkBox)
+  await page.mouse.click(pill.x, pill.y)
+  await page.waitForTimeout(1300)
+  return stopFrames(page)
+}
+
 async function onPackagesPage(page: Page, locale = '') {
   const pattern = new RegExp(`^${new URL(siteUrl).pathname}${locale}packages(\\.html)?$`)
   await page.waitForURL(url => pattern.test(url.pathname), { timeout: TIMEOUT })
@@ -266,6 +340,54 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     const end = await camera(page)
     assert(end.x === start.x && end.y === start.y && end.zoom === start.zoom, `landed at ${JSON.stringify(end)}, start was ${JSON.stringify(start)}`)
     assert((await backRect(page)) === null, 'Back to start still shows at the start view')
+    await context.close()
+  },
+
+  // A trip back that only pans slides straight home: the zoom never changes on the way
+  async 'back-to-start-keeps-zoom'(browser) {
+    const { context, page } = await openHome(browser)
+    const start = await camera(page)
+    const frames = await flyBack(page, { x: 300, y: 150 })
+    const first = frames[0]!
+    const last = frames[frames.length - 1]!
+    assert(first.x !== start.x && first.y !== start.y, `the recording missed the flight: it starts at ${JSON.stringify(first)}`)
+    assert(last.x === start.x && last.y === start.y, `landed at ${JSON.stringify(last)}, start was ${JSON.stringify(start)}`)
+    const moving = frames.filter((frame, i) => i > 0 && (frame.x !== frames[i - 1]!.x || frame.y !== frames[i - 1]!.y))
+    assert(moving.length >= 20, `only ${moving.length} frames of flight`)
+    const lowest = Math.min(...frames.map(frame => frame.zoom))
+    const highest = Math.max(...frames.map(frame => frame.zoom))
+    near(lowest, start.zoom, 1e-9, 'lowest zoom on a pan-only trip back')
+    near(highest, start.zoom, 1e-9, 'highest zoom on a pan-only trip back')
+    await context.close()
+  },
+
+  // The hero's text glides with the camera: Chromium would snap each line to
+  // whole pixels vertically, so the text hopped while everything else slid
+  async 'hero-text-glides'(browser) {
+    const { context, page } = await openHome(browser)
+    await waitForDock(page)
+    const start = await camera(page)
+    const button = await buttonRect(page)
+    // The heading and tagline: the 270 world units above the button's top margin
+    const inkBox = {
+      x: (button.x + button.width / 2 - 700) / start.zoom + start.x - 340,
+      y: (button.y - 500) / start.zoom + start.y - 290,
+      width: 680,
+      height: 270,
+    }
+    const frames = await flyBack(page, { x: 160, y: 110 }, inkBox)
+    const ratio = await page.evaluate(() => window.devicePixelRatio)
+    // Where the ink sits in the world; with the camera followed exactly, the same place in every frame
+    const inWorld = (frame: FrameSample) => (frame.inkY! / ratio - 500) / frame.zoom + frame.y
+    assert(frames.every(frame => frame.inkY !== null), 'a frame had no hero text in view')
+    const last = frames[frames.length - 1]!
+    assert(last.x === start.x && last.y === start.y, `landed at ${JSON.stringify(last)}, start was ${JSON.stringify(start)}`)
+    const moving = frames.filter((frame, i) => i > 0 && frame.y !== frames[i - 1]!.y)
+    assert(moving.length >= 20, `only ${moving.length} frames of flight`)
+    // How far off, in canvas pixels, the text is drawn from where the camera puts it
+    const offTrack = frames.map(frame => (inWorld(frame) - inWorld(last)) * frame.zoom * ratio)
+    const worst = Math.max(...offTrack.map(Math.abs))
+    assert(worst <= 0.25, `the hero text strays ${worst.toFixed(2)}px from the camera's path (snapping to whole pixels gives about 0.5)`)
     await context.close()
   },
 
