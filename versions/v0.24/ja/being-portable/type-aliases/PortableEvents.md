@@ -1,0 +1,10 @@
+[@ue-too/being-portable](../globals.md) / PortableEvents
+
+# 型エイリアス: PortableEvents
+
+> **PortableEvents** = `Record`\<`never`, `never`\>
+
+定義: [being-portable/src/api-types.ts:12](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/api-types.ts#L12)
+
+Event mapping of a portable machine. Events are only known at runtime, so
+`happens` accepts any event name and an optional payload.

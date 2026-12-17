@@ -4,17 +4,11 @@
 
 > **extendSmoothStroke**(`samples`, `settled`, `options`): [`PointPair`](../type-aliases/PointPair.md)[]
 
-定義: [packages/board/src/whiteboard/geometry/smooth.ts:268](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/geometry/smooth.ts#L268)
+定義: [packages/board/src/whiteboard/geometry/smooth.ts:300](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/smooth.ts#L300)
 
-The smoothed stroke after the newest of `samples` arrived (the same as
-`smoothStroke(samples, options)`), settling one more segment into
-`settled`, so each new sample smooths two segments however long the
-stroke is.
-
-Sample `n` decides the last unknowns of segment `n − 2`: its far
-neighbour, and whether sample `n − 1` is a corner. That segment and
-sample `n − 1` join `settled`; segment `n − 1` is drawn one-sided, with
-what is known so far.
+Produce the same line as [smoothStroke](smoothStroke.md) after one new sample.
+Segment j needs knots through j + 2. With filtering, that last knot
+needs sample j + 3, so the last two segments remain provisional.
 
 ## パラメータ
 
@@ -28,8 +22,7 @@ The pointer samples so far, at least two
 
 [`PointPair`](../type-aliases/PointPair.md)[]
 
-The caller's settled points: create it as `[samples[0]]`
-when the stroke starts. It is appended to, never rewritten
+Initialize with [samples[0]] and reuse for this stroke.
 
 ### options
 
@@ -40,5 +33,3 @@ How to smooth
 ## 戻り値
 
 [`PointPair`](../type-aliases/PointPair.md)[]
-
-The smoothed stroke, starting with the contents of `settled`

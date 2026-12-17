@@ -4,7 +4,7 @@
 
 > **isCorner**(`prev`, `at`, `next`, `cornerAngle`): `boolean`
 
-定義於: [packages/board/src/whiteboard/geometry/smooth.ts:119](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/geometry/smooth.ts#L119)
+定義於: [packages/board/src/whiteboard/geometry/smooth.ts:124](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/smooth.ts#L124)
 
 Whether the stroke turns by at least `cornerAngle` (radians) at `at`,
 between `at − prev` and `next − at`. A zero-length side has no direction

@@ -4,7 +4,7 @@
 
 > **createId**(`random`): `string`
 
-Defined in: [packages/board/src/whiteboard/document/ids.ts:25](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/document/ids.ts#L25)
+Defined in: [packages/board/src/whiteboard/document/ids.ts:25](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/ids.ts#L25)
 
 A new random record id: 16 base-62 characters (about 95 bits).
 

@@ -4,7 +4,7 @@
 
 > **EventHandled**\<`States`, `Output`\> = `object` & `WithOutput`\<`Output`\>
 
-定義: [interface.ts:139](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L139)
+定義: [interface.ts:139](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being/src/interface.ts#L139)
 
 Result type when an event is successfully handled by a state.
 

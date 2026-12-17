@@ -4,7 +4,7 @@
 
 > **StateChangeCallback**\<`States`\> = (`currentState`, `nextState`) => `void`
 
-Defined in: [interface.ts:297](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being/src/interface.ts#L297)
+Defined in: [interface.ts:297](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being/src/interface.ts#L297)
 
 ## Type Parameters
 

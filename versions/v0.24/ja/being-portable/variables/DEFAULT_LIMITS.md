@@ -1,0 +1,9 @@
+[@ue-too/being-portable](../globals.md) / DEFAULT\_LIMITS
+
+# 変数: DEFAULT\_LIMITS
+
+> `const` **DEFAULT\_LIMITS**: [`Limits`](../type-aliases/Limits.md)
+
+定義: [being-portable/src/limits.ts:40](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/limits.ts#L40)
+
+The limits used when a host does not override them.

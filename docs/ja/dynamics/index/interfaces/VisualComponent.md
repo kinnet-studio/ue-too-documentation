@@ -2,7 +2,7 @@
 
 # インターフェイス: VisualComponent
 
-定義: [rigidbody.ts:66](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/rigidbody.ts#L66)
+定義: [rigidbody.ts:66](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/dynamics/src/rigidbody.ts#L66)
 
 ## メソッド
 
@@ -10,7 +10,7 @@
 
 > **draw**(`ctx`): `void`
 
-定義: [rigidbody.ts:67](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/dynamics/src/rigidbody.ts#L67)
+定義: [rigidbody.ts:67](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/dynamics/src/rigidbody.ts#L67)
 
 #### パラメータ
 

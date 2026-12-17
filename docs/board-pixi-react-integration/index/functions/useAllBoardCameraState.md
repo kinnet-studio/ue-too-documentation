@@ -4,7 +4,7 @@
 
 > **useAllBoardCameraState**(): `object`
 
-Defined in: [board-pixi-react-integration/src/hooks/pixi/camera.ts:12](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-react-integration/src/hooks/pixi/camera.ts#L12)
+Defined in: [board-pixi-react-integration/src/hooks/pixi/camera.ts:12](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/hooks/pixi/camera.ts#L12)
 
 ## Returns
 

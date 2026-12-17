@@ -2,7 +2,7 @@
 
 # Interface: SerializedEntity
 
-Defined in: [index.ts:359](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L359)
+Defined in: [index.ts:359](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L359)
 
 Serialized representation of an entity's component data.
 
@@ -12,7 +12,7 @@ Serialized representation of an entity's component data.
 
 > **components**: `Record`\<`string`, `unknown`\>
 
-Defined in: [index.ts:363](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L363)
+Defined in: [index.ts:363](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L363)
 
 Map of component names (as strings) to their serialized data
 
@@ -22,6 +22,6 @@ Map of component names (as strings) to their serialized data
 
 > **entity**: `number`
 
-Defined in: [index.ts:361](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L361)
+Defined in: [index.ts:361](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L361)
 
 The entity ID

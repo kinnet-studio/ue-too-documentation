@@ -2,7 +2,7 @@
 
 # Interface: SerializedComponentSchema
 
-Defined in: [index.ts:350](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L350)
+Defined in: [index.ts:350](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L350)
 
 Serialized representation of a component schema for JSON storage.
 Component names are stored as strings (using Symbol.for keys for global symbols).
@@ -13,7 +13,7 @@ Component names are stored as strings (using Symbol.for keys for global symbols)
 
 > **componentName**: `string`
 
-Defined in: [index.ts:351](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L351)
+Defined in: [index.ts:351](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L351)
 
 ***
 
@@ -21,4 +21,4 @@ Defined in: [index.ts:351](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2
 
 > **fields**: `SerializedComponentField`[]
 
-Defined in: [index.ts:352](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L352)
+Defined in: [index.ts:352](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L352)

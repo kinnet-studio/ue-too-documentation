@@ -2,7 +2,7 @@
 
 # インターフェイス: Capsule
 
-定義: [packages/board/src/whiteboard/geometry/erase.ts:13](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/geometry/erase.ts#L13)
+定義: [packages/board/src/whiteboard/geometry/erase.ts:13](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L13)
 
 The area one eraser move sweeps: the segment `from`–`to` thickened by
 `radius`, a rectangle with a half-disk at each end. When `from` equals
@@ -14,7 +14,7 @@ The area one eraser move sweeps: the segment `from`–`to` thickened by
 
 > **from**: `Point`
 
-定義: [packages/board/src/whiteboard/geometry/erase.ts:14](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/geometry/erase.ts#L14)
+定義: [packages/board/src/whiteboard/geometry/erase.ts:14](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L14)
 
 ***
 
@@ -22,7 +22,7 @@ The area one eraser move sweeps: the segment `from`–`to` thickened by
 
 > **radius**: `number`
 
-定義: [packages/board/src/whiteboard/geometry/erase.ts:16](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/geometry/erase.ts#L16)
+定義: [packages/board/src/whiteboard/geometry/erase.ts:16](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L16)
 
 ***
 
@@ -30,4 +30,4 @@ The area one eraser move sweeps: the segment `from`–`to` thickened by
 
 > **to**: `Point`
 
-定義: [packages/board/src/whiteboard/geometry/erase.ts:15](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/geometry/erase.ts#L15)
+定義: [packages/board/src/whiteboard/geometry/erase.ts:15](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L15)

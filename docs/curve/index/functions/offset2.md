@@ -4,7 +4,7 @@
 
 > **offset2**(`curve`, `d`): `object`
 
-Defined in: [packages/curve/src/b-curve.ts:1630](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/b-curve.ts#L1630)
+Defined in: [packages/curve/src/b-curve.ts:1630](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/b-curve.ts#L1630)
 
 Alternative offset implementation using LUT-based approach.
 

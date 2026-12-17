@@ -4,7 +4,7 @@
 
 > **ZoomPanPathOptions** = `object`
 
-定義: [packages/board/src/camera/utils/zoom-pan-path.ts:22](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/utils/zoom-pan-path.ts#L22)
+定義: [packages/board/src/camera/utils/zoom-pan-path.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L22)
 
 Options for [createZoomPanPath](../functions/createZoomPanPath.md).
 
@@ -14,7 +14,7 @@ Options for [createZoomPanPath](../functions/createZoomPanPath.md).
 
 > `optional` **rho**: `number`
 
-定義: [packages/board/src/camera/utils/zoom-pan-path.ts:22](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/utils/zoom-pan-path.ts#L22)
+定義: [packages/board/src/camera/utils/zoom-pan-path.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L22)
 
 How much the path zooms out to travel. Higher values zoom out
 further and pan less; must be greater than 0. Defaults to
