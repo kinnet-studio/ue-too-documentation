@@ -13,6 +13,7 @@ import type { Browser, BrowserContext, BrowserContextOptions, Page } from 'playw
 import { launchBrowser } from './browser'
 // For the window.__canvasHome test hook's type
 import type {} from '../.vitepress/theme/canvas-home/canvas-home'
+import { gridSpacing } from '../.vitepress/theme/canvas-home/dot-grid'
 
 const TIMEOUT = 20000
 const DEFAULT_URL = 'http://localhost:4173/'
@@ -388,6 +389,77 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     const offTrack = frames.map(frame => (inWorld(frame) - inWorld(last)) * frame.zoom * ratio)
     const worst = Math.max(...offTrack.map(Math.abs))
     assert(worst <= 0.25, `the hero text strays ${worst.toFixed(2)}px from the camera's path (snapping to whole pixels gives about 0.5)`)
+    await context.close()
+  },
+
+  // The dot grid is a dashed line per row, each dash a dot. As one path with a
+  // square per dot, its fill reached across the whole window, and browsers
+  // spend time on every pixel a path's fill spans: on each frame the grid cost
+  // more than the rest of the canvas put together
+  async 'grid-draws-in-rows'(browser) {
+    const { context, page } = await openHome(browser)
+    const frame = await page.evaluate(
+      () =>
+        new Promise<{ squares: number; rows: number }>(resolve => {
+          const prototype = CanvasRenderingContext2D.prototype
+          const { beginPath, rect, fill, stroke } = prototype
+          // Squares in the path being built, the most a single fill() held, and the dashed lines stroked
+          let building = 0
+          let squares = 0
+          let rows = 0
+          prototype.beginPath = function () {
+            building = 0
+            beginPath.call(this)
+          }
+          prototype.rect = function (x: number, y: number, w: number, h: number) {
+            building++
+            rect.call(this, x, y, w, h)
+          }
+          prototype.fill = function (...args: unknown[]) {
+            squares = Math.max(squares, building)
+            fill.apply(this, args as [])
+          }
+          prototype.stroke = function (...args: unknown[]) {
+            if (this.getLineDash().length > 0) rows++
+            stroke.apply(this, args as [])
+          }
+          // The canvas draws before these callbacks run: count one whole frame of its drawing
+          requestAnimationFrame(() => {
+            squares = 0
+            rows = 0
+            requestAnimationFrame(() => {
+              Object.assign(prototype, { beginPath, rect, fill, stroke })
+              resolve({ squares, rows })
+            })
+          })
+        }),
+    )
+    assert(frame.squares === 0, `one fill() covered ${frame.squares} dots: the grid is a single path again`)
+    // 1000px of window with a row every 40px
+    assert(frame.rows >= 20 && frame.rows <= 30, `the grid stroked ${frame.rows} dashed rows, expected about 25`)
+
+    // The dashes land on the grid: a dot on a grid point, nothing halfway to the next, before and after a pan
+    const dots = async () => {
+      const view = await camera(page)
+      const spacing = gridSpacing(view.zoom)
+      // The grid point nearest to EMPTY, and where it is in the window
+      const nearest = (window: number, centre: number, at: number) => Math.round(((window - centre) / view.zoom + at) / spacing) * spacing
+      const world = { x: nearest(EMPTY.x, 700, view.x), y: nearest(EMPTY.y, 500, view.y) }
+      const on = { x: (world.x - view.x) * view.zoom + 700, y: (world.y - view.y) * view.zoom + 500 }
+      const half = (spacing * view.zoom) / 2
+      return page.getByTestId('canvas-home').evaluate((canvas: HTMLCanvasElement, points) => {
+        const ratio = window.devicePixelRatio
+        const context = canvas.getContext('2d')!
+        return points.map(point => context.getImageData(Math.floor(point.x * ratio), Math.floor(point.y * ratio), 1, 1).data[3]!)
+      }, [on, { x: on.x + half, y: on.y }, { x: on.x, y: on.y + half }, { x: on.x + half, y: on.y + half }])
+    }
+    for (const pan of [null, { x: 53, y: 31 }]) {
+      if (pan) await drag(page, EMPTY, { x: EMPTY.x + pan.x, y: EMPTY.y + pan.y })
+      await page.waitForTimeout(100)
+      const [dot, right, below, diagonal] = await dots()
+      assert(dot! > 20, `no dot on a grid point${pan ? ' after panning' : ''}: alpha ${dot}`)
+      assert(right === 0 && below === 0 && diagonal === 0, `ink between the dots${pan ? ' after panning' : ''}: alpha ${right}, ${below}, ${diagonal}`)
+    }
     await context.close()
   },
 

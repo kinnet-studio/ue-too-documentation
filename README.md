@@ -50,6 +50,7 @@ Each home page (every locale and version) is a full-window `@ue-too/board` canva
 - The editor and the dock load with the home canvas only, not on other pages.
 - Once the visitor pans or zooms away, a Back to start pill shows above the dock and flies the camera back to where the page opened (`back-to-start.ts`). The flight uses the board's `createWorldAnchorZoomPanPath`: everything slides along a straight line on screen, and the zoom only changes if the visitor changed it. Its keyboard and screen reader copy is a hidden button after the hero's links (`BackToStartButton.vue`).
 - The hero's text is drawn with a tilt too small to see, 1 pixel up per 1024 across (`text-tilt.ts`). Chromium draws level canvas text on whole pixel rows, so without the tilt the text hopped from row to row while the camera glided.
+- The dot grid is a dashed line per row, each dash a dot (`dot-grid.ts`). As a single path with a square per dot, its fill reached across the whole window, and browsers spend time on every pixel a path's fill spans (multisampling the canvas, or drawing a window-sized mask on the CPU and uploading it), so the grid cost more than the rest of the frame put together. Both draw the same pixels.
 - The board version, whiteboard included, is pinned in `package.json` and bundled with the site; it doesn't follow the docs release on its own.
 
 Check it with `bunx vitepress build`, then `bun run test:home:page` (`--only <check>,<check>` runs just those checks). It runs in the `Live examples` workflow too.
