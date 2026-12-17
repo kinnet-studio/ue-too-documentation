@@ -2,7 +2,7 @@
 
 # 類別: CameraUpdatePublisher
 
-定義於: [packages/board/src/camera/update-publisher.ts:251](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L251)
+定義於: [packages/board/src/camera/update-publisher.ts:251](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L251)
 
 Event publisher for camera state changes using the Observable pattern.
 Manages subscriptions and notifications for pan, zoom, rotate and boundaries events.
@@ -42,7 +42,7 @@ publisher.notifyPan(
 
 > **new CameraUpdatePublisher**(): `CameraUpdatePublisher`
 
-定義於: [packages/board/src/camera/update-publisher.ts:261](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L261)
+定義於: [packages/board/src/camera/update-publisher.ts:261](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L261)
 
 Creates a new camera event publisher with async observables for each event type.
 
@@ -56,7 +56,7 @@ Creates a new camera event publisher with async observables for each event type.
 
 > **notifyBoundaries**(`event`, `cameraState`): `void`
 
-定義於: [packages/board/src/camera/update-publisher.ts:323](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L323)
+定義於: [packages/board/src/camera/update-publisher.ts:323](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L323)
 
 Notifies all boundaries event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -85,7 +85,7 @@ Current camera state snapshot
 
 > **notifyPan**(`event`, `cameraState`): `void`
 
-定義於: [packages/board/src/camera/update-publisher.ts:278](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L278)
+定義於: [packages/board/src/camera/update-publisher.ts:278](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L278)
 
 Notifies all pan event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -114,7 +114,7 @@ Current camera state snapshot
 
 > **notifyRotate**(`event`, `cameraState`): `void`
 
-定義於: [packages/board/src/camera/update-publisher.ts:305](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L305)
+定義於: [packages/board/src/camera/update-publisher.ts:305](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L305)
 
 Notifies all rotation event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -143,7 +143,7 @@ Current camera state snapshot
 
 > **notifyZoom**(`event`, `cameraState`): `void`
 
-定義於: [packages/board/src/camera/update-publisher.ts:290](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L290)
+定義於: [packages/board/src/camera/update-publisher.ts:290](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L290)
 
 Notifies all zoom event subscribers.
 Also triggers the 'all' event with type discrimination.
@@ -172,7 +172,7 @@ Current camera state snapshot
 
 > **on**\<`K`\>(`eventName`, `callback`, `options?`): [`UnSubscribe`](../type-aliases/UnSubscribe.md)
 
-定義於: [packages/board/src/camera/update-publisher.ts:385](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/update-publisher.ts#L385)
+定義於: [packages/board/src/camera/update-publisher.ts:385](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L385)
 
 Subscribes to camera events with type-safe callbacks and optional AbortController support.
 

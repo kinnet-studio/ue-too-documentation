@@ -2,7 +2,7 @@
 
 # インターフェイス: TextInput
 
-定義: [packages/board/src/whiteboard/editor/text-input.ts:35](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/editor/text-input.ts#L35)
+定義: [packages/board/src/whiteboard/editor/text-input.ts:35](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/text-input.ts#L35)
 
 Where typing happens while a text shape or note is edited. The editor
 ships a `<textarea>` overlay (`DomTextInput`); tests and other hosts can
@@ -14,7 +14,7 @@ supply their own.
 
 > `readonly` **active**: `boolean`
 
-定義: [packages/board/src/whiteboard/editor/text-input.ts:41](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/editor/text-input.ts#L41)
+定義: [packages/board/src/whiteboard/editor/text-input.ts:41](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/text-input.ts#L41)
 
 ## メソッド
 
@@ -22,7 +22,7 @@ supply their own.
 
 > **close**(): `void`
 
-定義: [packages/board/src/whiteboard/editor/text-input.ts:40](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/editor/text-input.ts#L40)
+定義: [packages/board/src/whiteboard/editor/text-input.ts:40](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/text-input.ts#L40)
 
 Ends editing, committing the text
 
@@ -36,7 +36,7 @@ Ends editing, committing the text
 
 > **open**(`session`): `void`
 
-定義: [packages/board/src/whiteboard/editor/text-input.ts:36](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/editor/text-input.ts#L36)
+定義: [packages/board/src/whiteboard/editor/text-input.ts:36](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/text-input.ts#L36)
 
 #### パラメータ
 
@@ -54,7 +54,7 @@ Ends editing, committing the text
 
 > **reposition**(`rect`, `scale`): `void`
 
-定義: [packages/board/src/whiteboard/editor/text-input.ts:38](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/editor/text-input.ts#L38)
+定義: [packages/board/src/whiteboard/editor/text-input.ts:38](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/text-input.ts#L38)
 
 Follows the camera while editing
 

@@ -4,6 +4,6 @@
 
 > **ContextFieldDefinition** = \{ `initial`: [`ScalarValue`](ScalarValue.md); `type`: [`Scalar`](Scalar.md); \} \| \{ `initial`: readonly [`ScalarValue`](ScalarValue.md)[]; `of`: [`Scalar`](Scalar.md); `type`: `"list"`; \}
 
-定義: [being-portable/src/format/types.ts:132](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/being-portable/src/format/types.ts#L132)
+定義: [being-portable/src/format/types.ts:132](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L132)
 
 One context field with its type and initial value.

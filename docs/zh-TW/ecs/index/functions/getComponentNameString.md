@@ -4,7 +4,7 @@
 
 > **getComponentNameString**(`componentName`): `string`
 
-定義於: [index.ts:247](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/ecs/src/index.ts#L247)
+定義於: [index.ts:247](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L247)
 
 Helper function to get the string description from a component name symbol.
 Useful for debugging and serialization.

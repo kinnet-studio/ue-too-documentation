@@ -4,7 +4,7 @@
 
 > **PanToInputEventPayload** = `object`
 
-Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:34](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L34)
+Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:34](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L34)
 
 Payload for pan-to input events (absolute panning).
 
@@ -14,6 +14,6 @@ Payload for pan-to input events (absolute panning).
 
 > **target**: `Point`
 
-Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:36](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L36)
+Defined in: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:36](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L36)
 
 Target position to pan to

@@ -2,7 +2,7 @@
 
 # 介面: Handle
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:29](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/render/overlay.ts#L29)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:29](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L29)
 
 A resize handle and its centre in world units.
 
@@ -12,7 +12,7 @@ A resize handle and its centre in world units.
 
 > **id**: [`HandleId`](../type-aliases/HandleId.md)
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:30](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/render/overlay.ts#L30)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:30](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L30)
 
 ***
 
@@ -20,7 +20,7 @@ A resize handle and its centre in world units.
 
 > **x**: `number`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:31](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/render/overlay.ts#L31)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:31](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L31)
 
 ***
 
@@ -28,4 +28,4 @@ A resize handle and its centre in world units.
 
 > **y**: `number`
 
-定義於: [packages/board/src/whiteboard/render/overlay.ts:32](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/whiteboard/render/overlay.ts#L32)
+定義於: [packages/board/src/whiteboard/render/overlay.ts:32](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L32)

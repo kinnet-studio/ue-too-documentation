@@ -4,7 +4,7 @@
 
 > **PanControlOutputMapping** = `object`
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:87](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L87)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:87](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L87)
 
 Output event type mapping for pan control events.
 Maps input event names to their corresponding output event types.
@@ -15,7 +15,7 @@ Maps input event names to their corresponding output event types.
 
 > **lockedOnObjectPanByInput**: [`PanControlOutputEvent`](PanControlOutputEvent.md)
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:92](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L92)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:92](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L92)
 
 ***
 
@@ -23,7 +23,7 @@ Maps input event names to their corresponding output event types.
 
 > **lockedOnObjectPanToInput**: [`PanControlOutputEvent`](PanControlOutputEvent.md)
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:93](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L93)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:93](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L93)
 
 ***
 
@@ -31,7 +31,7 @@ Maps input event names to their corresponding output event types.
 
 > **transitionPanByInput**: [`PanControlOutputEvent`](PanControlOutputEvent.md)
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:90](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L90)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:90](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L90)
 
 ***
 
@@ -39,7 +39,7 @@ Maps input event names to their corresponding output event types.
 
 > **transitionPanToInput**: [`PanControlOutputEvent`](PanControlOutputEvent.md)
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:91](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L91)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:91](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L91)
 
 ***
 
@@ -47,7 +47,7 @@ Maps input event names to their corresponding output event types.
 
 > **userPanByInput**: [`PanControlOutputEvent`](PanControlOutputEvent.md)
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:88](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L88)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:88](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L88)
 
 ***
 
@@ -55,4 +55,4 @@ Maps input event names to their corresponding output event types.
 
 > **userPanToInput**: [`PanControlOutputEvent`](PanControlOutputEvent.md)
 
-定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:89](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L89)
+定義: [packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts:89](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-mux/animation-and-lock/pan-control-state-machine.ts#L89)

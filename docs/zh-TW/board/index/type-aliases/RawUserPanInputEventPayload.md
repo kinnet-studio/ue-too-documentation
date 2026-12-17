@@ -4,7 +4,7 @@
 
 > **RawUserPanInputEventPayload** = `object`
 
-定義於: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:22](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L22)
+定義於: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L22)
 
 Payload for pan input events.
 
@@ -14,6 +14,6 @@ Payload for pan input events.
 
 > **diff**: `Point`
 
-定義於: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:23](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L23)
+定義於: [packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts:23](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/input-interpretation/raw-input-publisher/raw-input-publisher.ts#L23)
 
 The pan delta in viewport pixels

@@ -4,7 +4,7 @@
 
 > **halfTranslationWidthOf**(`boundaries`): `number` \| `undefined`
 
-定義: [packages/board/src/camera/utils/position.ts:335](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/utils/position.ts#L335)
+定義: [packages/board/src/camera/utils/position.ts:335](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/position.ts#L335)
 
 Calculates half the width (x-axis half-span) of the boundaries.
 

@@ -1,4 +1,4 @@
-# @ue-too/board-vue-adapter v0.24.0
+# @ue-too/board-vue-adapter v0.25.0
 
 ## 文件
 

@@ -4,7 +4,7 @@
 
 > **useAllBoardCameraState**(): `object`
 
-定義於: [hooks/useBoardify.tsx:226](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-react-adapter/src/hooks/useBoardify.tsx#L226)
+定義於: [hooks/useBoardify.tsx:226](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-react-adapter/src/hooks/useBoardify.tsx#L226)
 
 Hook to subscribe to all camera state properties with automatic re-rendering.
 

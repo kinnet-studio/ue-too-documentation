@@ -2,7 +2,7 @@
 
 # Class: MoveEntityToZoneEffect
 
-Defined in: [zone-system/effect.ts:13](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/zone-system/effect.ts#L13)
+Defined in: [zone-system/effect.ts:13](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/effect.ts#L13)
 
 ## Implements
 
@@ -14,7 +14,7 @@ Defined in: [zone-system/effect.ts:13](https://github.com/kinnet-studio/ue-too/b
 
 > **new MoveEntityToZoneEffect**(`coordinator`, `entity`, `zoneEntity`, `addToIfZoneOrdered`): `MoveEntityToZoneEffect`
 
-Defined in: [zone-system/effect.ts:19](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/zone-system/effect.ts#L19)
+Defined in: [zone-system/effect.ts:19](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/effect.ts#L19)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [zone-system/effect.ts:19](https://github.com/kinnet-studio/ue-too/b
 
 > **apply**(): `void`
 
-Defined in: [zone-system/effect.ts:31](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-game-engine/src/zone-system/effect.ts#L31)
+Defined in: [zone-system/effect.ts:31](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/effect.ts#L31)
 
 #### Returns
 

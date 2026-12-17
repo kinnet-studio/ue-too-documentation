@@ -4,7 +4,7 @@
 
 > **InitAppOptions** = `object`
 
-Defined in: [init-app.ts:52](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-integration/src/init-app.ts#L52)
+Defined in: [init-app.ts:52](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/init-app.ts#L52)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [init-app.ts:52](https://github.com/kinnet-studio/ue-too/blob/33d4b3
 
 > **boundaries**: `object`
 
-Defined in: [init-app.ts:56](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-integration/src/init-app.ts#L56)
+Defined in: [init-app.ts:56](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/init-app.ts#L56)
 
 #### max
 
@@ -44,7 +44,7 @@ Defined in: [init-app.ts:56](https://github.com/kinnet-studio/ue-too/blob/33d4b3
 
 > **camera**: `DefaultBoardCamera`
 
-Defined in: [init-app.ts:55](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-integration/src/init-app.ts#L55)
+Defined in: [init-app.ts:55](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/init-app.ts#L55)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [init-app.ts:55](https://github.com/kinnet-studio/ue-too/blob/33d4b3
 
 > **fullScreen**: `boolean`
 
-Defined in: [init-app.ts:53](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-integration/src/init-app.ts#L53)
+Defined in: [init-app.ts:53](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/init-app.ts#L53)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [init-app.ts:53](https://github.com/kinnet-studio/ue-too/blob/33d4b3
 
 > **inputMode**: `KmtInputMode`
 
-Defined in: [init-app.ts:60](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-integration/src/init-app.ts#L60)
+Defined in: [init-app.ts:60](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/init-app.ts#L60)
 
 The input device to start in: `'kmt'` (keyboard + mouse, the default;
  a plain scroll wheel zooms) or `'trackpad'` (a two-finger swipe pans).
@@ -72,4 +72,4 @@ The input device to start in: `'kmt'` (keyboard + mouse, the default;
 
 > **limitEntireViewPort**: `boolean`
 
-Defined in: [init-app.ts:54](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board-pixi-integration/src/init-app.ts#L54)
+Defined in: [init-app.ts:54](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/init-app.ts#L54)

@@ -4,7 +4,7 @@
 
 > **decomposeCameraMatrix**(`transformMatrix`, `devicePixelRatio`, `canvasWidth`, `canvasHeight`): `object`
 
-定義於: [packages/board/src/camera/utils/matrix.ts:111](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/camera/utils/matrix.ts#L111)
+定義於: [packages/board/src/camera/utils/matrix.ts:111](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/matrix.ts#L111)
 
 Decomposes a camera transformation matrix back to camera parameters.
 Inverse operation of [createCameraMatrix](createCameraMatrix.md).

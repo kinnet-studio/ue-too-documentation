@@ -2,7 +2,7 @@
 
 # 類別: Line
 
-定義於: [packages/curve/src/line.ts:32](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L32)
+定義於: [packages/curve/src/line.ts:32](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L32)
 
 Line segment class with geometric utilities.
 
@@ -38,7 +38,7 @@ if (result.within) {
 
 > **new Line**(`startPoint`, `endPoint`): `Line`
 
-定義於: [packages/curve/src/line.ts:36](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L36)
+定義於: [packages/curve/src/line.ts:36](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L36)
 
 #### 參數
 
@@ -60,7 +60,7 @@ if (result.within) {
 
 > **getEndPoint**(): `Point`
 
-定義於: [packages/curve/src/line.ts:45](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L45)
+定義於: [packages/curve/src/line.ts:45](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L45)
 
 #### 回傳
 
@@ -72,7 +72,7 @@ if (result.within) {
 
 > **getStartPoint**(): `Point`
 
-定義於: [packages/curve/src/line.ts:41](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L41)
+定義於: [packages/curve/src/line.ts:41](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L41)
 
 #### 回傳
 
@@ -84,7 +84,7 @@ if (result.within) {
 
 > **getTranslationRotationToAlginXAxis**(): `object`
 
-定義於: [packages/curve/src/line.ts:70](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L70)
+定義於: [packages/curve/src/line.ts:70](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L70)
 
 #### 回傳
 
@@ -104,7 +104,7 @@ if (result.within) {
 
 > **intersectionWithAnotherLine**(`lineToIntersect`): `object`
 
-定義於: [packages/curve/src/line.ts:49](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L49)
+定義於: [packages/curve/src/line.ts:49](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L49)
 
 #### 參數
 
@@ -134,7 +134,7 @@ if (result.within) {
 
 > **length**(): `number`
 
-定義於: [packages/curve/src/line.ts:66](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L66)
+定義於: [packages/curve/src/line.ts:66](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L66)
 
 #### 回傳
 
@@ -146,7 +146,7 @@ if (result.within) {
 
 > **lerp**(`ratio`): `Point`
 
-定義於: [packages/curve/src/line.ts:103](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L103)
+定義於: [packages/curve/src/line.ts:103](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L103)
 
 #### 參數
 
@@ -164,7 +164,7 @@ if (result.within) {
 
 > **pointInLine**(`point`): `boolean`
 
-定義於: [packages/curve/src/line.ts:80](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L80)
+定義於: [packages/curve/src/line.ts:80](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L80)
 
 #### 參數
 
@@ -182,7 +182,7 @@ if (result.within) {
 
 > **projectPoint**(`point`): `object`
 
-定義於: [packages/curve/src/line.ts:58](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/curve/src/line.ts#L58)
+定義於: [packages/curve/src/line.ts:58](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/line.ts#L58)
 
 #### 參數
 

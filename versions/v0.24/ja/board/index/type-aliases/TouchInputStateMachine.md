@@ -1,0 +1,9 @@
+[@ue-too/board](../../modules.md) / [index](../index.md) / TouchInputStateMachine
+
+# 型エイリアス: TouchInputStateMachine
+
+> **TouchInputStateMachine** = `TemplateStateMachine`\<[`TouchEventMapping`](TouchEventMapping.md), [`TouchContext`](../interfaces/TouchContext.md), [`TouchStates`](TouchStates.md), [`TouchInputEventOutputMapping`](TouchInputEventOutputMapping.md)\>
+
+定義: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:338](https://github.com/kinnet-studio/ue-too/blob/33d4b3c2ab95e10639ae8064fdbee5a6c45684c7/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L338)
+
+Type alias for the touch input state machine.

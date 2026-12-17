@@ -1,4 +1,4 @@
-# @ue-too/animate v0.24.0
+# @ue-too/animate v0.25.0
 
 ## Documents
 
