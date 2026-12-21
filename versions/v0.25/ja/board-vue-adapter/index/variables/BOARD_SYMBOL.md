@@ -1,0 +1,7 @@
+[@ue-too/board-vue-adapter](../../modules.md) / [index](../index.md) / BOARD\_SYMBOL
+
+# 変数: BOARD\_SYMBOL
+
+> `const` **BOARD\_SYMBOL**: *typeof* `BOARD_SYMBOL`
+
+定義: [useBoard.ts:14](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-vue-adapter/src/useBoard.ts#L14)

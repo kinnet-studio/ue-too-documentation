@@ -4,6 +4,6 @@
 
 > `const` **FONT\_SIZE**: `Record`\<[`ShapeSize`](../type-aliases/ShapeSize.md), `number`\>
 
-定義於: [packages/board/src/whiteboard/document/types.ts:215](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L215)
+定義於: [packages/board/src/whiteboard/document/types.ts:234](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L234)
 
 Font size for each size, in world units.

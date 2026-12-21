@@ -4,7 +4,7 @@
 
 > **expandTouchInputStateMachine**\<`E`, `C`, `S`, `O`\>(`context`, `define`, `initialState`): `TemplateStateMachine`\<`E`, `C`, `S`, `O`\>
 
-Defined in: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:448](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L448)
+Defined in: [packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts:448](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/input-interpretation/input-state-machine/touch-input-state-machine.ts#L448)
 
 Builds a touch input state machine with more events, states, context or
 outputs than the stock one, reusing every built-in state.

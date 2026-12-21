@@ -4,7 +4,7 @@
 
 > **normalizeBox**(`x1`, `y1`, `x2`, `y2`): [`Box`](../interfaces/Box.md)
 
-定義: [packages/board/src/whiteboard/geometry/box.ts:18](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L18)
+定義: [packages/board/src/whiteboard/geometry/box.ts:18](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L18)
 
 The box with corners at two points, whichever way round they are.
 

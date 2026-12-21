@@ -4,7 +4,7 @@
 
 > **restrictPanByHandler**(`delta`, `camera`, `config`): `Point`
 
-定義於: [packages/board/src/camera/camera-rig/pan-handler.ts:411](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-rig/pan-handler.ts#L411)
+定義於: [packages/board/src/camera/camera-rig/pan-handler.ts:411](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/camera-rig/pan-handler.ts#L411)
 
 Handler pipeline step that applies axis restrictions to "pan by" deltas.
 

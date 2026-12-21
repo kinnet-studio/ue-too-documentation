@@ -4,7 +4,7 @@
 
 > **EffectDeclaration** = `object`
 
-Defined in: [being-portable/src/format/types.ts:145](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L145)
+Defined in: [being-portable/src/format/types.ts:145](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L145)
 
 A host capability a document calls.
 
@@ -14,7 +14,7 @@ A host capability a document calls.
 
 > `readonly` **args**: `Readonly`\<`Record`\<`string`, [`TypeSpec`](TypeSpec.md)\>\>
 
-Defined in: [being-portable/src/format/types.ts:146](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L146)
+Defined in: [being-portable/src/format/types.ts:146](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L146)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [being-portable/src/format/types.ts:146](https://github.com/kinnet-s
 
 > `readonly` `optional` **returns**: [`TypeSpec`](TypeSpec.md)
 
-Defined in: [being-portable/src/format/types.ts:147](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L147)
+Defined in: [being-portable/src/format/types.ts:147](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L147)

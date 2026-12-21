@@ -2,7 +2,7 @@
 
 # Interface: TeardownTarget
 
-Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:3](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L3)
+Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:3](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L3)
 
 The slice of `BaseAppComponents` the teardown needs. Structural so it can
  be unit-tested without a Pixi renderer.
@@ -13,7 +13,7 @@ The slice of `BaseAppComponents` the teardown needs. Structural so it can
 
 > **app**: `object`
 
-Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:6](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L6)
+Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:6](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L6)
 
 #### destroy()
 
@@ -43,7 +43,7 @@ Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:6](https://
 
 > **cleanup**: () => `void`
 
-Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:4](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L4)
+Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:4](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L4)
 
 #### Returns
 
@@ -55,7 +55,7 @@ Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:4](https://
 
 > **cleanups**: () => `void`[]
 
-Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:5](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L5)
+Defined in: [board-pixi-react-integration/src/hooks/pixi/teardown.ts:5](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-react-integration/src/hooks/pixi/teardown.ts#L5)
 
 #### Returns
 

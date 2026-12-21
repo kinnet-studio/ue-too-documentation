@@ -2,7 +2,7 @@
 
 # インターフェイス: BaseTeardownTarget
 
-定義: [base-teardown.ts:3](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/base-teardown.ts#L3)
+定義: [base-teardown.ts:3](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-integration/src/base-teardown.ts#L3)
 
 The slice of the app components the base teardown touches. Structural so
  the teardown can be unit-tested without a Pixi renderer.
@@ -13,7 +13,7 @@ The slice of the app components the base teardown touches. Structural so
 
 > **canvasProxy**: `object`
 
-定義: [base-teardown.ts:6](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/base-teardown.ts#L6)
+定義: [base-teardown.ts:6](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-integration/src/base-teardown.ts#L6)
 
 #### tearDown()
 
@@ -29,7 +29,7 @@ The slice of the app components the base teardown touches. Structural so
 
 > **cleanups**: () => `void`[]
 
-定義: [base-teardown.ts:7](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/base-teardown.ts#L7)
+定義: [base-teardown.ts:7](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-integration/src/base-teardown.ts#L7)
 
 #### 戻り値
 
@@ -41,7 +41,7 @@ The slice of the app components the base teardown touches. Structural so
 
 > **kmtParser**: `object`
 
-定義: [base-teardown.ts:4](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/base-teardown.ts#L4)
+定義: [base-teardown.ts:4](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-integration/src/base-teardown.ts#L4)
 
 #### tearDown()
 
@@ -57,7 +57,7 @@ The slice of the app components the base teardown touches. Structural so
 
 > **touchParser**: `object`
 
-定義: [base-teardown.ts:5](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-integration/src/base-teardown.ts#L5)
+定義: [base-teardown.ts:5](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-integration/src/base-teardown.ts#L5)
 
 #### tearDown()
 

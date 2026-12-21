@@ -4,7 +4,7 @@
 
 > **Reaction** = `object`
 
-Defined in: [being-portable/src/format/types.ts:88](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L88)
+Defined in: [being-portable/src/format/types.ts:88](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L88)
 
 What a state does when it receives one event.
 
@@ -14,7 +14,7 @@ What a state does when it receives one event.
 
 > `readonly` `optional` **branches**: readonly [`Branch`](Branch.md)[]
 
-Defined in: [being-portable/src/format/types.ts:91](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L91)
+Defined in: [being-portable/src/format/types.ts:91](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L91)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [being-portable/src/format/types.ts:91](https://github.com/kinnet-st
 
 > `readonly` `optional` **do**: readonly [`Stmt`](Stmt.md)[]
 
-Defined in: [being-portable/src/format/types.ts:90](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L90)
+Defined in: [being-portable/src/format/types.ts:90](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L90)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [being-portable/src/format/types.ts:90](https://github.com/kinnet-st
 
 > `readonly` `optional` **require**: readonly [`GuardRef`](GuardRef.md)[]
 
-Defined in: [being-portable/src/format/types.ts:89](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L89)
+Defined in: [being-portable/src/format/types.ts:89](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L89)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [being-portable/src/format/types.ts:89](https://github.com/kinnet-st
 
 > `readonly` `optional` **target**: `string`
 
-Defined in: [being-portable/src/format/types.ts:92](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L92)
+Defined in: [being-portable/src/format/types.ts:92](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L92)

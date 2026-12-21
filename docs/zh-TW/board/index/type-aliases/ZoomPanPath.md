@@ -4,7 +4,7 @@
 
 > **ZoomPanPath** = `object`
 
-定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:29](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L29)
+定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:29](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/utils/zoom-pan-path.ts#L29)
 
 A smooth camera path between two views, made by [createZoomPanPath](../functions/createZoomPanPath.md).
 
@@ -14,7 +14,7 @@ A smooth camera path between two views, made by [createZoomPanPath](../functions
 
 > `readonly` **length**: `number`
 
-定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:35](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L35)
+定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:35](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/utils/zoom-pan-path.ts#L35)
 
 How long the trip feels, in the metric of Van Wijk & Nuij's paper.
 A longer or deeper trip gives a bigger number, so it can scale an
@@ -26,7 +26,7 @@ animation's duration. It is 0 when both views are the same.
 
 > **at**(`t`): [`CameraView`](CameraView.md)
 
-定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:46](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L46)
+定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:46](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/utils/zoom-pan-path.ts#L46)
 
 The camera view at progress `t`.
 

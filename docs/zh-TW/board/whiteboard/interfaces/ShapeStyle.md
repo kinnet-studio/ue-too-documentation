@@ -2,7 +2,7 @@
 
 # 介面: ShapeStyle
 
-定義於: [packages/board/src/whiteboard/document/types.ts:43](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L43)
+定義於: [packages/board/src/whiteboard/document/types.ts:43](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L43)
 
 The style every shape carries.
 
@@ -12,7 +12,7 @@ The style every shape carries.
 
 > **color**: [`ColorName`](../type-aliases/ColorName.md)
 
-定義於: [packages/board/src/whiteboard/document/types.ts:44](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L44)
+定義於: [packages/board/src/whiteboard/document/types.ts:44](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L44)
 
 ***
 
@@ -20,7 +20,7 @@ The style every shape carries.
 
 > **fill**: [`ShapeFill`](../type-aliases/ShapeFill.md)
 
-定義於: [packages/board/src/whiteboard/document/types.ts:46](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L46)
+定義於: [packages/board/src/whiteboard/document/types.ts:46](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L46)
 
 ***
 
@@ -28,4 +28,16 @@ The style every shape carries.
 
 > **size**: [`ShapeSize`](../type-aliases/ShapeSize.md)
 
-定義於: [packages/board/src/whiteboard/document/types.ts:45](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L45)
+定義於: [packages/board/src/whiteboard/document/types.ts:45](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L45)
+
+***
+
+### width?
+
+> `optional` **width**: `number`
+
+定義於: [packages/board/src/whiteboard/document/types.ts:52](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L52)
+
+Stroke width in world units, in place of the one `size` gives (see
+[strokeWidth](../functions/strokeWidth.md)). Leave it out to draw at the size's width. A
+positive, finite number.

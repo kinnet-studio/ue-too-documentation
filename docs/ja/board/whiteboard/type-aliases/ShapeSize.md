@@ -4,6 +4,6 @@
 
 > **ShapeSize** = `"s"` \| `"m"` \| `"l"`
 
-定義: [packages/board/src/whiteboard/document/types.ts:29](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L29)
+定義: [packages/board/src/whiteboard/document/types.ts:29](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L29)
 
 Stroke and text size: small, medium or large.

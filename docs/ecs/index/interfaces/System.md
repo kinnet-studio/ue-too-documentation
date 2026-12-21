@@ -2,7 +2,7 @@
 
 # Interface: System
 
-Defined in: [index.ts:1154](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L1154)
+Defined in: [index.ts:1154](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/ecs/src/index.ts#L1154)
 
 System interface for processing entities with specific component combinations.
 
@@ -43,4 +43,4 @@ function updateMovement(deltaTime: number) {
 
 > **entities**: `Set`\<`number`\>
 
-Defined in: [index.ts:1155](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L1155)
+Defined in: [index.ts:1155](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/ecs/src/index.ts#L1155)

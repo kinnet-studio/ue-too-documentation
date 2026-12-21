@@ -4,7 +4,7 @@
 
 > **HandlePoint** = `object`
 
-定義於: [packages/curve/src/composite-curve.ts:13](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/composite-curve.ts#L13)
+定義於: [packages/curve/src/composite-curve.ts:13](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/curve/src/composite-curve.ts#L13)
 
 Handle point with position and type.
 
@@ -14,7 +14,7 @@ Handle point with position and type.
 
 > **position**: `Point`
 
-定義於: [packages/curve/src/composite-curve.ts:14](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/composite-curve.ts#L14)
+定義於: [packages/curve/src/composite-curve.ts:14](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/curve/src/composite-curve.ts#L14)
 
 ***
 
@@ -22,4 +22,4 @@ Handle point with position and type.
 
 > **type**: [`HandleType`](HandleType.md)
 
-定義於: [packages/curve/src/composite-curve.ts:15](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/curve/src/composite-curve.ts#L15)
+定義於: [packages/curve/src/composite-curve.ts:15](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/curve/src/composite-curve.ts#L15)

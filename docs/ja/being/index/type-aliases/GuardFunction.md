@@ -4,7 +4,7 @@
 
 > **GuardFunction**\<`Context`\> = (`context`) => `boolean`
 
-定義: [schema-factory.ts:61](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being/src/schema-factory.ts#L61)
+定義: [schema-factory.ts:61](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being/src/schema-factory.ts#L61)
 
 Guard function that evaluates whether a transition should occur.
 Returns true if the guard condition is met.

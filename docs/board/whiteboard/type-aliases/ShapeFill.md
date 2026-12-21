@@ -4,6 +4,6 @@
 
 > **ShapeFill** = `"none"` \| `"hachure"` \| `"solid"`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:36](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L36)
+Defined in: [packages/board/src/whiteboard/document/types.ts:36](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L36)
 
 How a rectangle or ellipse is filled.

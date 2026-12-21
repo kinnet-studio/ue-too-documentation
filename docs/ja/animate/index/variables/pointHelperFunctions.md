@@ -4,7 +4,7 @@
 
 > `const` **pointHelperFunctions**: [`AnimatableAttributeHelper`](../interfaces/AnimatableAttributeHelper.md)\<`Point`\>
 
-定義: [animatable-attribute.ts:80](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/animate/src/animatable-attribute.ts#L80)
+定義: [animatable-attribute.ts:80](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/animate/src/animatable-attribute.ts#L80)
 
 Built-in interpolation helper for animating Point values.
 

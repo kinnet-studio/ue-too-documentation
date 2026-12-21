@@ -1,0 +1,35 @@
+[@ue-too/being-devtools](../globals.md) / BoardLike
+
+# Type Alias: BoardLike
+
+> **BoardLike** = `object`
+
+Defined in: [board.ts:10](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/board.ts#L10)
+
+The slice of a `Board` this helper reads. Typed loosely so tests can
+stub it and so a `Board` from a second copy of `@ue-too/board` still
+fits; every value is checked structurally before use.
+
+## Properties
+
+### cameraMux
+
+> **cameraMux**: `unknown`
+
+Defined in: [board.ts:13](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/board.ts#L13)
+
+***
+
+### kmtInputStateMachine?
+
+> `optional` **kmtInputStateMachine**: `unknown`
+
+Defined in: [board.ts:11](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/board.ts#L11)
+
+***
+
+### touchInputStateMachine?
+
+> `optional` **touchInputStateMachine**: `unknown`
+
+Defined in: [board.ts:12](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/board.ts#L12)

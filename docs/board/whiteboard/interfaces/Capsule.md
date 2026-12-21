@@ -2,7 +2,7 @@
 
 # Interface: Capsule
 
-Defined in: [packages/board/src/whiteboard/geometry/erase.ts:13](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L13)
+Defined in: [packages/board/src/whiteboard/geometry/erase.ts:13](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/erase.ts#L13)
 
 The area one eraser move sweeps: the segment `from`–`to` thickened by
 `radius`, a rectangle with a half-disk at each end. When `from` equals
@@ -14,7 +14,7 @@ The area one eraser move sweeps: the segment `from`–`to` thickened by
 
 > **from**: `Point`
 
-Defined in: [packages/board/src/whiteboard/geometry/erase.ts:14](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L14)
+Defined in: [packages/board/src/whiteboard/geometry/erase.ts:14](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/erase.ts#L14)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/board/src/whiteboard/geometry/erase.ts:14](https://github.
 
 > **radius**: `number`
 
-Defined in: [packages/board/src/whiteboard/geometry/erase.ts:16](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L16)
+Defined in: [packages/board/src/whiteboard/geometry/erase.ts:16](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/erase.ts#L16)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [packages/board/src/whiteboard/geometry/erase.ts:16](https://github.
 
 > **to**: `Point`
 
-Defined in: [packages/board/src/whiteboard/geometry/erase.ts:15](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/erase.ts#L15)
+Defined in: [packages/board/src/whiteboard/geometry/erase.ts:15](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/erase.ts#L15)

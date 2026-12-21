@@ -2,7 +2,7 @@
 
 # Class: RGBAnimationHelper
 
-Defined in: [animatable-attribute.ts:299](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/animate/src/animatable-attribute.ts#L299)
+Defined in: [animatable-attribute.ts:299](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/animate/src/animatable-attribute.ts#L299)
 
 Interface for type-specific interpolation helpers.
 
@@ -36,7 +36,7 @@ const myHelper: AnimatableAttributeHelper<number> = {
 
 > **new RGBAnimationHelper**(): `RGBAnimationHelper`
 
-Defined in: [animatable-attribute.ts:300](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/animate/src/animatable-attribute.ts#L300)
+Defined in: [animatable-attribute.ts:300](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/animate/src/animatable-attribute.ts#L300)
 
 #### Returns
 
@@ -48,7 +48,7 @@ Defined in: [animatable-attribute.ts:300](https://github.com/kinnet-studio/ue-to
 
 > **lerp**(`ratio`, `start`, `end`): [`RGB`](../type-aliases/RGB.md)
 
-Defined in: [animatable-attribute.ts:302](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/animate/src/animatable-attribute.ts#L302)
+Defined in: [animatable-attribute.ts:302](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/animate/src/animatable-attribute.ts#L302)
 
 Interpolates between two keyframes at a given ratio.
 

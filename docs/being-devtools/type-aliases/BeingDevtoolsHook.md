@@ -4,7 +4,7 @@
 
 > **BeingDevtoolsHook** = `object`
 
-Defined in: [hook.ts:24](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/hook.ts#L24)
+Defined in: [hook.ts:24](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/hook.ts#L24)
 
 The console hook at `window.__UE_TOO_BEING__`, present while at least
 one panel is alive.
@@ -21,7 +21,7 @@ overlay panel, exactly like `attachMachineDebugger`.
 
 > `readonly` **machines**: `ReadonlyMap`\<`string`, [`MachineLike`](MachineLike.md)\>
 
-Defined in: [hook.ts:25](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/hook.ts#L25)
+Defined in: [hook.ts:25](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/hook.ts#L25)
 
 ## Methods
 
@@ -29,7 +29,7 @@ Defined in: [hook.ts:25](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932
 
 > **attach**(`machine`, `options?`): [`AttachHandle`](AttachHandle.md)
 
-Defined in: [hook.ts:28](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/hook.ts#L28)
+Defined in: [hook.ts:28](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/hook.ts#L28)
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Defined in: [hook.ts:28](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932
 
 > **close**(): `void`
 
-Defined in: [hook.ts:27](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/hook.ts#L27)
+Defined in: [hook.ts:27](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/hook.ts#L27)
 
 #### Returns
 
@@ -63,7 +63,7 @@ Defined in: [hook.ts:27](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932
 
 > **open**(): `void`
 
-Defined in: [hook.ts:26](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/hook.ts#L26)
+Defined in: [hook.ts:26](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/hook.ts#L26)
 
 #### Returns
 

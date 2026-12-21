@@ -2,7 +2,7 @@
 
 # Interface: VisualComponent
 
-Defined in: [rigidbody.ts:66](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/dynamics/src/rigidbody.ts#L66)
+Defined in: [rigidbody.ts:66](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/dynamics/src/rigidbody.ts#L66)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [rigidbody.ts:66](https://github.com/kinnet-studio/ue-too/blob/fc73e
 
 > **draw**(`ctx`): `void`
 
-Defined in: [rigidbody.ts:67](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/dynamics/src/rigidbody.ts#L67)
+Defined in: [rigidbody.ts:67](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/dynamics/src/rigidbody.ts#L67)
 
 #### Parameters
 

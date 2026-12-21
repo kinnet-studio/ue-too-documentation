@@ -2,7 +2,7 @@
 
 # Interface: RectShape
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:76](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L76)
+Defined in: [packages/board/src/whiteboard/document/types.ts:82](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L82)
 
 A rectangle; `x`, `y` is its top-left corner.
 
@@ -16,7 +16,7 @@ A rectangle; `x`, `y` is its top-left corner.
 
 > **h**: `number`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:78](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L78)
+Defined in: [packages/board/src/whiteboard/document/types.ts:84](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L84)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [packages/board/src/whiteboard/document/types.ts:78](https://github.
 
 > **id**: `string`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:57](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L57)
+Defined in: [packages/board/src/whiteboard/document/types.ts:63](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L63)
 
 Random, 16 base-62 characters
 
@@ -38,7 +38,7 @@ Random, 16 base-62 characters
 
 > **index**: `string`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:65](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L65)
+Defined in: [packages/board/src/whiteboard/document/types.ts:71](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L71)
 
 Fractional index: stacking order, sorted as a plain string
 
@@ -52,7 +52,7 @@ Fractional index: stacking order, sorted as a plain string
 
 > **rotation**: `number`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:63](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L63)
+Defined in: [packages/board/src/whiteboard/document/types.ts:69](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L69)
 
 Radians; always 0 for now
 
@@ -66,7 +66,7 @@ Radians; always 0 for now
 
 > **seed**: `number`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:67](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L67)
+Defined in: [packages/board/src/whiteboard/document/types.ts:73](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L73)
 
 Fixes the sketchy wobble, so every viewer sees the same shape
 
@@ -80,7 +80,7 @@ Fixes the sketchy wobble, so every viewer sees the same shape
 
 > **style**: [`ShapeStyle`](ShapeStyle.md)
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:68](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L68)
+Defined in: [packages/board/src/whiteboard/document/types.ts:74](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L74)
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [packages/board/src/whiteboard/document/types.ts:68](https://github.
 
 > **type**: `"rect"`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:58](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L58)
+Defined in: [packages/board/src/whiteboard/document/types.ts:64](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L64)
 
 #### Inherited from
 
@@ -104,7 +104,7 @@ Defined in: [packages/board/src/whiteboard/document/types.ts:58](https://github.
 
 > **w**: `number`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:77](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L77)
+Defined in: [packages/board/src/whiteboard/document/types.ts:83](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L83)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [packages/board/src/whiteboard/document/types.ts:77](https://github.
 
 > **x**: `number`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:60](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L60)
+Defined in: [packages/board/src/whiteboard/document/types.ts:66](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L66)
 
 World position of the shape's origin (see each shape type)
 
@@ -126,7 +126,7 @@ World position of the shape's origin (see each shape type)
 
 > **y**: `number`
 
-Defined in: [packages/board/src/whiteboard/document/types.ts:61](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L61)
+Defined in: [packages/board/src/whiteboard/document/types.ts:67](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L67)
 
 #### Inherited from
 

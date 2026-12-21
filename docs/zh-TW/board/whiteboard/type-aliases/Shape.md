@@ -4,6 +4,6 @@
 
 > **Shape** = [`RectShape`](../interfaces/RectShape.md) \| [`EllipseShape`](../interfaces/EllipseShape.md) \| [`NoteShape`](../interfaces/NoteShape.md) \| [`ArrowShape`](../interfaces/ArrowShape.md) \| [`LineShape`](../interfaces/LineShape.md) \| [`PenShape`](../interfaces/PenShape.md) \| [`TextShape`](../interfaces/TextShape.md)
 
-定義於: [packages/board/src/whiteboard/document/types.ts:144](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L144)
+定義於: [packages/board/src/whiteboard/document/types.ts:150](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L150)
 
 Any shape record.

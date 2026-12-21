@@ -11,6 +11,10 @@ sketchy renderer and drawing tools. Import it from
 It reaches board only through the `@ue-too/board` package name, so it can
 move into its own package later without changing its imports.
 
+## 型エイリアス
+
+- [PenSmoothing](type-aliases/PenSmoothing.md)
+
 ## Whiteboard Document
 
 - [History](classes/History.md)
@@ -47,6 +51,7 @@ move into its own package later without changing its imports.
 - [indexBetween](functions/indexBetween.md)
 - [isShape](functions/isShape.md)
 - [parseSnapshot](functions/parseSnapshot.md)
+- [strokeWidth](functions/strokeWidth.md)
 
 ## Whiteboard Editor
 

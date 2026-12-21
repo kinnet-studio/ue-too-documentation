@@ -2,7 +2,7 @@
 
 # 介面: Change
 
-定義於: [packages/board/src/whiteboard/document/types.ts:168](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L168)
+定義於: [packages/board/src/whiteboard/document/types.ts:174](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L174)
 
 One batch of edits to a document.
 
@@ -16,7 +16,7 @@ One batch of edits to a document.
 
 > **added**: [`Shape`](../type-aliases/Shape.md)[]
 
-定義於: [packages/board/src/whiteboard/document/types.ts:169](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L169)
+定義於: [packages/board/src/whiteboard/document/types.ts:175](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L175)
 
 ***
 
@@ -24,7 +24,7 @@ One batch of edits to a document.
 
 > **removed**: [`Shape`](../type-aliases/Shape.md)[]
 
-定義於: [packages/board/src/whiteboard/document/types.ts:171](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L171)
+定義於: [packages/board/src/whiteboard/document/types.ts:177](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L177)
 
 ***
 
@@ -32,7 +32,7 @@ One batch of edits to a document.
 
 > **source**: [`ChangeSource`](../type-aliases/ChangeSource.md)
 
-定義於: [packages/board/src/whiteboard/document/types.ts:172](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L172)
+定義於: [packages/board/src/whiteboard/document/types.ts:178](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L178)
 
 ***
 
@@ -40,4 +40,4 @@ One batch of edits to a document.
 
 > **updated**: \[[`Shape`](../type-aliases/Shape.md), [`Shape`](../type-aliases/Shape.md)\][]
 
-定義於: [packages/board/src/whiteboard/document/types.ts:170](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L170)
+定義於: [packages/board/src/whiteboard/document/types.ts:176](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L176)

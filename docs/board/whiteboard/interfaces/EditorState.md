@@ -2,7 +2,7 @@
 
 # Interface: EditorState
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:105](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L105)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:109](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L109)
 
 What a toolbar needs to show.
 
@@ -12,7 +12,7 @@ What a toolbar needs to show.
 
 > **canRedo**: `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:113](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L113)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:124](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L124)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:113](https://github.
 
 > **canUndo**: `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:112](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L112)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:123](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L123)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:112](https://github.
 
 > **editingText**: `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:115](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L115)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:126](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L126)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:115](https://github.
 
 > **empty**: `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:114](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L114)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:125](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L125)
 
 ***
 
@@ -44,9 +44,17 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:114](https://github.
 
 > **eraserWidth**: `number`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:117](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L117)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:128](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L128)
 
 The eraser's diameter in screen pixels
+
+***
+
+### penSmoothing?
+
+> `optional` **penSmoothing**: [`PenSmoothing`](../type-aliases/PenSmoothing.md)
+
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:129](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L129)
 
 ***
 
@@ -54,7 +62,7 @@ The eraser's diameter in screen pixels
 
 > **selection**: readonly `string`[]
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:107](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L107)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:111](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L111)
 
 ***
 
@@ -62,9 +70,11 @@ Defined in: [packages/board/src/whiteboard/editor/editor.ts:107](https://github.
 
 > **selectionStyle**: `Partial`\<[`ShapeStyle`](ShapeStyle.md)\> \| `null`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:111](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L111)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:122](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L122)
 
-The style values every selected shape shares, or null with nothing selected
+The style values every selected shape shares, or null with nothing
+selected. Its `width` is the stroke width they share, counting the
+size's width for a shape that sets none (see `strokeWidth`).
 
 ***
 
@@ -72,9 +82,10 @@ The style values every selected shape shares, or null with nothing selected
 
 > **style**: [`ShapeStyle`](ShapeStyle.md)
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:109](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L109)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:116](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L116)
 
-The style the next shape gets
+The style the next shape gets. Its `width`, when set, goes to new pen
+strokes only; other new shapes draw at their size's width.
 
 ***
 
@@ -82,4 +93,4 @@ The style the next shape gets
 
 > **tool**: `"rect"` \| `"ellipse"` \| `"arrow"` \| `"line"` \| `"pen"` \| `"text"` \| `"note"` \| `"hand"` \| `"select"` \| `"eraser"`
 
-Defined in: [packages/board/src/whiteboard/editor/editor.ts:106](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/editor.ts#L106)
+Defined in: [packages/board/src/whiteboard/editor/editor.ts:110](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/editor.ts#L110)

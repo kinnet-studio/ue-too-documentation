@@ -4,6 +4,6 @@
 
 > `const` **LINE\_HEIGHT**: `1.25` = `1.25`
 
-定義: [packages/board/src/whiteboard/geometry/text.ts:31](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/text.ts#L31)
+定義: [packages/board/src/whiteboard/geometry/text.ts:31](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/text.ts#L31)
 
 Line height, as a multiple of the font size.

@@ -4,4 +4,4 @@
 
 > `const` **ORTHO\_GRID\_LOCATION\_COMPONENT**: `symbol`
 
-定義於: [grid-system/ortho-grid.ts:32](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/grid-system/ortho-grid.ts#L32)
+定義於: [grid-system/ortho-grid.ts:32](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/grid-system/ortho-grid.ts#L32)
