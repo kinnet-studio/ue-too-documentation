@@ -4,7 +4,7 @@
 
 > **extendState**\<`E`, `C`, `S`, `O`\>(`original`, `extension`): [`State`](../interfaces/State.md)\<`E`, `C`, `S`, `O`\>
 
-定義: [expansion.ts:231](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being/src/expansion.ts#L231)
+定義: [expansion.ts:231](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being/src/expansion.ts#L231)
 
 Builds a state for a wider machine out of an existing state plus additions.
 

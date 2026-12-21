@@ -2,7 +2,7 @@
 
 # クラス: EntityFieldModificationEffect
 
-定義: [action-system/effect.ts:219](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/effect.ts#L219)
+定義: [action-system/effect.ts:219](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/effect.ts#L219)
 
 ## 実装
 
@@ -14,7 +14,7 @@
 
 > **new EntityFieldModificationEffect**(`coordinator`, `componentName`, `entity`, `valuePath`, `newEntityValue`): `EntityFieldModificationEffect`
 
-定義: [action-system/effect.ts:226](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/effect.ts#L226)
+定義: [action-system/effect.ts:226](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/effect.ts#L226)
 
 #### パラメータ
 
@@ -48,7 +48,7 @@
 
 > **apply**(): `void`
 
-定義: [action-system/effect.ts:240](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/effect.ts#L240)
+定義: [action-system/effect.ts:240](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/effect.ts#L240)
 
 #### 戻り値
 

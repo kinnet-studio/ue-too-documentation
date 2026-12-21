@@ -4,7 +4,7 @@
 
 > **createOneFingerPanTouchInputStateMachine**(`context`): [`OneFingerPanTouchInputStateMachine`](../type-aliases/OneFingerPanTouchInputStateMachine.md)
 
-定義: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:348](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L348)
+定義: [packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts:348](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/input-interpretation/input-state-machine/one-finger-pan-touch-input-state-machine.ts#L348)
 
 Creates a touch input state machine where one finger pans and two fingers
 pinch-zoom.

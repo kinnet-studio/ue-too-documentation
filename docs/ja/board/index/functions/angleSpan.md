@@ -4,7 +4,7 @@
 
 > **angleSpan**(`from`, `to`): `number`
 
-定義: [packages/board/src/camera/utils/rotation.ts:273](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/rotation.ts#L273)
+定義: [packages/board/src/camera/utils/rotation.ts:273](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/utils/rotation.ts#L273)
 
 Calculates the signed angular distance between two angles, taking the shorter path.
 

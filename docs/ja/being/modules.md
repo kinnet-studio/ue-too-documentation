@@ -1,4 +1,4 @@
-# @ue-too/being v0.25.0
+# @ue-too/being v0.26.0
 
 ## ドキュメント
 

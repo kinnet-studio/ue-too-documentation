@@ -4,7 +4,7 @@
 
 > **unionBoxes**(`boxes`): [`Box`](../interfaces/Box.md) \| `null`
 
-Defined in: [packages/board/src/whiteboard/geometry/box.ts:37](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L37)
+Defined in: [packages/board/src/whiteboard/geometry/box.ts:37](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L37)
 
 The smallest box around all of `boxes`, or null when there are none.
 

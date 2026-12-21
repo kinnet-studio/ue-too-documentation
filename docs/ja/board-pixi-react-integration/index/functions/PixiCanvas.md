@@ -4,7 +4,7 @@
 
 > **PixiCanvas**(`__namedParameters`): `ReactNode`
 
-定義: [board-pixi-react-integration/src/components/PixiCanvas.tsx:17](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/components/PixiCanvas.tsx#L17)
+定義: [board-pixi-react-integration/src/components/PixiCanvas.tsx:17](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-pixi-react-integration/src/components/PixiCanvas.tsx#L17)
 
 PixiCanvas Component
 Integrates PixiJS with React, setting up the canvas, camera, and input handling

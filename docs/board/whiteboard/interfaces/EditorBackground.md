@@ -2,7 +2,7 @@
 
 # Interface: EditorBackground
 
-Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/tool-context.ts#L22)
+Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:22](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/tool-context.ts#L22)
 
 Clickable things an app puts under or over the drawing.
 
@@ -12,7 +12,7 @@ Clickable things an app puts under or over the drawing.
 
 > `optional` **activate**(`world`, `pointer`): `void`
 
-Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:29](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/tool-context.ts#L29)
+Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:29](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/tool-context.ts#L29)
 
 A click (no drag) landed on a spot `hitTest` claimed
 
@@ -36,7 +36,7 @@ A click (no drag) landed on a spot `hitTest` claimed
 
 > `optional` **hitTest**(`world`): `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:27](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/tool-context.ts#L27)
+Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:27](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/tool-context.ts#L27)
 
 Whether there is something clickable at this world point under the
 drawing (the hand and select tools only). A shape on top wins.
@@ -57,7 +57,7 @@ drawing (the hand and select tools only). A shape on top wins.
 
 > `optional` **ownsPointer**(`client`): `boolean`
 
-Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:34](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/editor/tool-context.ts#L34)
+Defined in: [packages/board/src/whiteboard/editor/tool-context.ts:34](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/editor/tool-context.ts#L34)
 
 Whether the app's own screen-space controls take presses at this
 window point, whatever the tool

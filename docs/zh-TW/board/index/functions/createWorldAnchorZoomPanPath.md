@@ -4,7 +4,7 @@
 
 > **createWorldAnchorZoomPanPath**(`from`, `to`): `Pick`\<[`ZoomPanPath`](../type-aliases/ZoomPanPath.md), `"at"`\>
 
-定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:269](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L269)
+定義於: [packages/board/src/camera/utils/zoom-pan-path.ts:269](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/utils/zoom-pan-path.ts#L269)
 
 Creates a zoom-and-pan path that interpolates the scene in viewport space.
 

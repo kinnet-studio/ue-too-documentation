@@ -2,7 +2,7 @@
 
 # Class: TypeModificationEffect\<T\>
 
-Defined in: [action-system/effect.ts:156](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/effect.ts#L156)
+Defined in: [action-system/effect.ts:156](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/effect.ts#L156)
 
 ## Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [action-system/effect.ts:156](https://github.com/kinnet-studio/ue-to
 
 > **new TypeModificationEffect**\<`T`\>(`coordinator`, `componentName`, `entity`, `valuePath`, `newType`, `allowedValues?`): `TypeModificationEffect`\<`T`\>
 
-Defined in: [action-system/effect.ts:164](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/effect.ts#L164)
+Defined in: [action-system/effect.ts:164](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/effect.ts#L164)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ readonly `T`[]
 
 > **apply**(): `void`
 
-Defined in: [action-system/effect.ts:180](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/effect.ts#L180)
+Defined in: [action-system/effect.ts:180](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/effect.ts#L180)
 
 #### Returns
 

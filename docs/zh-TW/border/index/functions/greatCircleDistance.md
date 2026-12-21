@@ -4,7 +4,7 @@
 
 > **greatCircleDistance**(`startCoord`, `endCoord`): `number`
 
-定義於: [greateCircle.ts:155](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/border/src/greateCircle.ts#L155)
+定義於: [greateCircle.ts:155](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/border/src/greateCircle.ts#L155)
 
 Calculates the great circle distance between two points on Earth.
 

@@ -4,7 +4,7 @@
 
 > **WidenedState**\<`E1`, `C1`, `S1`, `O1`, `E2`, `C2`, `S2`, `O2`\> = \[`E2`\] *extends* \[`E1`\] ? \[`C2`\] *extends* \[`C1`\] ? \[`S1`\] *extends* \[`S2`\] ? \[`O2`\] *extends* \[`O1`\] ? [`State`](../interfaces/State.md)\<`E2`, `C2` & [`BaseContext`](../interfaces/BaseContext.md), `S2` & `string`, `O2` & `Partial`\<`Record`\<keyof `E2`, `unknown`\>\>\> : `object` : `object` : `object` : `object`
 
-定義: [expansion.ts:19](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being/src/expansion.ts#L19)
+定義: [expansion.ts:19](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being/src/expansion.ts#L19)
 
 Resolves to `State<E2, C2, S2, O2>` when the target generics are a superset of
 the original's, and to a descriptive error object otherwise so the mistake

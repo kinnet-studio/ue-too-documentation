@@ -4,7 +4,7 @@
 
 > **ZoomToHandlerFunction** = (`destination`, `camera`, `config`) => `number`
 
-定義於: [packages/board/src/camera/camera-rig/zoom-handler.ts:118](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/camera-rig/zoom-handler.ts#L118)
+定義於: [packages/board/src/camera/camera-rig/zoom-handler.ts:118](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/camera-rig/zoom-handler.ts#L118)
 
 Handler function type for absolute "zoom to" camera operations.
 

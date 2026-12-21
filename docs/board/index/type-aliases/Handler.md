@@ -4,7 +4,7 @@
 
 > **Handler**\<`T`, `Args`\> = (`value`, ...`args`) => `T`
 
-Defined in: [packages/board/src/utils/handler-pipeline.ts:9](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/utils/handler-pipeline.ts#L9)
+Defined in: [packages/board/src/utils/handler-pipeline.ts:9](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/utils/handler-pipeline.ts#L9)
 
 ## Type Parameters
 

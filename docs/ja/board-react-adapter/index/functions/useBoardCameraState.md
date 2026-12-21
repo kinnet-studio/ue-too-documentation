@@ -4,7 +4,7 @@
 
 > **useBoardCameraState**\<`K`\>(`state`): `CameraState`\[`K`\]
 
-定義: [hooks/useBoardify.tsx:68](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-react-adapter/src/hooks/useBoardify.tsx#L68)
+定義: [hooks/useBoardify.tsx:68](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-react-adapter/src/hooks/useBoardify.tsx#L68)
 
 Hook to subscribe to a specific camera state property with automatic re-rendering.
 

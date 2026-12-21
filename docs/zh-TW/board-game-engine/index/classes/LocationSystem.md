@@ -2,7 +2,7 @@
 
 # 類別: LocationSystem
 
-定義於: [zone-system/zone-component.ts:61](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L61)
+定義於: [zone-system/zone-component.ts:61](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L61)
 
 ## 實作
 
@@ -14,7 +14,7 @@
 
 > **new LocationSystem**(`coordinator`): `LocationSystem`
 
-定義於: [zone-system/zone-component.ts:65](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L65)
+定義於: [zone-system/zone-component.ts:65](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L65)
 
 #### 參數
 
@@ -32,7 +32,7 @@
 
 > **entities**: `Set`\<`number`\>
 
-定義於: [zone-system/zone-component.ts:62](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L62)
+定義於: [zone-system/zone-component.ts:62](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L62)
 
 #### 實作了
 
@@ -44,7 +44,7 @@
 
 > **addEntityToZone**(`zoneEntity`, `entity`, `direction`): `void`
 
-定義於: [zone-system/zone-component.ts:178](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L178)
+定義於: [zone-system/zone-component.ts:178](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L178)
 
 #### 參數
 
@@ -70,7 +70,7 @@
 
 > **getEntitiesInZone**(`zoneEntity`): `number`[]
 
-定義於: [zone-system/zone-component.ts:86](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L86)
+定義於: [zone-system/zone-component.ts:86](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L86)
 
 #### 參數
 
@@ -88,7 +88,7 @@
 
 > **isZoneEmpty**(`zoneEntity`): `boolean`
 
-定義於: [zone-system/zone-component.ts:217](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L217)
+定義於: [zone-system/zone-component.ts:217](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L217)
 
 #### 參數
 
@@ -106,7 +106,7 @@
 
 > **offsetZoneSortIndex**(`zoneEntity`, `offset`): `void`
 
-定義於: [zone-system/zone-component.ts:120](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L120)
+定義於: [zone-system/zone-component.ts:120](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L120)
 
 #### 參數
 
@@ -128,7 +128,7 @@
 
 > **organizeZoneSortIndex**(`zoneEntity`): `number`
 
-定義於: [zone-system/zone-component.ts:136](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L136)
+定義於: [zone-system/zone-component.ts:136](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L136)
 
 #### 參數
 
@@ -146,7 +146,7 @@
 
 > **shuffleZone**(`zoneEntity`): `void`
 
-定義於: [zone-system/zone-component.ts:154](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L154)
+定義於: [zone-system/zone-component.ts:154](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L154)
 
 #### 參數
 

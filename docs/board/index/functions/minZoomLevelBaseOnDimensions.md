@@ -4,7 +4,7 @@
 
 > **minZoomLevelBaseOnDimensions**(`boundaries`, `canvasWidth`, `canvasHeight`, `cameraRotation`): `number` \| `undefined`
 
-Defined in: [packages/board/src/utils/zoomlevel-adjustment.ts:57](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/utils/zoomlevel-adjustment.ts#L57)
+Defined in: [packages/board/src/utils/zoomlevel-adjustment.ts:57](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/utils/zoomlevel-adjustment.ts#L57)
 
 Calculates minimum zoom level to fit boundaries within canvas at any rotation.
 

@@ -1,4 +1,4 @@
-# @ue-too/board-fabric-integration v0.25.0
+# @ue-too/board-fabric-integration v0.26.0
 
 ## ドキュメント
 

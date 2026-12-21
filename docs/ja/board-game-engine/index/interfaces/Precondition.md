@@ -2,7 +2,7 @@
 
 # インターフェイス: Precondition
 
-定義: [action-system/precondition.ts:3](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/precondition.ts#L3)
+定義: [action-system/precondition.ts:3](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/precondition.ts#L3)
 
 ## メソッド
 
@@ -10,7 +10,7 @@
 
 > **check**(): `boolean`
 
-定義: [action-system/precondition.ts:4](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/action-system/precondition.ts#L4)
+定義: [action-system/precondition.ts:4](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/action-system/precondition.ts#L4)
 
 #### 戻り値
 

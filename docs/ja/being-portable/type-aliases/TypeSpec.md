@@ -4,7 +4,7 @@
 
 > **TypeSpec** = [`Scalar`](Scalar.md) \| \{ `type`: [`Scalar`](Scalar.md); \} \| \{ `of`: [`Scalar`](Scalar.md); `type`: `"list"`; \}
 
-定義: [being-portable/src/format/types.ts:14](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/format/types.ts#L14)
+定義: [being-portable/src/format/types.ts:14](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/format/types.ts#L14)
 
 A type written in a document: a bare scalar name, `{ "type": scalar }`, or
 `{ "type": "list", "of": scalar }`.

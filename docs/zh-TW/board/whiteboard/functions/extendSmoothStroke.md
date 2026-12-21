@@ -4,7 +4,7 @@
 
 > **extendSmoothStroke**(`samples`, `settled`, `options`): [`PointPair`](../type-aliases/PointPair.md)[]
 
-定義於: [packages/board/src/whiteboard/geometry/smooth.ts:300](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/smooth.ts#L300)
+定義於: [packages/board/src/whiteboard/geometry/smooth.ts:300](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/smooth.ts#L300)
 
 Produce the same line as [smoothStroke](smoothStroke.md) after one new sample.
 Segment j needs knots through j + 2. With filtering, that last knot

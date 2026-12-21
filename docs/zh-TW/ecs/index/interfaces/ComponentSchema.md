@@ -2,7 +2,7 @@
 
 # 介面: ComponentSchema
 
-定義於: [index.ts:212](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L212)
+定義於: [index.ts:212](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/ecs/src/index.ts#L212)
 
 Schema definition for a component type that can be defined at runtime.
 
@@ -12,7 +12,7 @@ Schema definition for a component type that can be defined at runtime.
 
 > **componentName**: `symbol`
 
-定義於: [index.ts:214](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L214)
+定義於: [index.ts:214](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/ecs/src/index.ts#L214)
 
 The name of the component type (using Symbol for type safety)
 
@@ -22,6 +22,6 @@ The name of the component type (using Symbol for type safety)
 
 > **fields**: [`ComponentFieldDefinition`](../type-aliases/ComponentFieldDefinition.md)[]
 
-定義於: [index.ts:216](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L216)
+定義於: [index.ts:216](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/ecs/src/index.ts#L216)
 
 Array of field definitions

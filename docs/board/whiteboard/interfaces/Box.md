@@ -2,7 +2,7 @@
 
 # Interface: Box
 
-Defined in: [packages/board/src/whiteboard/geometry/box.ts:6](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L6)
+Defined in: [packages/board/src/whiteboard/geometry/box.ts:6](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L6)
 
 An axis-aligned box in world units: top-left corner, width and height.
 
@@ -12,7 +12,7 @@ An axis-aligned box in world units: top-left corner, width and height.
 
 > **h**: `number`
 
-Defined in: [packages/board/src/whiteboard/geometry/box.ts:10](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L10)
+Defined in: [packages/board/src/whiteboard/geometry/box.ts:10](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L10)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/board/src/whiteboard/geometry/box.ts:10](https://github.co
 
 > **w**: `number`
 
-Defined in: [packages/board/src/whiteboard/geometry/box.ts:9](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L9)
+Defined in: [packages/board/src/whiteboard/geometry/box.ts:9](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L9)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [packages/board/src/whiteboard/geometry/box.ts:9](https://github.com
 
 > **x**: `number`
 
-Defined in: [packages/board/src/whiteboard/geometry/box.ts:7](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L7)
+Defined in: [packages/board/src/whiteboard/geometry/box.ts:7](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L7)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [packages/board/src/whiteboard/geometry/box.ts:7](https://github.com
 
 > **y**: `number`
 
-Defined in: [packages/board/src/whiteboard/geometry/box.ts:8](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/box.ts#L8)
+Defined in: [packages/board/src/whiteboard/geometry/box.ts:8](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/box.ts#L8)

@@ -4,7 +4,7 @@
 
 > **shapeBounds**(`shape`, `env`): [`Box`](../interfaces/Box.md)
 
-定義: [packages/board/src/whiteboard/geometry/bounds.ts:41](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/bounds.ts#L41)
+定義: [packages/board/src/whiteboard/geometry/bounds.ts:41](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/bounds.ts#L41)
 
 The box a shape covers in world units, including half its stroke.
 

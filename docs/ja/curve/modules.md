@@ -1,4 +1,4 @@
-# @ue-too/curve v0.25.0
+# @ue-too/curve v0.26.0
 
 ## ドキュメント
 

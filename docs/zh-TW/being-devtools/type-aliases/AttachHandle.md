@@ -4,7 +4,7 @@
 
 > **AttachHandle** = `object`
 
-定義於: [registry.ts:48](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L48)
+定義於: [registry.ts:48](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L48)
 
 Returned by every attach call. `dispose()` detaches the machine(s) and
 releases their subscriptions. Safe to call more than once.
@@ -15,7 +15,7 @@ releases their subscriptions. Safe to call more than once.
 
 > **dispose**(): `void`
 
-定義於: [registry.ts:48](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L48)
+定義於: [registry.ts:48](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L48)
 
 #### 回傳
 

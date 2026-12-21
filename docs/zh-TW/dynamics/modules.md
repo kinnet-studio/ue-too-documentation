@@ -1,4 +1,4 @@
-# @ue-too/dynamics v0.25.0
+# @ue-too/dynamics v0.26.0
 
 ## 文件
 

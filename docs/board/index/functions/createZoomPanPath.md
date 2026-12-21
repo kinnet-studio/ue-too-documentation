@@ -4,7 +4,7 @@
 
 > **createZoomPanPath**(`from`, `to`, `viewPortWidth`, `options`): [`ZoomPanPath`](../type-aliases/ZoomPanPath.md)
 
-Defined in: [packages/board/src/camera/utils/zoom-pan-path.ts:151](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/utils/zoom-pan-path.ts#L151)
+Defined in: [packages/board/src/camera/utils/zoom-pan-path.ts:151](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/utils/zoom-pan-path.ts#L151)
 
 Creates a smooth zoom-and-pan camera path between two views.
 

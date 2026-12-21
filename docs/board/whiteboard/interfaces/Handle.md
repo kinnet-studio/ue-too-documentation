@@ -2,7 +2,7 @@
 
 # Interface: Handle
 
-Defined in: [packages/board/src/whiteboard/render/overlay.ts:29](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L29)
+Defined in: [packages/board/src/whiteboard/render/overlay.ts:29](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/render/overlay.ts#L29)
 
 A resize handle and its centre in world units.
 
@@ -12,7 +12,7 @@ A resize handle and its centre in world units.
 
 > **id**: [`HandleId`](../type-aliases/HandleId.md)
 
-Defined in: [packages/board/src/whiteboard/render/overlay.ts:30](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L30)
+Defined in: [packages/board/src/whiteboard/render/overlay.ts:30](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/render/overlay.ts#L30)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/board/src/whiteboard/render/overlay.ts:30](https://github.
 
 > **x**: `number`
 
-Defined in: [packages/board/src/whiteboard/render/overlay.ts:31](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L31)
+Defined in: [packages/board/src/whiteboard/render/overlay.ts:31](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/render/overlay.ts#L31)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [packages/board/src/whiteboard/render/overlay.ts:31](https://github.
 
 > **y**: `number`
 
-Defined in: [packages/board/src/whiteboard/render/overlay.ts:32](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/render/overlay.ts#L32)
+Defined in: [packages/board/src/whiteboard/render/overlay.ts:32](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/render/overlay.ts#L32)

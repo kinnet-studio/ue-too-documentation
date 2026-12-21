@@ -4,7 +4,7 @@
 
 > **expandKmtInputStateMachine**\<`E`, `C`, `S`, `O`\>(`context`, `define`, `initialState`): `TemplateStateMachine`\<`E`, `C`, `S`, `O`\>
 
-定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:886](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L886)
+定義於: [packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts:886](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/input-interpretation/input-state-machine/kmt-input-state-machine.ts#L886)
 
 Builds a KMT input state machine with more events, states, context or outputs
 than the stock one, reusing every built-in state.

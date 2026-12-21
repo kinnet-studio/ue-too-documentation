@@ -4,7 +4,7 @@
 
 > **HostDefinition** = `object`
 
-定義於: [being-portable/src/host.ts:44](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/host.ts#L44)
+定義於: [being-portable/src/host.ts:44](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/host.ts#L44)
 
 What a host passes to [defineHost](../functions/defineHost.md).
 
@@ -14,7 +14,7 @@ What a host passes to [defineHost](../functions/defineHost.md).
 
 > `readonly` `optional` **effects**: `Readonly`\<`Record`\<`string`, [`EffectImplementation`](EffectImplementation.md)\>\>
 
-定義於: [being-portable/src/host.ts:45](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/host.ts#L45)
+定義於: [being-portable/src/host.ts:45](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/host.ts#L45)
 
 ***
 
@@ -22,7 +22,7 @@ What a host passes to [defineHost](../functions/defineHost.md).
 
 > `readonly` `optional` **limits**: `Partial`\<[`Limits`](Limits.md)\>
 
-定義於: [being-portable/src/host.ts:48](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/host.ts#L48)
+定義於: [being-portable/src/host.ts:48](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/host.ts#L48)
 
 ***
 
@@ -30,7 +30,7 @@ What a host passes to [defineHost](../functions/defineHost.md).
 
 > `readonly` `optional` **onError**: (`error`) => `void`
 
-定義於: [being-portable/src/host.ts:50](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/host.ts#L50)
+定義於: [being-portable/src/host.ts:50](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/host.ts#L50)
 
 Receives every runtime failure. Defaults to `console.error`.
 
@@ -50,6 +50,6 @@ Receives every runtime failure. Defaults to `console.error`.
 
 > `readonly` `optional` **services**: `Partial`\<[`Services`](Services.md)\>
 
-定義於: [being-portable/src/host.ts:47](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/host.ts#L47)
+定義於: [being-portable/src/host.ts:47](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/host.ts#L47)
 
 Defaults to `Math.random` and `Date.now`.

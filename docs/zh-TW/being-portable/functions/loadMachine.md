@@ -4,7 +4,7 @@
 
 > **loadMachine**(`document`, `host`, `options`): [`LoadResult`](../type-aliases/LoadResult.md)
 
-定義於: [being-portable/src/api.ts:53](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/api.ts#L53)
+定義於: [being-portable/src/api.ts:53](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/api.ts#L53)
 
 Validates an untrusted document and builds its machine. Returns every error
 instead of a machine when the document is invalid.

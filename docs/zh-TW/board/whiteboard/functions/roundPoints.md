@@ -4,7 +4,7 @@
 
 > **roundPoints**(`points`, `decimals`): [`PointPair`](../type-aliases/PointPair.md)[]
 
-定義於: [packages/board/src/whiteboard/geometry/simplify.ts:80](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/simplify.ts#L80)
+定義於: [packages/board/src/whiteboard/geometry/simplify.ts:80](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/geometry/simplify.ts#L80)
 
 Rounds every coordinate to `decimals` places (half away from zero), to keep
 saved drawings small.

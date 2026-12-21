@@ -1,0 +1,5 @@
+[@ue-too/board-pixi-react-integration](../../modules.md) / [index](../index.md) / PixiCanvasRegistry
+
+# 介面: PixiCanvasRegistry
+
+定義於: [board-pixi-react-integration/src/contexts/pixi/index.tsx:37](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-pixi-react-integration/src/contexts/pixi/index.tsx#L37)

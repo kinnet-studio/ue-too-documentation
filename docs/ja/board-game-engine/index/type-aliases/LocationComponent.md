@@ -4,7 +4,7 @@
 
 > **LocationComponent** = `object`
 
-定義: [zone-system/zone-component.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L22)
+定義: [zone-system/zone-component.ts:22](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L22)
 
 ## プロパティ
 
@@ -12,7 +12,7 @@
 
 > **location**: `Entity`
 
-定義: [zone-system/zone-component.ts:23](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L23)
+定義: [zone-system/zone-component.ts:23](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L23)
 
 ***
 
@@ -20,4 +20,4 @@
 
 > **sortIndex**: `number`
 
-定義: [zone-system/zone-component.ts:24](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board-game-engine/src/zone-system/zone-component.ts#L24)
+定義: [zone-system/zone-component.ts:24](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board-game-engine/src/zone-system/zone-component.ts#L24)

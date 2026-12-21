@@ -4,7 +4,7 @@
 
 > **createSystemName**(`name`): `symbol`
 
-定義: [index.ts:287](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/ecs/src/index.ts#L287)
+定義: [index.ts:287](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/ecs/src/index.ts#L287)
 
 Helper function to create a system name from a string.
 This creates a unique symbol for the system name.

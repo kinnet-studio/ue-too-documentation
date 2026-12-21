@@ -4,7 +4,7 @@
 
 > **CameraEventMap** = `object`
 
-定義於: [packages/board/src/camera/update-publisher.ts:70](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L70)
+定義於: [packages/board/src/camera/update-publisher.ts:70](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/update-publisher.ts#L70)
 
 Mapping of camera event names to their payload types.
 Used for type-safe event subscription.
@@ -15,7 +15,7 @@ Used for type-safe event subscription.
 
 > **all**: [`AllCameraEventPayload`](AllCameraEventPayload.md)
 
-定義於: [packages/board/src/camera/update-publisher.ts:80](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L80)
+定義於: [packages/board/src/camera/update-publisher.ts:80](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/update-publisher.ts#L80)
 
 Any camera change event (union of pan, zoom, rotate, boundaries)
 
@@ -25,7 +25,7 @@ Any camera change event (union of pan, zoom, rotate, boundaries)
 
 > **boundaries**: [`CameraBoundariesEventPayload`](CameraBoundariesEventPayload.md)
 
-定義於: [packages/board/src/camera/update-publisher.ts:78](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L78)
+定義於: [packages/board/src/camera/update-publisher.ts:78](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/update-publisher.ts#L78)
 
 Position boundaries change event
 
@@ -35,7 +35,7 @@ Position boundaries change event
 
 > **pan**: [`CameraPanEventPayload`](CameraPanEventPayload.md)
 
-定義於: [packages/board/src/camera/update-publisher.ts:72](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L72)
+定義於: [packages/board/src/camera/update-publisher.ts:72](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/update-publisher.ts#L72)
 
 Position change event
 
@@ -45,7 +45,7 @@ Position change event
 
 > **rotate**: [`CameraRotateEventPayload`](CameraRotateEventPayload.md)
 
-定義於: [packages/board/src/camera/update-publisher.ts:76](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L76)
+定義於: [packages/board/src/camera/update-publisher.ts:76](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/update-publisher.ts#L76)
 
 Rotation change event
 
@@ -55,6 +55,6 @@ Rotation change event
 
 > **zoom**: [`CameraZoomEventPayload`](CameraZoomEventPayload.md)
 
-定義於: [packages/board/src/camera/update-publisher.ts:74](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/camera/update-publisher.ts#L74)
+定義於: [packages/board/src/camera/update-publisher.ts:74](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/camera/update-publisher.ts#L74)
 
 Zoom level change event

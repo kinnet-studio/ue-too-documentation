@@ -4,7 +4,7 @@
 
 > **MachineLike** = `object`
 
-Defined in: [registry.ts:20](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L20)
+Defined in: [registry.ts:20](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L20)
 
 The structural surface a machine must have to be attached.
 
@@ -22,7 +22,7 @@ a cast. The erasure happens once, inside `MachineRegistry.attach`.
 
 > `optional` **context**: `unknown`
 
-Defined in: [registry.ts:25](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L25)
+Defined in: [registry.ts:25](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L25)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [registry.ts:25](https://github.com/kinnet-studio/ue-too/blob/fc73ee
 
 > **currentState**: `unknown`
 
-Defined in: [registry.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L22)
+Defined in: [registry.ts:22](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L22)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [registry.ts:22](https://github.com/kinnet-studio/ue-too/blob/fc73ee
 
 > **possibleStates**: readonly `unknown`[]
 
-Defined in: [registry.ts:24](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L24)
+Defined in: [registry.ts:24](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L24)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [registry.ts:24](https://github.com/kinnet-studio/ue-too/blob/fc73ee
 
 > **states**: `object`
 
-Defined in: [registry.ts:23](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L23)
+Defined in: [registry.ts:23](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L23)
 
 ## Methods
 
@@ -54,7 +54,7 @@ Defined in: [registry.ts:23](https://github.com/kinnet-studio/ue-too/blob/fc73ee
 
 > **happens**(...`args`): `unknown`
 
-Defined in: [registry.ts:21](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L21)
+Defined in: [registry.ts:21](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L21)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [registry.ts:21](https://github.com/kinnet-studio/ue-too/blob/fc73ee
 
 > `optional` **onEventResult**(`callback`): `void` \| () => `void`
 
-Defined in: [registry.ts:27](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L27)
+Defined in: [registry.ts:27](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L27)
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [registry.ts:27](https://github.com/kinnet-studio/ue-too/blob/fc73ee
 
 > **reset**(): `void`
 
-Defined in: [registry.ts:26](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-devtools/src/registry.ts#L26)
+Defined in: [registry.ts:26](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-devtools/src/registry.ts#L26)
 
 #### Returns
 

@@ -1,0 +1,9 @@
+[@ue-too/board](../../modules.md) / [whiteboard](../index.md) / LINE\_HEIGHT
+
+# Variable: LINE\_HEIGHT
+
+> `const` **LINE\_HEIGHT**: `1.25` = `1.25`
+
+Defined in: [packages/board/src/whiteboard/geometry/text.ts:31](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/geometry/text.ts#L31)
+
+Line height, as a multiple of the font size.

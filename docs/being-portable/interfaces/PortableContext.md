@@ -2,7 +2,7 @@
 
 # Interface: PortableContext
 
-Defined in: [being-portable/src/api-types.ts:26](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/api-types.ts#L26)
+Defined in: [being-portable/src/api-types.ts:26](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/api-types.ts#L26)
 
 A read-only view of a portable machine's context. Only events change it.
 
@@ -32,7 +32,7 @@ Defined in: being/dist/interface.d.ts:31
 
 > **fields**(): `Readonly`\<`Record`\<`string`, [`Value`](../type-aliases/Value.md)\>\>
 
-Defined in: [being-portable/src/api-types.ts:30](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/api-types.ts#L30)
+Defined in: [being-portable/src/api-types.ts:30](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/api-types.ts#L30)
 
 Every field's current value, frozen.
 
@@ -46,7 +46,7 @@ Every field's current value, frozen.
 
 > **get**(`field`): [`Value`](../type-aliases/Value.md)
 
-Defined in: [being-portable/src/api-types.ts:28](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/being-portable/src/api-types.ts#L28)
+Defined in: [being-portable/src/api-types.ts:28](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/being-portable/src/api-types.ts#L28)
 
 The field's current value. Lists are frozen. Throws for an unknown field.
 

@@ -2,7 +2,7 @@
 
 # インターフェイス: ShapeBase\<T\>
 
-定義: [packages/board/src/whiteboard/document/types.ts:55](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L55)
+定義: [packages/board/src/whiteboard/document/types.ts:61](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L61)
 
 Fields every shape record has. Records are plain JSON and immutable: an
 update replaces the whole record.
@@ -29,7 +29,7 @@ update replaces the whole record.
 
 > **id**: `string`
 
-定義: [packages/board/src/whiteboard/document/types.ts:57](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L57)
+定義: [packages/board/src/whiteboard/document/types.ts:63](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L63)
 
 Random, 16 base-62 characters
 
@@ -39,7 +39,7 @@ Random, 16 base-62 characters
 
 > **index**: `string`
 
-定義: [packages/board/src/whiteboard/document/types.ts:65](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L65)
+定義: [packages/board/src/whiteboard/document/types.ts:71](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L71)
 
 Fractional index: stacking order, sorted as a plain string
 
@@ -49,7 +49,7 @@ Fractional index: stacking order, sorted as a plain string
 
 > **rotation**: `number`
 
-定義: [packages/board/src/whiteboard/document/types.ts:63](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L63)
+定義: [packages/board/src/whiteboard/document/types.ts:69](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L69)
 
 Radians; always 0 for now
 
@@ -59,7 +59,7 @@ Radians; always 0 for now
 
 > **seed**: `number`
 
-定義: [packages/board/src/whiteboard/document/types.ts:67](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L67)
+定義: [packages/board/src/whiteboard/document/types.ts:73](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L73)
 
 Fixes the sketchy wobble, so every viewer sees the same shape
 
@@ -69,7 +69,7 @@ Fixes the sketchy wobble, so every viewer sees the same shape
 
 > **style**: [`ShapeStyle`](ShapeStyle.md)
 
-定義: [packages/board/src/whiteboard/document/types.ts:68](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L68)
+定義: [packages/board/src/whiteboard/document/types.ts:74](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L74)
 
 ***
 
@@ -77,7 +77,7 @@ Fixes the sketchy wobble, so every viewer sees the same shape
 
 > **type**: `T`
 
-定義: [packages/board/src/whiteboard/document/types.ts:58](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L58)
+定義: [packages/board/src/whiteboard/document/types.ts:64](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L64)
 
 ***
 
@@ -85,7 +85,7 @@ Fixes the sketchy wobble, so every viewer sees the same shape
 
 > **x**: `number`
 
-定義: [packages/board/src/whiteboard/document/types.ts:60](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L60)
+定義: [packages/board/src/whiteboard/document/types.ts:66](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L66)
 
 World position of the shape's origin (see each shape type)
 
@@ -95,4 +95,4 @@ World position of the shape's origin (see each shape type)
 
 > **y**: `number`
 
-定義: [packages/board/src/whiteboard/document/types.ts:61](https://github.com/kinnet-studio/ue-too/blob/fc73ee8932d6d26303d149cd0d074d37cca21d0d/packages/board/src/whiteboard/document/types.ts#L61)
+定義: [packages/board/src/whiteboard/document/types.ts:67](https://github.com/kinnet-studio/ue-too/blob/63809e37b87f7457925df85978537944e6521856/packages/board/src/whiteboard/document/types.ts#L67)
