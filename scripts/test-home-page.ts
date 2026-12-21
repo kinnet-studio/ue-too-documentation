@@ -857,14 +857,52 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
     await dock.getByRole('button', { name: 'Eraser', exact: true }).click()
     assert(await panel.isVisible(), 'the panel is hidden with the eraser picked')
     assert((await panel.getAttribute('aria-label')) === 'Eraser size', 'the panel is not labelled Eraser size')
-    assert((await panel.getByTestId('wb-eraser-16').getAttribute('aria-pressed')) === 'true', 'the medium eraser is not pressed')
-    await panel.getByRole('button', { name: 'Large eraser', exact: true }).click()
+    const slider = panel.getByRole('slider', { name: 'Eraser size' })
+    assert((await slider.inputValue()) === '16', `the eraser slider starts at ${await slider.inputValue()}`)
+    await slider.fill('32')
     const width = await page.evaluate(() => window.__canvasHome!.editor.getState().eraserWidth)
-    assert(width === 32, `Large eraser set the width to ${width}`)
-    assert((await panel.getByTestId('wb-eraser-32').getAttribute('aria-pressed')) === 'true', 'the large eraser is not pressed')
+    assert(width === 32, `the eraser slider set the width to ${width}`)
     // Erasing across the middle of the stroke leaves two pieces
     await drag(page, { x: EMPTY.x + 100, y: EMPTY.y - 100 }, { x: EMPTY.x + 100, y: EMPTY.y + 20 })
     assert((await pens()) === 2, `erasing across the stroke left ${await pens()} pen strokes`)
+    await context.close()
+  },
+
+  // The pen's width is a slider, for the next stroke and for selected strokes
+  async 'dock-stroke-width'(browser) {
+    const { context, page } = await openHome(browser)
+    await waitForDock(page)
+    const dock = page.getByTestId('wb-dock')
+    const panel = page.getByTestId('wb-style')
+    const slider = panel.getByRole('slider', { name: 'Stroke width' })
+    const widths = () =>
+      page.evaluate(() => window.__canvasHome!.editor.document.all().map(shape => shape.style.width))
+    await dock.getByRole('button', { name: 'Pen', exact: true }).click()
+    assert(await slider.isVisible(), 'the stroke width slider is hidden with the pen')
+    assert(!(await panel.getByRole('button', { name: 'Large' }).isVisible()), 'the sizes show for the pen')
+    assert((await slider.inputValue()) === '2.5', `the slider starts at ${await slider.inputValue()}`)
+    await slider.fill('8')
+    await drag(page, EMPTY, { x: EMPTY.x + 200, y: EMPTY.y - 40 })
+    assert(JSON.stringify(await widths()) === '[8]', `the stroke's width is ${JSON.stringify(await widths())}`)
+    // Selected strokes show their width; one drag along the slider is one undo step
+    await page.keyboard.press('v')
+    await page.keyboard.press('Control+a')
+    assert(await slider.isVisible(), 'the stroke width slider is hidden for a selected stroke')
+    assert((await slider.inputValue()) === '8', `the selected stroke shows ${await slider.inputValue()}`)
+    const box = await slider.boundingBox()
+    assert(box, 'the slider has no box')
+    await page.mouse.move(box.x + box.width * 0.6, box.y + box.height / 2)
+    await page.mouse.down()
+    await page.mouse.move(box.x + box.width * 0.9, box.y + box.height / 2, { steps: 6 })
+    await page.mouse.up()
+    const dragged = (await widths())[0]!
+    assert(dragged > 8, `dragging the slider left the width at ${dragged}`)
+    // The slider let go of focus: tool letters work at once
+    await page.keyboard.press('r')
+    assert((await page.evaluate(() => window.__canvasHome!.editor.tool)) === 'rect', 'R did not pick Rectangle after the slider')
+    assert(await panel.getByRole('button', { name: 'Large' }).isVisible(), 'the sizes are hidden for rectangles')
+    await page.keyboard.press('Control+z')
+    assert(JSON.stringify(await widths()) === '[8]', `one undo left the width at ${JSON.stringify(await widths())}`)
     await context.close()
   },
 
@@ -928,6 +966,9 @@ const checks: Record<string, (browser: Browser) => Promise<void>> = {
       await page.getByTestId('wb-dock').getByRole('button', { name: 'Shapes' }).tap()
       await page.getByTestId('wb-shapes-menu').getByRole('button', { name: 'Rectangle' }).tap()
       assert(await page.getByTestId('wb-style').getByRole('button', { name: 'Solid' }).isVisible(), 'the fill options are hidden for rectangles')
+      await fits('wb-style')
+      await page.getByTestId('wb-dock').getByRole('button', { name: 'Pen', exact: true }).tap()
+      assert(await page.getByTestId('wb-stroke-width').isVisible(), 'the stroke width slider is hidden on a phone')
       await fits('wb-style')
       await context.close()
     }

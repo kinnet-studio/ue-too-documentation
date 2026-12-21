@@ -3,7 +3,9 @@
  * The drawing dock at the bottom of the home page: a toolbar of the
  * whiteboard's tools, with the pan and zoom hint and the keyboard + mouse /
  * trackpad switch above it, or the style panel while a drawing tool is picked
- * or shapes are selected (the eraser's sizes while the eraser is picked).
+ * or shapes are selected (the eraser's size while the eraser is picked). The
+ * pen and the eraser pick their size on a slider; other shapes pick small,
+ * medium or large.
  * Rendered once the canvas is up (CanvasHome.vue loads it on demand, with the
  * whiteboard).
  */
@@ -14,12 +16,13 @@ import {
   type ShapeFill,
   type ShapeSize,
   type ToolName,
+  strokeWidth,
 } from '@ue-too/board/whiteboard'
 import { useData } from 'vitepress'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import { iconSvg, type DockIcon } from './dock-icons'
 import { canvasHome, inputMode } from './state'
-import { type EraserWidth, whiteboardLabels } from './whiteboard-labels'
+import { whiteboardLabels } from './whiteboard-labels'
 import { DARK_COLORS, LIGHT_COLORS } from './whiteboard-theme'
 
 const { lang, isDark } = useData()
@@ -45,9 +48,17 @@ const SHAPE_TOOLS: ToolName[] = ['rect', 'ellipse', 'arrow', 'line']
 const DRAWING_TOOLS = new Set<ToolName>([...SHAPE_TOOLS, 'pen', 'text', 'note'])
 const SIZES: ShapeSize[] = ['s', 'm', 'l']
 const FILLS: ShapeFill[] = ['none', 'hachure', 'solid']
-// Eraser widths in screen pixels, each drawn as a dot of the matching size
-const ERASER_WIDTHS: EraserWidth[] = [8, 16, 32]
-const ERASER_DOTS: Record<EraserWidth, number> = { 8: 4, 16: 7, 32: 10 }
+// Slider ranges: the pen's stroke width in world units, the eraser's diameter
+// in screen pixels
+interface Range {
+  min: number
+  max: number
+  step: number
+}
+const PEN_WIDTHS: Range = { min: 1, max: 16, step: 0.5 }
+const ERASER_WIDTHS: Range = { min: 4, max: 64, step: 1 }
+// The dot beside a slider grows with its value, from 3px up to this diameter
+const DOT_MAX = 16
 
 type Item = ToolName | 'undo' | 'redo' | 'clear' | 'shapes' | 'more'
 const WIDE: Item[][] = [['hand', 'select'], ['rect', 'ellipse', 'arrow', 'line', 'pen', 'text', 'note', 'eraser'], ['undo', 'redo'], ['clear']]
@@ -91,6 +102,50 @@ const fillable = computed(
     })
 )
 const swatch = (color: ColorName) => (isDark.value ? DARK_COLORS : LIGHT_COLORS)[color]
+
+// Pen strokes take their width from a slider; other shapes pick a size
+const penOnly = computed(() =>
+  state.value.selection.length > 0
+    ? state.value.selection.every(id => editor.document.get(id)?.type === 'pen')
+    : state.value.tool === 'pen'
+)
+// The width the selected strokes share, or the next stroke's when they differ
+const penWidth = computed(() => state.value.selectionStyle?.width ?? strokeWidth(state.value.style))
+
+function dot(value: number, range: Range) {
+  const along = (value - range.min) / (range.max - range.min)
+  const size = `${Math.round(3 + Math.min(Math.max(along, 0), 1) * (DOT_MAX - 3))}px`
+  return { width: size, height: size }
+}
+
+const sliderValue = (event: Event) => Number((event.target as HTMLInputElement).value)
+
+// Dragging the slider over selected strokes restyles them as one undo step:
+// it opens at the first change and closes when the slider is let go
+let restyling = false
+function onPenWidth(event: Event) {
+  if (!restyling && editor.getState().selection.length > 0) {
+    restyling = true
+    editor.history.begin()
+  }
+  editor.setStyle({ width: sliderValue(event) })
+}
+
+function stopRestyling() {
+  if (!restyling) return
+  restyling = false
+  editor.history.end()
+}
+
+// A slider let go with the pointer gives up focus, as a clicked button does,
+// so keys reach the board again; one used from the keyboard keeps it. A drag
+// that ends where it started fires no change event, so this closes the
+// restyling step too.
+function onPointerUp() {
+  stopRestyling()
+  const active = document.activeElement
+  if (active instanceof HTMLInputElement && active.closest('.wb-slider')) active.blur()
+}
 
 function label(item: Item): string {
   switch (item) {
@@ -226,6 +281,7 @@ onMounted(() => {
   narrowQuery?.addEventListener('change', onNarrowChange)
   fineQuery?.addEventListener('change', onFineChange)
   document.addEventListener('pointerdown', onDocumentPointerDown)
+  window.addEventListener('pointerup', onPointerUp)
   observer = new ResizeObserver(reportInset)
   if (stack.value) observer.observe(stack.value)
   window.addEventListener('resize', reportInset)
@@ -237,6 +293,8 @@ onBeforeUnmount(() => {
   narrowQuery?.removeEventListener('change', onNarrowChange)
   fineQuery?.removeEventListener('change', onFineChange)
   document.removeEventListener('pointerdown', onDocumentPointerDown)
+  window.removeEventListener('pointerup', onPointerUp)
+  stopRestyling()
   observer?.disconnect()
   window.removeEventListener('resize', reportInset)
 })
@@ -268,21 +326,21 @@ onBeforeUnmount(() => {
       :aria-label="erasing ? labels.eraserSize : labels.style"
       data-testid="wb-style"
     >
-      <template v-if="erasing">
-        <button
-          v-for="width in ERASER_WIDTHS"
-          :key="width"
-          type="button"
-          class="wb-option"
-          :aria-label="labels.eraserWidths[width]"
-          :title="labels.eraserWidths[width]"
-          :aria-pressed="state.eraserWidth === width"
-          :data-testid="`wb-eraser-${width}`"
-          @click="editor.setEraserWidth(width)"
-        >
-          <span class="wb-dot" :style="{ width: `${ERASER_DOTS[width]}px`, height: `${ERASER_DOTS[width]}px` }"></span>
-        </button>
-      </template>
+      <div v-if="erasing" class="wb-slider">
+        <span class="wb-slider-dot" aria-hidden="true"><span :style="dot(state.eraserWidth, ERASER_WIDTHS)"></span></span>
+        <input
+          type="range"
+          :min="ERASER_WIDTHS.min"
+          :max="ERASER_WIDTHS.max"
+          :step="ERASER_WIDTHS.step"
+          :value="state.eraserWidth"
+          :aria-label="labels.eraserSize"
+          :title="labels.eraserSize"
+          data-testid="wb-eraser-size"
+          @input="editor.setEraserWidth(sliderValue($event))"
+        />
+        <output aria-hidden="true">{{ state.eraserWidth }}</output>
+      </div>
       <template v-else>
         <button
           v-for="color in COLOR_NAMES"
@@ -297,18 +355,37 @@ onBeforeUnmount(() => {
           <span class="wb-swatch" :style="{ background: swatch(color) }"></span>
         </button>
         <span class="wb-sep" aria-hidden="true"></span>
-        <button
-          v-for="(size, i) in SIZES"
-          :key="size"
-          type="button"
-          class="wb-option"
-          :aria-label="labels.sizes[size]"
-          :title="labels.sizes[size]"
-          :aria-pressed="shown.size === size"
-          @click="editor.setStyle({ size })"
-        >
-          <span class="wb-size" :style="{ height: `${2 + i * 2}px` }"></span>
-        </button>
+        <div v-if="penOnly" class="wb-slider">
+          <span class="wb-slider-dot" aria-hidden="true"><span :style="dot(penWidth, PEN_WIDTHS)"></span></span>
+          <input
+            type="range"
+            :min="PEN_WIDTHS.min"
+            :max="PEN_WIDTHS.max"
+            :step="PEN_WIDTHS.step"
+            :value="penWidth"
+            :aria-label="labels.strokeWidth"
+            :title="labels.strokeWidth"
+            data-testid="wb-stroke-width"
+            @input="onPenWidth"
+            @change="stopRestyling"
+            @blur="stopRestyling"
+          />
+          <output aria-hidden="true">{{ penWidth }}</output>
+        </div>
+        <template v-else>
+          <button
+            v-for="(size, i) in SIZES"
+            :key="size"
+            type="button"
+            class="wb-option"
+            :aria-label="labels.sizes[size]"
+            :title="labels.sizes[size]"
+            :aria-pressed="shown.size === size"
+            @click="editor.setStyle({ size })"
+          >
+            <span class="wb-size" :style="{ height: `${2 + i * 2}px` }"></span>
+          </button>
+        </template>
         <template v-if="fillable">
           <span class="wb-sep" aria-hidden="true"></span>
           <button
@@ -604,9 +681,56 @@ onBeforeUnmount(() => {
   border-radius: 2px;
   background: currentColor;
 }
-.wb-dot {
+
+/* A panel wider than the window shrinks its slider first */
+.wb-panel {
+  max-width: 100%;
+}
+
+.wb-slider {
+  flex: 0 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 4px 0 6px;
+  color: var(--vp-c-text-1);
+}
+
+.wb-slider-dot {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  display: grid;
+  place-items: center;
+}
+
+.wb-slider-dot span {
   border-radius: 50%;
   background: currentColor;
+}
+
+.wb-slider input {
+  flex: 0 1 112px;
+  width: 112px;
+  min-width: 48px;
+  margin: 0;
+  accent-color: var(--vp-c-brand-1);
+  cursor: pointer;
+}
+
+.wb-slider input:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.wb-slider output {
+  flex: none;
+  min-width: 3ch;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--vp-c-text-2);
 }
 
 .wb-fill {
