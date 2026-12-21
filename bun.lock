@@ -11,7 +11,7 @@
         "@codemirror/view": "^6.43.14",
         "@fontsource/caveat": "^5.3.0",
         "@lezer/highlight": "^1.2.5",
-        "@ue-too/board": "0.23.0",
+        "@ue-too/board": "0.26.0",
         "codemirror": "^6.0.2",
       },
       "devDependencies": {
@@ -207,11 +207,11 @@
 
     "@types/web-bluetooth": ["@types/web-bluetooth@0.0.21", "", {}, "sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA=="],
 
-    "@ue-too/being": ["@ue-too/being@0.23.0", "", {}, "sha512-8l4Sp/1fLUO9ndNOlG5deanGBJRNXTrCGR6nywg/VTCIqlNup/JKiPhHQEuQXGQrBZlfMEtHAEVqgLrXHb4l2Q=="],
+    "@ue-too/being": ["@ue-too/being@0.26.0", "", {}, "sha512-MUqzfZ5qk1xtq16xWIEZ2+/17tVlKWmOaDKyPjXgmLyhPP6QGRWNngjgpmI0MWC1Pv4CHouLVmc5w8XtqWbUug=="],
 
-    "@ue-too/board": ["@ue-too/board@0.23.0", "", { "dependencies": { "@ue-too/being": "^0.23.0", "@ue-too/math": "^0.23.0" } }, "sha512-pEGqaFCGWNsyhWKwU/gNVaudOu5BCZbsazrT7GyQRWQHm8hnDdEtgvS/Cq66AgoIBnZbxw3InUX2OFailfcPDA=="],
+    "@ue-too/board": ["@ue-too/board@0.26.0", "", { "dependencies": { "@ue-too/being": "^0.26.0", "@ue-too/math": "^0.26.0", "perfect-freehand": "^1.2.3" } }, "sha512-cDe2UMynr8ZfLUghmDCTjZL0CsWijOkYXk6ux86EUFrXfOWhJDUONKdw+PJOgtDvIEIsvQTVNMI7UR95n9QuZA=="],
 
-    "@ue-too/math": ["@ue-too/math@0.23.0", "", {}, "sha512-B/mxC2hmCspbPK9iRv4qIZg4Zgg0lnMJ6YlMEdxxLdnWdrWilWXo/vpnK/8gOBVQSy265b7fD55UMGTAVZm2wQ=="],
+    "@ue-too/math": ["@ue-too/math@0.26.0", "", {}, "sha512-PPFRLHNjQwgsHbNDqIUkbgfv9lvr7llzej3FAxuUjL0+pDQMtIwgjEb/3QItBcjt0lj2voViSVI4WnriKSz8oA=="],
 
     "@ungap/structured-clone": ["@ungap/structured-clone@1.3.0", "", {}, "sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g=="],
 
@@ -324,6 +324,8 @@
     "oniguruma-to-es": ["oniguruma-to-es@4.3.4", "", { "dependencies": { "oniguruma-parser": "^0.12.1", "regex": "^6.0.1", "regex-recursion": "^6.0.2" } }, "sha512-3VhUGN3w2eYxnTzHn+ikMI+fp/96KoRSVK9/kMTcFqj1NRDh2IhQCKvYxDnWePKRXY/AqH+Fuiyb7VHSzBjHfA=="],
 
     "perfect-debounce": ["perfect-debounce@2.0.0", "", {}, "sha512-fkEH/OBiKrqqI/yIgjR92lMfs2K8105zt/VT6+7eTjNwisrsh47CeIED9z58zI7DfKdH3uHAn25ziRZn3kgAow=="],
+
+    "perfect-freehand": ["perfect-freehand@1.2.3", "", {}, "sha512-bHZSfqDHGNlPpgH2yxXgPHlQSPpEbo+qg7li0M78J9vNAi2yjwLeA4x79BEQhX44lEWpCLSFCeRZwpw0niiXPA=="],
 
     "picocolors": ["picocolors@1.1.1", "", {}, "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="],
 
